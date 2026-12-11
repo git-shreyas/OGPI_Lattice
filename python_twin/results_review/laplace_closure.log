@@ -1,0 +1,16 @@
+rho=0.5 seed=0 cost/floor 0.97  lnFy err -1.01e-01  Laplace sd 8.99e-01 | load: cover in 1.00 out 1.0, sd in 0.028 out 0.4837991316972407 | unload: cover in 1.00, sd in 0.022
+rho=0.5 seed=1 cost/floor 1.04  lnFy err +1.81e-01  Laplace sd 1.13e+00 | load: cover in 1.00 out 1.0, sd in 0.032 out 0.70642467643458 | unload: cover in 1.00, sd in 0.037
+rho=0.5 seed=2 cost/floor 0.96  lnFy err +6.67e-02  Laplace sd 7.51e-01 | load: cover in 1.00 out 0.8333333333333334, sd in 0.050 out 0.5154545532200012 | unload: cover in 1.00, sd in 0.035
+rho=0.5 seed=3 cost/floor 0.97  lnFy err +1.31e-01  Laplace sd 1.02e+00 | load: cover in 1.00 out 1.0, sd in 0.048 out 0.39512360289554194 | unload: cover in 1.00, sd in 0.072
+rho=0.5 seed=4 cost/floor 1.00  lnFy err +2.50e-01  Laplace sd 9.16e-01 | load: cover in 1.00 out 1.0, sd in 0.046 out 0.5000369811150853 | unload: cover in 1.00, sd in 0.053
+rho=2 seed=0 cost/floor 0.98  lnFy err +3.66e-04  Laplace sd 5.03e-04 | load: cover in 0.91 out None, sd in 0.010 out None | unload: cover in 1.00, sd in 0.008
+rho=2 seed=1 cost/floor 1.04  lnFy err +2.46e-04  Laplace sd 5.31e-04 | load: cover in 1.00 out None, sd in 0.013 out None | unload: cover in 1.00, sd in 0.010
+rho=2 seed=2 cost/floor 0.97  lnFy err +3.18e-05  Laplace sd 4.88e-04 | load: cover in 0.79 out None, sd in 0.012 out None | unload: cover in 1.00, sd in 0.009
+rho=2 seed=3 cost/floor 0.98  lnFy err +1.45e-04  Laplace sd 5.16e-04 | load: cover in 0.85 out None, sd in 0.011 out None | unload: cover in 0.87, sd in 0.007
+rho=2 seed=4 cost/floor 1.00  lnFy err -7.87e-04  Laplace sd 4.97e-04 | load: cover in 1.00 out None, sd in 0.012 out None | unload: cover in 0.77, sd in 0.010
+rho=5 seed=0 cost/floor 0.98  lnFy err +7.52e-05  Laplace sd 3.49e-04 | load: cover in 0.96 out None, sd in 0.012 out None | unload: cover in 1.00, sd in 0.017
+rho=5 seed=1 cost/floor 1.04  lnFy err +5.33e-04  Laplace sd 3.12e-04 | load: cover in 0.33 out None, sd in 0.004 out None | unload: cover in 0.88, sd in 0.017
+rho=5 seed=2 cost/floor 0.97  lnFy err +5.47e-05  Laplace sd 3.21e-04 | load: cover in 0.72 out None, sd in 0.011 out None | unload: cover in 0.77, sd in 0.011
+rho=5 seed=3 cost/floor 0.97  lnFy err -6.02e-04  Laplace sd 3.09e-04 | load: cover in 0.66 out None, sd in 0.007 out None | unload: cover in 0.97, sd in 0.013
+rho=5 seed=4 cost/floor 1.48  lnFy err +4.43e-05  Laplace sd 4.65e-04 | load: cover in 0.09 out None, sd in 0.005 out None | unload: cover in 0.05, sd in 0.004
+ALLDONE 1.0 min

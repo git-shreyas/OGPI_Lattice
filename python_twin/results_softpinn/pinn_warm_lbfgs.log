@@ -1,0 +1,9 @@
+pretrain   5000  loss 4.805e-05  (84s)
+pretrain  10000  loss 2.133e-05  (169s)
+pretrain  15000  loss 6.764e-06  (255s)
+pretrain  20000  loss 4.291e-06  (340s)
+pretrain  25000  loss 3.709e-06  (427s)
+pretrain  30000  loss 3.545e-06  (514s)
+pretrained: e_u 0.0013  e_delta 0.0011  e_z 0.0062
+warm-lbfgs lbfgs  5000 loss 4.128e-01 eom 8.58e-04 cmp 8.50e-05 rate 4.18e-04 data 0.777 | frozen min-w 0.148 | lnFy err +0.043 (752s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT warm-lbfgs: lnFy err +0.0434 (after Adam +0.0000)  sim-cost/floor 7.12  heldout 5.27e-02 | final e_u 0.020 e_delta 0.044 e_z(lam_hat) 0.053 lam_hat 1.04  (21 min)

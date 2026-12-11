@@ -1,0 +1,2 @@
+# The Python environment is pinned in python_twin/requirements.txt.
+-r python_twin/requirements.txt

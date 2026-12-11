@@ -1,0 +1,16 @@
+S1 phi=  0.0: A=1.055  joints>=0.8Fy [10, 0, 10, 0]  max N/Fy [1.46 0.61 1.46 0.61]  nfail 0
+S1 phi= 22.5: A=1.054  joints>=0.8Fy [9, 2, 9, 2]  max N/Fy [1.4  0.87 1.4  0.88]  nfail 0
+S1 phi= 45.0: A=1.242  joints>=0.8Fy [11, 6, 11, 6]  max N/Fy [1.35 1.13 1.35 1.13]  nfail 0
+S1 phi= 67.5: A=1.641  joints>=0.8Fy [10, 10, 10, 10]  max N/Fy [1.53 1.54 1.53 1.54]  nfail 0
+S1 phi= 90.0: A=1.639  joints>=0.8Fy [5, 10, 5, 10]  max N/Fy [1.47 1.57 1.47 1.57]  nfail 0
+S2 rho=0.20: sd5 1.530e+00  sd_kappa 2.570e-01  sd_cond 1.501e-01
+S2 rho=0.35: sd5 4.745e-01  sd_kappa 6.911e-02  sd_cond 3.906e-02
+S2 rho=0.50: sd5 3.432e-01  sd_kappa 3.000e-02  sd_cond 1.665e-02
+S2 rho=1.00: sd5 1.278e-02  sd_kappa 3.034e-03  sd_cond 2.151e-03
+S2 rho=2.00: sd5 5.320e-04  sd_kappa 4.443e-04  sd_cond 3.073e-04
+S2 slope [0.2,0.5]: -2.40
+S3 phi=   0: sd(ln F_y face) 2.69e-03 2.79e+00 2.58e-03 2.86e+00
+S3 phi=  45: sd(ln F_y face) 8.81e-03 1.63e-02 8.65e-03 1.68e-02
+S3 phi=  90: sd(ln F_y face) 2.27e-02 2.36e-03 2.20e-02 2.40e-03
+S3 two records: 2.64e-03 2.28e-03 2.54e-03 2.32e-03
+elapsed 147s

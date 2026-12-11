@@ -1,0 +1,34 @@
+elapsed 37.4 min
+
+=== rho=0.5   (N=30 noise realisations, noise 3%, layout S5) ===
+ model H: mean err (ln) [ 0.0743 -0.0668  0.6224  0.0066  0.0016]
+          std (ln)      [0.2485 0.2272 1.134  0.522  0.0163]
+          held-out rel err: median 1.520e-03  (unmeasured DOFs 3.962e-03);  2x amplitude: median 3.408e-02  (max 2.878e-01)
+          LM iterations median 40, sims median 268, final cost median 2005
+ model L: mean err (ln) [-0.0165 -0.2117  7.824   6.5023  0.0102]
+          std (ln)      [0.0053 0.0042 0.     0.     0.0007]
+          held-out rel err: median 7.462e-03  (unmeasured DOFs 2.038e-02);  2x amplitude: median 1.007e-01  (max 1.013e-01)
+          LM iterations median 16, sims median 73, final cost median 2110
+ CRLB std (ln):  [0.004  0.0915 0.4557 0.1411 0.0021]
+
+=== rho=2.0   (N=30 noise realisations, noise 3%, layout S5) ===
+ model H: mean err (ln) [-0.0055  0.0012  0.0717 -0.0323  0.0025]
+          std (ln)      [0.03   0.0041 0.3882 0.1765 0.0932]
+          held-out rel err: median 3.262e-03  (unmeasured DOFs 5.448e-03);  2x amplitude: median 4.406e-03  (max 8.794e-01)
+          LM iterations median 11, sims median 78, final cost median 2015
+ model L: mean err (ln) [-0.7721  2.      7.824   6.5023  1.0138]
+          std (ln)      [0.0002 0.     0.     0.     0.001 ]
+          held-out rel err: median 5.459e-01  (unmeasured DOFs 9.026e-01);  2x amplitude: median 1.113e+00  (max 1.114e+00)
+          LM iterations median 29, sims median 143, final cost median 1230562
+ CRLB std (ln):  [0.0002 0.0003 0.001  0.0003 0.001 ]
+
+=== rho=5.0   (N=30 noise realisations, noise 3%, layout S5) ===
+ model H: mean err (ln) [-0.0038 -0.0304  0.0549  0.0444  0.0691]
+          std (ln)      [0.0204 0.1706 0.2971 0.239  0.4362]
+          held-out rel err: median 3.858e-03  (unmeasured DOFs 5.580e-03);  2x amplitude: median 4.122e-03  (max 7.832e-01)
+          LM iterations median 10, sims median 67, final cost median 2006
+ model L: mean err (ln) [-0.0931 -0.9883  7.824   6.5023  2.3807]
+          std (ln)      [0.0024 0.0005 0.     0.     0.0007]
+          held-out rel err: median 5.957e-01  (unmeasured DOFs 6.644e-01);  2x amplitude: median 8.161e-01  (max 8.172e-01)
+          LM iterations median 12, sims median 49, final cost median 1217188
+ CRLB std (ln):  [0.0003 0.0002 0.0006 0.0003 0.0012]

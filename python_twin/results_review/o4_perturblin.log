@@ -1,0 +1,7 @@
+perturblin rho=2.0 seed=0 oracle_lin lnFy err +0.015 cost/floor 1.995 heldout 2.89e-02 x2amp 3.42e-02 (10 it, 9s)
+perturblin rho=2.0 seed=0 nn_lin  lnFy err -0.035 cost/floor 125.854 heldout 2.70e-01 x2amp 1.81e-01 (14 it, 52s)
+perturblin rho=2.0 seed=1 oracle_lin lnFy err +0.015 cost/floor 2.019 heldout 2.89e-02 x2amp 3.42e-02 (11 it, 5s)
+perturblin rho=2.0 seed=1 nn_lin  lnFy err -0.040 cost/floor 403.903 heldout 4.41e-01 x2amp 3.33e-01 (10 it, 28s)
+perturblin rho=2.0 seed=2 oracle_lin lnFy err +0.015 cost/floor 1.963 heldout 2.89e-02 x2amp 3.40e-02 (9 it, 6s)
+perturblin rho=2.0 seed=2 nn_lin  lnFy err +0.010 cost/floor 1.696 heldout 2.46e-02 x2amp 3.15e-02 (40 it, 117s)
+elapsed 3.7 min

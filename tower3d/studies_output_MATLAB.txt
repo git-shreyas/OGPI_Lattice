@@ -1,0 +1,23 @@
+MATLAB Online run of ogpi3_studies (26 Nov 2026). Original diary: MATLAB Drive OGPI_Lattice/tower3d/studies_output.txt;
+results in studies_results.mat (R01, R23). Transcribed from the command window; Python twin: python_twin/run3d_studies.py.
+3D tower: 108 DOF, 152 members, 96 slip joints, steel 6913 kg, T = 6.0 s, dt = 1e-03 s
+S0 modes [Hz]: 2.4117 2.4954 2.5318 6.4799 7.1002 7.6686 (mass x 0.60 / torsion 0.73 / mass y 0.67 for modes 1-3)
+S1 (rho = 2): phi, A, joints >= 0.8Fy per face (y-, x+, y+, x-)
+   0.0  1.0546  10  0 10  0
+  22.5  1.0542   9  2  9  2
+  45.0  1.2424  11  6 11  6
+  67.5  1.6410  10 10 10 10
+  90.0  1.6386   5 10  5 10
+S2 (phi = 0): rho, sd(lnFy) 5-par, kappa known, others known
+  0.20 1.530e+00 2.570e-01 1.501e-01
+  0.35 4.745e-01 6.911e-02 3.906e-02
+  0.50 3.432e-01 3.000e-02 1.665e-02
+  1.00 1.278e-02 3.034e-03 2.151e-03
+  2.00 5.320e-04 4.443e-04 3.073e-04
+  slope of sd(lnFy|others) on [0.2, 0.5]: -2.40
+S3 (rho = 1.5; s_c, s_b, xi free; kappa known): sd(ln F_y,face) y-, x+, y+, x-
+  phi =  0: 0.0027 2.7855 0.0026 2.8566
+  phi = 45: 0.0088 0.0163 0.0086 0.0168
+  phi = 90: 0.0227 0.0024 0.0220 0.0024
+  two records (0 + 90): 0.0026 0.0023 0.0025 0.0023
+All values agree with the Python twin to the printed digits.

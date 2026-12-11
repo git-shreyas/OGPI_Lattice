@@ -1,0 +1,1291 @@
+{
+ "v0_over_deltay": {
+  "lattice": 1.6,
+  "tower": 1.0
+ },
+ "exp_change_dt_to_dt2_rate_max": 0.009,
+ "exp_change_dt2_to_dt4_rate_max": 0.006,
+ "exp_change_exact_max": 0.003,
+ "exp_change_dt_to_dt2_eps": {
+  "lattice BW m=2": 0.036,
+  "lattice BW m=4": 0.037,
+  "lattice Dahl m=1": -0.199,
+  "lattice Dahl i=2": null,
+  "tower BW m=2": 0.017,
+  "tower BW m=4": 0.025,
+  "tower Dahl m=1": -0.138
+ },
+ "exponents_table": {
+  "lattice BW m=2": {
+   "dt": [
+    -2.386,
+    0.121
+   ],
+   "dt2_eps": [
+    -2.35,
+    0.186
+   ],
+   "dt2_rate": [
+    -2.383,
+    0.123
+   ],
+   "dt4_rate": [
+    -2.381,
+    0.124
+   ],
+   "exact_dt": [
+    -2.119,
+    0.093
+   ],
+   "exact_dt2": [
+    -2.117,
+    0.094
+   ]
+  },
+  "lattice BW m=4": {
+   "dt": [
+    -4.355,
+    0.11
+   ],
+   "dt2_eps": [
+    -4.318,
+    0.171
+   ],
+   "dt2_rate": [
+    -4.35,
+    0.113
+   ],
+   "dt4_rate": [
+    -4.349,
+    0.114
+   ],
+   "exact_dt": [
+    -4.086,
+    0.094
+   ],
+   "exact_dt2": [
+    -4.086,
+    0.093
+   ]
+  },
+  "lattice Dahl m=1": {
+   "dt": [
+    -1.13,
+    0.047
+   ],
+   "dt2_eps": [
+    -1.329,
+    0.081
+   ],
+   "dt2_rate": [
+    -1.128,
+    0.047
+   ],
+   "dt4_rate": [
+    -1.126,
+    0.047
+   ],
+   "exact_dt": [
+    -1.039,
+    0.076
+   ],
+   "exact_dt2": [
+    -1.037,
+    0.075
+   ]
+  },
+  "lattice Dahl i=2": {
+   "dt": null,
+   "dt2_eps": [
+    -1.292,
+    0.089
+   ],
+   "dt2_rate": [
+    -1.089,
+    0.044
+   ],
+   "dt4_rate": [
+    -1.089,
+    0.044
+   ],
+   "exact_dt": null,
+   "exact_dt2": [
+    -1.008,
+    0.076
+   ]
+  },
+  "tower BW m=2": {
+   "dt": [
+    -2.301,
+    0.098
+   ],
+   "dt2_eps": [
+    -2.284,
+    0.148
+   ],
+   "dt2_rate": [
+    -2.296,
+    0.101
+   ],
+   "dt4_rate": [
+    -2.294,
+    0.102
+   ],
+   "exact_dt": [
+    -2.136,
+    0.1
+   ],
+   "exact_dt2": [
+    -2.135,
+    0.1
+   ]
+  },
+  "tower BW m=4": {
+   "dt": [
+    -4.262,
+    0.088
+   ],
+   "dt2_eps": [
+    -4.237,
+    0.142
+   ],
+   "dt2_rate": [
+    -4.253,
+    0.094
+   ],
+   "dt4_rate": [
+    -4.247,
+    0.098
+   ],
+   "exact_dt": [
+    -4.072,
+    0.085
+   ],
+   "exact_dt2": [
+    -4.07,
+    0.086
+   ]
+  },
+  "tower Dahl m=1": {
+   "dt": [
+    -1.169,
+    0.062
+   ],
+   "dt2_eps": [
+    -1.307,
+    0.046
+   ],
+   "dt2_rate": [
+    -1.166,
+    0.061
+   ],
+   "dt4_rate": [
+    -1.164,
+    0.061
+   ],
+   "exact_dt": [
+    -1.111,
+    0.096
+   ],
+   "exact_dt2": [
+    -1.108,
+    0.096
+   ]
+  }
+ },
+ "ratio_at_rho0p1": {
+  "lattice BW m=2": {
+   "dt": 0.936,
+   "dt2_eps": 0.969,
+   "dt2_rate": 0.939,
+   "dt4_rate": 0.94,
+   "exact_dt": 0.992,
+   "exact_dt2": 0.994
+  },
+  "lattice BW m=4": {
+   "dt": 0.98,
+   "dt2_eps": 0.991,
+   "dt2_rate": 0.981,
+   "dt4_rate": 0.985,
+   "exact_dt": 0.999,
+   "exact_dt2": 0.999
+  },
+  "lattice Dahl m=1": {
+   "dt": 0.485,
+   "dt2_eps": 0.345,
+   "dt2_rate": 0.486,
+   "dt4_rate": 0.486,
+   "exact_dt": 0.978,
+   "exact_dt2": 0.979
+  },
+  "lattice Dahl i=2": {
+   "dt2_eps": 0.327,
+   "dt2_rate": 0.462,
+   "dt4_rate": 0.462,
+   "exact_dt2": 0.978
+  },
+  "tower BW m=2": {
+   "dt": 0.982,
+   "dt2_eps": 0.992,
+   "dt2_rate": 0.985,
+   "dt4_rate": 0.987,
+   "exact_dt": 0.996,
+   "exact_dt2": 0.997
+  },
+  "tower BW m=4": {
+   "dt": 0.889,
+   "dt2_eps": 0.873,
+   "dt2_rate": 0.861,
+   "dt4_rate": 0.859,
+   "exact_dt": 0.93,
+   "exact_dt2": 0.946
+  },
+  "tower Dahl m=1": {
+   "dt": 0.54,
+   "dt2_eps": 0.37,
+   "dt2_rate": 0.54,
+   "dt4_rate": 0.541,
+   "exact_dt": 0.982,
+   "exact_dt2": 0.985
+  }
+ },
+ "ratio_range_window": {
+  "lattice BW m=2": {
+   "dt": [
+    0.398,
+    0.936
+   ],
+   "dt2_eps": [
+    0.362,
+    0.969
+   ],
+   "dt2_rate": [
+    0.398,
+    0.939
+   ],
+   "dt4_rate": [
+    0.398,
+    0.94
+   ],
+   "exact_dt": [
+    0.428,
+    0.992
+   ],
+   "exact_dt2": [
+    0.429,
+    0.994
+   ]
+  },
+  "lattice BW m=4": {
+   "dt": [
+    0.62,
+    0.98
+   ],
+   "dt2_eps": [
+    0.607,
+    0.991
+   ],
+   "dt2_rate": [
+    0.62,
+    0.981
+   ],
+   "dt4_rate": [
+    0.621,
+    0.985
+   ],
+   "exact_dt": [
+    0.633,
+    0.999
+   ],
+   "exact_dt2": [
+    0.635,
+    0.999
+   ]
+  },
+  "lattice Dahl m=1": {
+   "dt": [
+    0.387,
+    0.662
+   ],
+   "dt2_eps": [
+    0.345,
+    0.491
+   ],
+   "dt2_rate": [
+    0.387,
+    0.663
+   ],
+   "dt4_rate": [
+    0.387,
+    0.663
+   ],
+   "exact_dt": [
+    0.4,
+    0.978
+   ],
+   "exact_dt2": [
+    0.399,
+    0.979
+   ]
+  },
+  "lattice Dahl i=2": {
+   "dt2_eps": [
+    0.327,
+    0.481
+   ],
+   "dt2_rate": [
+    0.462,
+    0.634
+   ],
+   "dt4_rate": [
+    0.462,
+    0.634
+   ],
+   "exact_dt2": [
+    0.504,
+    0.978
+   ]
+  },
+  "tower BW m=2": {
+   "dt": [
+    0.592,
+    0.982
+   ],
+   "dt2_eps": [
+    0.547,
+    0.992
+   ],
+   "dt2_rate": [
+    0.592,
+    0.985
+   ],
+   "dt4_rate": [
+    0.592,
+    0.987
+   ],
+   "exact_dt": [
+    0.629,
+    0.996
+   ],
+   "exact_dt2": [
+    0.629,
+    0.997
+   ]
+  },
+  "tower BW m=4": {
+   "dt": [
+    0.764,
+    0.924
+   ],
+   "dt2_eps": [
+    0.732,
+    0.973
+   ],
+   "dt2_rate": [
+    0.764,
+    0.931
+   ],
+   "dt4_rate": [
+    0.764,
+    0.933
+   ],
+   "exact_dt": [
+    0.792,
+    0.999
+   ],
+   "exact_dt2": [
+    0.792,
+    0.998
+   ]
+  },
+  "tower Dahl m=1": {
+   "dt": [
+    0.487,
+    0.752
+   ],
+   "dt2_eps": [
+    0.37,
+    0.609
+   ],
+   "dt2_rate": [
+    0.488,
+    0.755
+   ],
+   "dt4_rate": [
+    0.489,
+    0.756
+   ],
+   "exact_dt": [
+    0.494,
+    0.982
+   ],
+   "exact_dt2": [
+    0.494,
+    0.985
+   ]
+  }
+ },
+ "bounds_factor": {
+  "dt->dt2_eps lattice": {
+   "stick": [
+    0.834,
+    1.983
+   ],
+   "slip": [
+    0.97,
+    1.034
+   ]
+  },
+  "dt->dt2_eps tower": {
+   "stick": [
+    0.704,
+    1.548
+   ],
+   "slip": [
+    0.974,
+    1.012
+   ]
+  },
+  "dt->dt2_rate lattice": {
+   "stick": [
+    0.993,
+    1.015
+   ],
+   "slip": [
+    0.987,
+    1.008
+   ]
+  },
+  "dt->dt2_rate tower": {
+   "stick": [
+    0.987,
+    1.017
+   ],
+   "slip": [
+    0.986,
+    1.011
+   ]
+  },
+  "dt2_rate->dt4_rate lattice": {
+   "stick": [
+    0.997,
+    1.008
+   ],
+   "slip": [
+    0.992,
+    1.004
+   ]
+  },
+  "dt2_rate->dt4_rate tower": {
+   "stick": [
+    0.995,
+    1.009
+   ],
+   "slip": [
+    0.991,
+    1.006
+   ]
+  },
+  "exact_dt->exact_dt2 lattice": {
+   "stick": [
+    0.978,
+    1.404
+   ],
+   "slip": [
+    0.988,
+    1.014
+   ]
+  },
+  "exact_dt->exact_dt2 tower": {
+   "stick": [
+    0.937,
+    1.045
+   ],
+   "slip": [
+    0.98,
+    1.021
+   ]
+  }
+ },
+ "bounds_factor_range_dt_dt2_rate": [
+  0.986,
+  1.017
+ ],
+ "bounds_factor_range_dt2_rate_dt4_rate": [
+  0.991,
+  1.009
+ ],
+ "maps_rhoF_max_abs": {
+  "dt_vs_dt2_eps": 0.046,
+  "dt_vs_dt2_rate": 0.002,
+  "dt2_rate_vs_dt4_rate": 0.001
+ },
+ "tower_map_rhoF": {
+  "4.0": {
+   "dt": 0.869,
+   "dt2_eps": 0.855,
+   "dt2_rate": 0.871
+  },
+  "8.0": {
+   "dt": 0.828,
+   "dt2_eps": 0.813,
+   "dt2_rate": 0.829
+  },
+  "16.0": {
+   "dt": 0.791,
+   "dt2_eps": 0.771,
+   "dt2_rate": 0.793
+  },
+  "32.0": {
+   "dt": 0.767,
+   "dt2_eps": 0.713,
+   "dt2_rate": 0.768
+  }
+ },
+ "tower_map_rhoF_max_abs_dt_vs_dt2_rate": 0.002,
+ "design_max_abs": {
+  "dt_vs_dt2_eps": {
+   "0.1": 0.067,
+   "0.03": 0.054,
+   "0.01": 0.013
+  },
+  "dt_vs_dt2_rate": {
+   "0.1": 0.003,
+   "0.03": 0.002,
+   "0.01": 0.002
+  }
+ },
+ "design_q_p_max_abs_dt_vs_dt2_rate": {
+  "q": 0.04,
+  "p": 0.0,
+  "f": 0.005
+ },
+ "boundaries_max_abs": {
+  "dt_vs_dt2_eps": {
+   "rho_lin_1p5": 0.04,
+   "rho_lin_cstar": 0.032,
+   "pred_cstar": 0.013
+  },
+  "dt_vs_dt2_rate": {
+   "rho_lin_1p5": 0.002,
+   "rho_lin_cstar": 0.002,
+   "pred_cstar": 0.003
+  }
+ },
+ "brackets_max_abs_dt_vs_dt2_rate": 0.002,
+ "cor2_within_0p10": {
+  "dt": 11,
+  "dt2_eps": 9,
+  "dt2_rate": 11
+ },
+ "containment_same_dt_vs_dt2_rate": true,
+ "mismatch": [
+  {
+   "law": "BW m=2",
+   "rho": 0.1,
+   "paper_data": 0.00059,
+   "step_only_same_v0": 0.00058,
+   "rate_scale_only": 1e-05
+  },
+  {
+   "law": "BW m=2",
+   "rho": 0.5,
+   "paper_data": 0.0035,
+   "step_only_same_v0": 0.00071,
+   "rate_scale_only": 0.00327
+  },
+  {
+   "law": "BW m=2",
+   "rho": 2.0,
+   "paper_data": 0.00681,
+   "step_only_same_v0": 0.00511,
+   "rate_scale_only": 0.00439
+  },
+  {
+   "law": "BW m=2",
+   "rho": 5.0,
+   "paper_data": 0.00621,
+   "step_only_same_v0": 0.00553,
+   "rate_scale_only": 0.00241
+  },
+  {
+   "law": "Dahl m=1",
+   "rho": 0.1,
+   "paper_data": 0.00577,
+   "step_only_same_v0": 0.00075,
+   "rate_scale_only": 0.00565
+  },
+  {
+   "law": "Dahl m=1",
+   "rho": 0.5,
+   "paper_data": 0.01602,
+   "step_only_same_v0": 0.0017,
+   "rate_scale_only": 0.01561
+  },
+  {
+   "law": "Dahl m=1",
+   "rho": 2.0,
+   "paper_data": 0.01027,
+   "step_only_same_v0": 0.00574,
+   "rate_scale_only": 0.00833
+  },
+  {
+   "law": "Dahl m=1",
+   "rho": 5.0,
+   "paper_data": 0.00812,
+   "step_only_same_v0": 0.00673,
+   "rate_scale_only": 0.00352
+  }
+ ],
+ "marginal": {
+  "exact dt*1 lattice BW m=2": {
+   "cond": [
+    -2.03,
+    0.012
+   ],
+   "kappa_known": [
+    -2.092,
+    0.033
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.35
+   ],
+   "max_spread_two_smallest_h": 9.882,
+   "max_spread_three_smallest_h": 89.492
+  },
+  "exact dt*1 lattice BW m=4": {
+   "cond": [
+    -4.006,
+    0.003
+   ],
+   "kappa_known": [
+    -4.01,
+    0.007
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.1
+   ],
+   "max_spread_two_smallest_h": 11.473,
+   "max_spread_three_smallest_h": 63.532
+  },
+  "exact dt*1 lattice Dahl m=1": {
+   "cond": [
+    -0.967,
+    0.006
+   ],
+   "kappa_known": [
+    -1.234,
+    0.054
+   ],
+   "marginal_resolved": [
+    -1.943,
+    0.033
+   ],
+   "resolved_rho": [
+    0.2,
+    0.25,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.395,
+   "max_spread_three_smallest_h": 1.898
+  },
+  "exact dt*1 lattice Dahl i=2": {
+   "cond": [
+    -0.932,
+    0.009
+   ],
+   "kappa_known": [
+    -1.314,
+    0.055
+   ],
+   "marginal_resolved": [
+    -1.934,
+    0.059
+   ],
+   "resolved_rho": [
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.099,
+   "max_spread_three_smallest_h": 1.331
+  },
+  "exact dt*1 tower BW m=2": {
+   "cond": [
+    -2.039,
+    0.014
+   ],
+   "kappa_known": [
+    -2.055,
+    0.019
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [],
+   "max_spread_two_smallest_h": 10.453,
+   "max_spread_three_smallest_h": 65.365
+  },
+  "exact dt*1 tower BW m=4": {
+   "cond": [
+    -3.998,
+    0.009
+   ],
+   "kappa_known": [
+    -3.983,
+    0.023
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.14
+   ],
+   "max_spread_two_smallest_h": 9.495,
+   "max_spread_three_smallest_h": 16.376
+  },
+  "exact dt*1 tower Dahl m=1": {
+   "cond": [
+    -1.013,
+    0.015
+   ],
+   "kappa_known": [
+    -1.104,
+    0.032
+   ],
+   "marginal_resolved": [
+    -1.964,
+    0.038
+   ],
+   "resolved_rho": [
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.124,
+   "max_spread_three_smallest_h": 2.856
+  },
+  "exact dt*0.5 lattice BW m=2": {
+   "cond": [
+    -2.028,
+    0.012
+   ],
+   "kappa_known": [
+    -2.092,
+    0.033
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.35
+   ],
+   "max_spread_two_smallest_h": 7.396,
+   "max_spread_three_smallest_h": 67.89
+  },
+  "exact dt*0.5 lattice BW m=4": {
+   "cond": [
+    -4.006,
+    0.003
+   ],
+   "kappa_known": [
+    -4.01,
+    0.007
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.1
+   ],
+   "max_spread_two_smallest_h": 11.944,
+   "max_spread_three_smallest_h": 83.073
+  },
+  "exact dt*0.5 lattice Dahl m=1": {
+   "cond": [
+    -0.965,
+    0.006
+   ],
+   "kappa_known": [
+    -1.232,
+    0.054
+   ],
+   "marginal_resolved": [
+    -2.008,
+    0.05
+   ],
+   "resolved_rho": [
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.067,
+   "max_spread_three_smallest_h": 1.697
+  },
+  "exact dt*0.5 lattice Dahl i=2": {
+   "cond": [
+    -0.93,
+    0.008
+   ],
+   "kappa_known": [
+    -1.313,
+    0.055
+   ],
+   "marginal_resolved": [
+    -1.951,
+    0.026
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.026,
+   "max_spread_three_smallest_h": 1.198
+  },
+  "exact dt*0.5 tower BW m=2": {
+   "cond": [
+    -2.038,
+    0.014
+   ],
+   "kappa_known": [
+    -2.055,
+    0.02
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [],
+   "max_spread_two_smallest_h": 10.332,
+   "max_spread_three_smallest_h": 71.191
+  },
+  "exact dt*0.5 tower BW m=4": {
+   "cond": [
+    -3.996,
+    0.012
+   ],
+   "kappa_known": [
+    -3.989,
+    0.018
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.14
+   ],
+   "max_spread_two_smallest_h": 9.363,
+   "max_spread_three_smallest_h": 16.004
+  },
+  "exact dt*0.5 tower Dahl m=1": {
+   "cond": [
+    -1.011,
+    0.015
+   ],
+   "kappa_known": [
+    -1.102,
+    0.032
+   ],
+   "marginal_resolved": [
+    -1.973,
+    0.024
+   ],
+   "resolved_rho": [
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.093,
+   "max_spread_three_smallest_h": 2.868
+  },
+  "near1e-4 dt*1 lattice BW m=2": {
+   "cond": [
+    -2.242,
+    0.065
+   ],
+   "kappa_known": [
+    -2.121,
+    0.021
+   ],
+   "marginal_resolved": [
+    -0.555,
+    0.582
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.033,
+   "max_spread_three_smallest_h": 5.036
+  },
+  "near1e-4 dt*1 lattice BW m=4": {
+   "cond": [
+    -4.213,
+    0.057
+   ],
+   "kappa_known": [
+    -4.052,
+    0.011
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.1
+   ],
+   "max_spread_two_smallest_h": 9.338,
+   "max_spread_three_smallest_h": 61.123
+  },
+  "near1e-4 dt*1 lattice Dahl m=1": {
+   "cond": [
+    -0.955,
+    0.008
+   ],
+   "kappa_known": [
+    -1.231,
+    0.056
+   ],
+   "marginal_resolved": [
+    -1.796,
+    0.093
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.047,
+   "max_spread_three_smallest_h": 1.523
+  },
+  "near1e-4 dt*1 lattice Dahl i=2": {
+   "cond": [
+    -0.919,
+    0.011
+   ],
+   "kappa_known": [
+    -1.311,
+    0.057
+   ],
+   "marginal_resolved": [
+    -1.833,
+    0.057
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.017,
+   "max_spread_three_smallest_h": 1.178
+  },
+  "near1e-4 dt*1 tower BW m=2": {
+   "cond": [
+    -2.135,
+    0.027
+   ],
+   "kappa_known": [
+    -2.087,
+    0.022
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [],
+   "max_spread_two_smallest_h": 2.72,
+   "max_spread_three_smallest_h": 11.112
+  },
+  "near1e-4 dt*1 tower BW m=4": {
+   "cond": [
+    -4.108,
+    0.03
+   ],
+   "kappa_known": [
+    -4.063,
+    0.013
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.14
+   ],
+   "max_spread_two_smallest_h": 9.49,
+   "max_spread_three_smallest_h": 16.325
+  },
+  "near1e-4 dt*1 tower Dahl m=1": {
+   "cond": [
+    -1.004,
+    0.016
+   ],
+   "kappa_known": [
+    -1.1,
+    0.034
+   ],
+   "marginal_resolved": [
+    -1.92,
+    0.035
+   ],
+   "resolved_rho": [
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.081,
+   "max_spread_three_smallest_h": 2.698
+  },
+  "near1e-4 dt*0.5 lattice BW m=2": {
+   "cond": [
+    -2.243,
+    0.065
+   ],
+   "kappa_known": [
+    -2.122,
+    0.021
+   ],
+   "marginal_resolved": [
+    -0.547,
+    0.581
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.036,
+   "max_spread_three_smallest_h": 4.981
+  },
+  "near1e-4 dt*0.5 lattice BW m=4": {
+   "cond": [
+    -4.215,
+    0.057
+   ],
+   "kappa_known": [
+    -4.054,
+    0.011
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.1
+   ],
+   "max_spread_two_smallest_h": 9.322,
+   "max_spread_three_smallest_h": 60.806
+  },
+  "near1e-4 dt*0.5 lattice Dahl m=1": {
+   "cond": [
+    -0.953,
+    0.008
+   ],
+   "kappa_known": [
+    -1.229,
+    0.055
+   ],
+   "marginal_resolved": [
+    -1.794,
+    0.093
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.047,
+   "max_spread_three_smallest_h": 1.523
+  },
+  "near1e-4 dt*0.5 lattice Dahl i=2": {
+   "cond": [
+    -0.917,
+    0.01
+   ],
+   "kappa_known": [
+    -1.31,
+    0.057
+   ],
+   "marginal_resolved": [
+    -1.832,
+    0.057
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.017,
+   "max_spread_three_smallest_h": 1.178
+  },
+  "smooth dt*1 lattice BW m=2": {
+   "cond": [
+    -2.26,
+    0.083
+   ],
+   "kappa_known": [
+    -2.425,
+    0.066
+   ],
+   "marginal_resolved": [
+    -2.985,
+    0.233
+   ],
+   "resolved_rho": [
+    0.14,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.939,
+   "max_spread_three_smallest_h": 14.443
+  },
+  "smooth dt*1 lattice BW m=4": {
+   "cond": [
+    -4.25,
+    0.065
+   ],
+   "kappa_known": [
+    -4.172,
+    0.026
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.1
+   ],
+   "max_spread_two_smallest_h": 6.769,
+   "max_spread_three_smallest_h": 11.676
+  },
+  "smooth dt*1 lattice Dahl m=1": {
+   "cond": [
+    -1.131,
+    0.053
+   ],
+   "kappa_known": [
+    -1.199,
+    0.031
+   ],
+   "marginal_resolved": [
+    -1.039,
+    0.119
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.011,
+   "max_spread_three_smallest_h": 1.143
+  },
+  "smooth dt*1 lattice Dahl i=2": {
+   "cond": [
+    -1.09,
+    0.053
+   ],
+   "kappa_known": [
+    -1.281,
+    0.03
+   ],
+   "marginal_resolved": [
+    -1.156,
+    0.139
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.006,
+   "max_spread_three_smallest_h": 1.064
+  },
+  "smooth dt*1 tower BW m=2": {
+   "cond": [
+    -2.207,
+    0.063
+   ],
+   "kappa_known": [
+    -2.233,
+    0.063
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 7.112,
+   "max_spread_three_smallest_h": 13.795
+  },
+  "smooth dt*1 tower BW m=4": {
+   "cond": [
+    -4.194,
+    0.072
+   ],
+   "kappa_known": [
+    -4.158,
+    0.075
+   ],
+   "marginal_resolved": null,
+   "resolved_rho": [
+    0.14
+   ],
+   "max_spread_two_smallest_h": 5.7,
+   "max_spread_three_smallest_h": 8.884
+  },
+  "smooth dt*1 tower Dahl m=1": {
+   "cond": [
+    -1.117,
+    0.024
+   ],
+   "kappa_known": [
+    -1.064,
+    0.021
+   ],
+   "marginal_resolved": [
+    -1.288,
+    0.077
+   ],
+   "resolved_rho": [
+    0.1,
+    0.14,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+   ],
+   "max_spread_two_smallest_h": 1.034,
+   "max_spread_three_smallest_h": 1.879
+  }
+ },
+ "dahl_marginal_slope_range": {
+  "exact": [
+   -2.008,
+   -1.934
+  ],
+  "near_exact_eps1e-4": [
+   -1.92,
+   -1.794
+  ],
+  "default_eps1e-3": [
+   -1.288,
+   -1.039
+  ]
+ },
+ "bw_exact_max_spread_two_smallest_h": [
+  7.396,
+  11.944
+ ]
+}

@@ -1,0 +1,4 @@
+jointlin rho=2.0 seed=0 nn_lin  lnFy err -0.206 cost/floor 518.280 heldout 5.01e-01 x2amp 3.61e-01 (12 it, 146s)
+jointlin rho=2.0 seed=1 nn_lin  lnFy err +0.005 cost/floor 4.070 heldout 6.12e-02 x2amp 5.49e-02 (40 it, 424s)
+jointlin rho=2.0 seed=2 nn_lin  lnFy err -0.004 cost/floor 139.578 heldout 4.20e-01 x2amp 2.38e-01 (18 it, 185s)
+elapsed 12.6 min

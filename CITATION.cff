@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper given under preferred-citation."
+type: software
+title: "OGPI_Lattice: code and results for 'Operator-guided neural closures for smooth single-state hysteretic joint laws'"
+authors:
+  - given-names: "Shreyas"
+    family-names: "A V"
+  - given-names: "M B"
+    family-names: "Ananthayya"
+  - given-names: "P K"
+    family-names: "Umesha"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+keywords:
+  - neural closure
+  - hysteresis
+  - bolted joints
+  - Fisher information
+  - physics-informed neural network
+  - steel lattice towers
+preferred-citation:
+  type: article
+  title: "Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty"
+  authors:
+    - given-names: "Shreyas"
+      family-names: "A V"
+    - given-names: "M B"
+      family-names: "Ananthayya"
+    - given-names: "P K"
+      family-names: "Umesha"
+  journal: "Computer Methods in Applied Mechanics and Engineering"
+  status: submitted

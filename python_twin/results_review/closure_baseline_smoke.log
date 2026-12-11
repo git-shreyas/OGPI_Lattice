@@ -1,0 +1,6 @@
+== baseline  rhos [2.0]  seeds [0]  truths ['bw2', 'dahl2']  smoke True
+bw2 rho=2 seed=0 gbw   IN  lnFy err -0.0027 (sd 2.9e-04) cost/floor 2.100 heldout 2.37e-02 x2amp 1.65e-02 h err 0.161/0.161 shape n=1.845 beta=0.584 it 2 restarts 0 (2s)
+bw2 rho=2 seed=0 gdahl out lnFy err +0.0071 (sd 3.2e-04) cost/floor 46.971 heldout 1.55e-01 x2amp 9.29e-02 h err 0.980/0.980 shape i=1.000 it 2 restarts 0 (2s)
+dahl2 rho=2 seed=0 gbw   out lnFy err -0.0442 (sd 2.8e-04) cost/floor 114.111 heldout 2.54e-01 x2amp 1.52e-01 h err 1.799/1.799 shape n=1.000 beta=0.982 it 2 restarts 0 (2s)
+dahl2 rho=2 seed=0 gdahl IN  lnFy err -0.0673 (sd 6.2e-04) cost/floor 5.971 heldout 3.91e-02 x2amp 6.49e-02 h err 0.371/0.371 shape i=1.837 it 2 restarts 0 (2s)
+ALLDONE baseline 0.1 min

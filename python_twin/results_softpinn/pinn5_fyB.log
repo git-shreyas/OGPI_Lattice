@@ -1,0 +1,13 @@
+causal100_truelaw_fyscaled rho2 s2 adam     1 loss 8.967e+02 eom 1.11e+04 cmp 9.07e-01 rate 8.84e-01 data 14503.097 | eps 0.01 min-w 0.000 | lnFy err -0.319 (2s)
+causal100_truelaw_fyscaled rho2 s2 adam  2000 loss 4.481e+00 eom 2.74e+01 cmp 3.83e-02 rate 3.80e-03 data 2236.904 | eps 0.01 min-w 0.000 | lnFy err -0.771 (148s)
+causal100_truelaw_fyscaled rho2 s2 adam  4000 loss 6.963e+00 eom 9.13e+00 cmp 1.71e-02 rate 4.97e-03 data 2190.301 | eps 0.01 min-w 0.000 | lnFy err +0.501 (359s)
+causal100_truelaw_fyscaled rho2 s2 adam  6000 loss 4.816e+00 eom 6.86e+00 cmp 1.09e-02 rate 7.15e-02 data 1205.846 | eps 0.01 min-w 0.000 | lnFy err +0.218 (575s)
+causal100_truelaw_fyscaled rho2 s2 adam  8000 loss 2.091e+00 eom 1.62e-02 cmp 1.23e-03 rate 2.95e-03 data 1.296 | eps 0.01 min-w 0.365 | lnFy err +0.082 (790s)
+causal100_truelaw_fyscaled rho2 s2 adam 10000 loss 1.660e+00 eom 8.85e-03 cmp 6.36e-04 rate 1.25e-03 data 1.246 | eps 0.01 min-w 0.490 | lnFy err +0.071 (1002s)
+causal100_truelaw_fyscaled rho2 s2 adam 12000 loss 1.305e+00 eom 5.98e-03 cmp 4.58e-04 rate 8.73e-04 data 0.929 | eps 0.01 min-w 0.599 | lnFy err +0.061 (1187s)
+causal100_truelaw_fyscaled rho2 s2 adam 14000 loss 1.115e+00 eom 3.90e-03 cmp 3.47e-04 rate 7.24e-04 data 0.866 | eps 0.01 min-w 0.655 | lnFy err +0.051 (1369s)
+causal100_truelaw_fyscaled rho2 s2 adam 16000 loss 9.207e-01 eom 1.65e-03 cmp 2.96e-04 rate 6.21e-04 data 0.826 | eps 0.01 min-w 0.714 | lnFy err +0.044 (1551s)
+causal100_truelaw_fyscaled rho2 s2 adam 18000 loss 8.626e-01 eom 1.08e-03 cmp 2.67e-04 rate 4.87e-04 data 0.820 | eps 0.01 min-w 0.732 | lnFy err +0.041 (1735s)
+causal100_truelaw_fyscaled rho2 s2 adam 20000 loss 8.344e-01 eom 9.97e-04 cmp 2.35e-04 rate 4.48e-04 data 0.797 | eps 0.01 min-w 0.741 | lnFy err +0.037 (1916s)
+causal100_truelaw_fyscaled rho2 s2 lbfgs  5000 loss 7.172e-01 eom 2.00e-04 cmp 1.20e-04 rate 2.75e-04 data 0.767 | frozen min-w 0.739 | lnFy err +0.007 (2830s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=2 causal100_truelaw_fyscaled: lnFy err +0.007 (after Adam +0.037)  sim-cost/floor 47.59  heldout 1.55e-01  x2amp 9.49e-02  (2830s)

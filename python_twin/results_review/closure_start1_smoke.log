@@ -1,0 +1,6 @@
+== start1  rhos [2.0]  seeds [0]  smoke True
+start1 bw2 opt=1 rho=2 seed=0 oracle lnFy err -1.8789 cost/floor 2067.568 heldout 1.00e+00 x2amp 1.19e+00 it 2 (3s)
+start1 bw2 opt=1 rho=2 seed=0 nn     lnFy err +0.0367 cost/floor 153.983 heldout 2.31e-01 x2amp 1.95e-01 it 2 (5s) | first 153.98 restarts 0 | h err in (max) 3.475/7.788  band cover in 0.22/0.04 out None/None  sd in 0.012/0.045  sd lnFy 5.33e-04
+start1 bw2 opt=-1 rho=2 seed=0 oracle lnFy err -0.3042 cost/floor 284.617 heldout 3.39e-01 x2amp 4.26e-01 it 2 (2s)
+start1 bw2 opt=-1 rho=2 seed=0 nn     lnFy err -0.2035 cost/floor 1301.046 heldout 8.06e-01 x2amp 6.57e-01 it 2 (6s) | first 1301.05 restarts 0 | h err in (max) 0.769/2.625  band cover in 0.01/0.01 out None/None  sd in 0.000/0.000  sd lnFy 2.43e-04
+ALLDONE start1 0.3 min

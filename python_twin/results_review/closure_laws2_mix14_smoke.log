@@ -1,0 +1,5 @@
+== laws2_mix14  rhos [2.0]  seeds [0]  smoke True
+laws2_mix14 mix14  rho=2 seed=0 oracle lnFy err +0.0053 cost/floor 1.143 heldout 8.49e-03 x2amp 7.54e-03 it 2 (2s)
+laws2_mix14 mix14  rho=2 seed=0 mis    lnFy err +0.0148 cost/floor 46.152 heldout 1.55e-01 x2amp 9.44e-02 it 2 (2s)
+laws2_mix14 mix14  rho=2 seed=0 nn     lnFy err +0.0216 cost/floor 220.572 heldout 3.48e-01 x2amp 2.12e-01 it 2 (6s) | first 220.57 restarts 0 | h err in (max) 0.764/0.743  band cover in 0.04/0.04 out None/None  sd in 0.009/0.007  sd lnFy 1.62e-03
+ALLDONE laws2_mix14 0.2 min

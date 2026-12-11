@@ -1,0 +1,13 @@
+lra s1 adam     1 loss 1.222e+06 eom 1.19e+04 cmp 7.89e-01 rate 1.93e+00 data 9741.495 | lam 1 5e+05 2.2e+05 40 | lnFy err -0.327 (3s)
+lra s1 adam  2000 loss 6.939e+02 eom 8.45e+01 cmp 6.23e-05 rate 7.14e-05 data 1.428 | lam 1 9.8e+05 2.5e+06 2.6e+02 | lnFy err -0.206 (71s)
+lra s1 adam  4000 loss 1.399e+03 eom 6.71e+01 cmp 4.22e-05 rate 3.97e-06 data 0.843 | lam 1 1.1e+06 1.5e+07 1.5e+03 | lnFy err -0.101 (144s)
+lra s1 adam  6000 loss 4.288e+03 eom 7.22e+01 cmp 2.78e-05 rate 1.44e-06 data 0.779 | lam 1 1.8e+06 4e+07 5.3e+03 | lnFy err +0.009 (226s)
+lra s1 adam  8000 loss 6.904e+03 eom 7.12e+01 cmp 1.90e-05 rate 6.46e-07 data 0.803 | lam 1 3.5e+06 1e+08 8.3e+03 | lnFy err +0.071 (315s)
+lra s1 adam 10000 loss 6.821e+03 eom 7.07e+01 cmp 1.16e-05 rate 4.00e-07 data 0.762 | lam 1 4.2e+06 1.5e+08 8.7e+03 | lnFy err +0.113 (401s)
+lra s1 adam 12000 loss 5.817e+03 eom 6.57e+01 cmp 8.47e-06 rate 2.45e-07 data 0.759 | lam 1 4.3e+06 1.8e+08 7.5e+03 | lnFy err +0.149 (485s)
+lra s1 adam 14000 loss 5.508e+03 eom 6.39e+01 cmp 7.13e-06 rate 1.98e-07 data 0.756 | lam 1 4.5e+06 1.9e+08 7.1e+03 | lnFy err +0.176 (571s)
+lra s1 adam 16000 loss 4.650e+03 eom 5.84e+01 cmp 5.08e-06 rate 1.49e-07 data 0.758 | lam 1 5.1e+06 2.3e+08 6e+03 | lnFy err +0.197 (656s)
+lra s1 adam 18000 loss 4.318e+03 eom 5.61e+01 cmp 4.16e-06 rate 1.07e-07 data 0.753 | lam 1 5.6e+06 3.1e+08 5.6e+03 | lnFy err +0.214 (743s)
+lra s1 adam 20000 loss 3.931e+03 eom 5.16e+01 cmp 3.31e-06 rate 7.84e-08 data 0.752 | lam 1 6.4e+06 4.1e+08 5.1e+03 | lnFy err +0.226 (831s)
+lra s1 lbfgs  5000 loss 3.732e+03 eom 2.61e+01 cmp 1.01e-06 rate 9.97e-09 data 0.726 | lam frozen | lnFy err +2.574 (1262s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=1 lra: lnFy err +2.574 (after Adam +0.226)  sim-cost/floor 2467.87  heldout 9.89e-01  x2amp 2.11e+00  (1262s)

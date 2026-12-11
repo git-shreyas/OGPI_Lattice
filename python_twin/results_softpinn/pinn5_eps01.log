@@ -1,0 +1,13 @@
+causal100_truelaw_eps0.1 rho2 s0 adam     1 loss 8.024e+02 eom 1.51e+04 cmp 9.63e-01 rate 1.10e+00 data 9595.973 | eps 0.1 min-w 0.000 | lnFy err +0.346 (2s)
+causal100_truelaw_eps0.1 rho2 s0 adam  2000 loss 9.203e-01 eom 2.43e+02 cmp 2.29e-01 rate 3.10e-02 data 2691.204 | eps 0.1 min-w 0.000 | lnFy err +1.374 (149s)
+causal100_truelaw_eps0.1 rho2 s0 adam  4000 loss 5.758e-01 eom 4.59e+01 cmp 1.60e-01 rate 2.28e-03 data 2361.313 | eps 0.1 min-w 0.000 | lnFy err +2.528 (361s)
+causal100_truelaw_eps0.1 rho2 s0 adam  6000 loss 4.630e-01 eom 2.15e+01 cmp 2.55e-02 rate 5.94e-04 data 2263.809 | eps 0.1 min-w 0.000 | lnFy err +2.530 (577s)
+causal100_truelaw_eps0.1 rho2 s0 adam  8000 loss 4.275e-01 eom 5.96e+00 cmp 4.89e-03 rate 9.26e-05 data 2227.636 | eps 0.1 min-w 0.000 | lnFy err +3.037 (794s)
+causal100_truelaw_eps0.1 rho2 s0 adam 10000 loss 4.496e-01 eom 6.90e+00 cmp 5.09e-03 rate 5.55e-05 data 2539.960 | eps 0.1 min-w 0.000 | lnFy err +3.421 (1007s)
+causal100_truelaw_eps0.1 rho2 s0 adam 12000 loss 5.599e-01 eom 9.12e+00 cmp 3.03e-03 rate 5.36e-05 data 4047.578 | eps 0.1 min-w 0.000 | lnFy err +3.562 (1192s)
+causal100_truelaw_eps0.1 rho2 s0 adam 14000 loss 9.056e-01 eom 9.56e+00 cmp 3.48e-03 rate 8.60e-05 data 3534.594 | eps 0.1 min-w 0.000 | lnFy err +3.713 (1375s)
+causal100_truelaw_eps0.1 rho2 s0 adam 16000 loss 4.787e-01 eom 1.20e+01 cmp 3.90e-03 rate 1.43e-04 data 3759.856 | eps 0.1 min-w 0.000 | lnFy err +3.819 (1558s)
+causal100_truelaw_eps0.1 rho2 s0 adam 18000 loss 5.904e-01 eom 1.05e+01 cmp 4.66e-03 rate 1.49e-04 data 2865.632 | eps 0.1 min-w 0.000 | lnFy err +4.003 (1743s)
+causal100_truelaw_eps0.1 rho2 s0 adam 20000 loss 5.555e-01 eom 1.03e+01 cmp 5.19e-03 rate 1.18e-04 data 2565.860 | eps 0.1 min-w 0.000 | lnFy err +4.136 (1922s)
+causal100_truelaw_eps0.1 rho2 s0 lbfgs  5000 loss 2.198e-01 eom 8.51e+00 cmp 3.32e-03 rate 1.34e-04 data 2202.332 | frozen min-w 0.000 | lnFy err +4.183 (2836s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=0 causal100_truelaw_eps0.1: lnFy err +4.183 (after Adam +4.136)  sim-cost/floor 2446.23  heldout 9.85e-01  x2amp 2.09e+00  (2836s)

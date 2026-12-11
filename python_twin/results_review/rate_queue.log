@@ -1,0 +1,26 @@
+start 16:12:15
+tw_eps5e-4 run_dt_half.py theoryB lattice 0.5 done 16:13:35
+tw_eps1e-6 run_marginal.py x lattice 1 done 16:13:41
+tw_eps1e-4 run_marginal.py x lattice 1 done 16:18:38
+tw_eps5e-4 run_dt_half.py theoryB tower 0.5 done 16:19:22
+tw_eps1e-6 run_marginal.py x tower 1 done 16:20:35
+tw_eps5e-4 run_dt_half.py map lattice 0.5 done 16:21:42
+tw_eps1e-6 run_marginal.py x lattice 0.5 done 16:24:59
+tw_eps1e-4 run_marginal.py x tower 1 done 16:31:57
+tw_eps1e-4 run_dt_half.py theoryB lattice 1 done 16:33:28
+tw_eps5e-4 run_dt_half.py towermap lattice 0.5 done 16:33:30
+tw_eps1e-4 run_dt_half.py theoryB tower 1 done 16:48:26
+tw_eps1e-6 run_marginal.py x tower 0.5 done 16:49:21
+tw_eps1e-6 run_dt_half.py theoryB lattice 0.5 done 16:51:12
+tw_eps5e-5 run_marginal.py x lattice 0.5 done 16:55:38
+tw_eps1e-6 run_dt_half.py theoryB tower 0.5 done 16:58:29
+python_twin run_marginal.py x lattice 1 done 17:08:20
+resume 09:16:52
+python_twin run_marginal.py x tower 1 done 09:27:23
+tw_eps2.5e-4 run_dt_half.py theoryB lattice 0.25 done 09:33:01
+tw_eps5e-4 run_dt_half.py lintest lattice 0.5 done 09:46:13
+tw_eps2.5e-4 run_dt_half.py theoryB tower 0.25 done 09:51:02
+tw_eps2.5e-4 run_dt_half.py map lattice 0.25 done 09:57:25
+B ALLDONE 09:57:25
+tw_eps5e-4 run_dt_half.py lintest tower 0.5 done 10:33:24
+A ALLDONE 10:33:24

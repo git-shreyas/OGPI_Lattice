@@ -1,0 +1,191 @@
+== baseline  rhos [0.5, 2.0, 5.0]  seeds [0, 1, 2, 3, 4]  truths ['bw2', 'bw1', 'bw4', 'asym', 'dahl2']  smoke False
+bw2 rho=0.5 seed=0 gbw   IN  lnFy err -0.0096 (sd 5.7e-02) cost/floor 0.977 heldout 1.11e-03 x2amp 1.47e-02 h err 0.056/0.038 shape n=2.182 beta=0.361 it 6 restarts 0 (3s)
+bw2 rho=0.5 seed=0 gdahl out lnFy err +2.9779 (sd 1.4e+00) cost/floor 1.358 heldout 1.36e-02 x2amp 9.08e-02 h err 9.509/6.530 shape i=6.000 it 26 restarts 0 (12s)
+bw2 rho=0.5 seed=1 gbw   IN  lnFy err +0.0034 (sd 6.3e-02) cost/floor 1.039 heldout 1.20e-03 x2amp 1.09e-02 h err 0.038/0.029 shape n=2.180 beta=0.406 it 6 restarts 0 (3s)
+bw2 rho=0.5 seed=1 gdahl out lnFy err +2.9525 (sd 1.3e+00) cost/floor 1.347 heldout 1.36e-02 x2amp 9.00e-02 h err 9.509/6.530 shape i=6.000 it 15 restarts 0 (8s)
+bw2 rho=0.5 seed=2 gbw   IN  lnFy err +0.0252 (sd 6.3e-02) cost/floor 0.968 heldout 6.56e-04 x2amp 1.31e-02 h err 0.042/0.029 shape n=2.099 beta=0.402 it 6 restarts 0 (3s)
+bw2 rho=0.5 seed=2 gdahl out lnFy err +2.9221 (sd 1.2e+00) cost/floor 1.330 heldout 1.36e-02 x2amp 8.89e-02 h err 9.509/6.530 shape i=6.000 it 31 restarts 0 (14s)
+bw2 rho=0.5 seed=3 gbw   IN  lnFy err +0.1843 (sd 8.7e-02) cost/floor 0.975 heldout 1.19e-03 x2amp 3.70e-02 h err 0.021/0.022 shape n=1.877 beta=0.459 it 6 restarts 0 (3s)
+bw2 rho=0.5 seed=3 gdahl out lnFy err +2.9669 (sd 1.4e+00) cost/floor 1.313 heldout 1.36e-02 x2amp 9.04e-02 h err 9.509/6.530 shape i=6.000 it 20 restarts 0 (10s)
+bw2 rho=0.5 seed=4 gbw   IN  lnFy err -0.0313 (sd 5.5e-02) cost/floor 0.999 heldout 8.84e-04 x2amp 1.35e-02 h err 0.042/0.029 shape n=2.184 beta=0.396 it 6 restarts 0 (3s)
+bw2 rho=0.5 seed=4 gdahl out lnFy err +2.9065 (sd 1.1e+00) cost/floor 1.368 heldout 1.36e-02 x2amp 8.83e-02 h err 9.509/6.530 shape i=6.000 it 36 restarts 0 (16s)
+bw2 rho=2 seed=0 gbw   IN  lnFy err +0.0004 (sd 2.9e-04) cost/floor 0.997 heldout 3.92e-03 x2amp 3.73e-03 h err 0.024/0.024 shape n=2.077 beta=0.487 it 5 restarts 0 (3s)
+bw2 rho=2 seed=0 gdahl out lnFy err +0.0248 (sd 3.1e-04) cost/floor 45.817 heldout 1.54e-01 x2amp 9.19e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 1 (57s)
+bw2 rho=2 seed=1 gbw   IN  lnFy err +0.0005 (sd 2.9e-04) cost/floor 1.051 heldout 3.93e-03 x2amp 3.74e-03 h err 0.023/0.023 shape n=2.079 beta=0.488 it 6 restarts 0 (3s)
+bw2 rho=2 seed=1 gdahl out lnFy err +0.0249 (sd 3.1e-04) cost/floor 45.840 heldout 1.54e-01 x2amp 9.19e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 1 (56s)
+bw2 rho=2 seed=2 gbw   IN  lnFy err +0.0001 (sd 2.9e-04) cost/floor 0.980 heldout 4.05e-03 x2amp 3.79e-03 h err 0.028/0.028 shape n=2.077 beta=0.486 it 6 restarts 0 (3s)
+bw2 rho=2 seed=2 gdahl out lnFy err +0.0252 (sd 3.1e-04) cost/floor 45.726 heldout 1.54e-01 x2amp 9.19e-02 h err 0.980/0.980 shape i=1.000 it 12 restarts 1 (44s)
+bw2 rho=2 seed=3 gbw   IN  lnFy err +0.0008 (sd 2.9e-04) cost/floor 0.998 heldout 3.85e-03 x2amp 3.75e-03 h err 0.022/0.022 shape n=2.068 beta=0.489 it 6 restarts 0 (4s)
+bw2 rho=2 seed=3 gdahl out lnFy err +0.0269 (sd 3.1e-04) cost/floor 45.557 heldout 1.54e-01 x2amp 9.21e-02 h err 0.980/0.980 shape i=1.000 it 7 restarts 1 (43s)
+bw2 rho=2 seed=4 gbw   IN  lnFy err -0.0000 (sd 2.9e-04) cost/floor 1.018 heldout 3.63e-03 x2amp 3.54e-03 h err 0.015/0.015 shape n=2.070 beta=0.492 it 5 restarts 0 (3s)
+bw2 rho=2 seed=4 gdahl out lnFy err +0.0264 (sd 3.1e-04) cost/floor 45.259 heldout 1.54e-01 x2amp 9.21e-02 h err 0.980/0.980 shape i=1.000 it 5 restarts 2 (33s)
+bw2 rho=5 seed=0 gbw   IN  lnFy err +0.0001 (sd 2.6e-04) cost/floor 0.978 heldout 3.20e-03 x2amp 1.72e-03 h err 0.017/0.017 shape n=2.094 beta=0.496 it 5 restarts 0 (3s)
+bw2 rho=5 seed=0 gdahl out lnFy err +0.0162 (sd 2.8e-04) cost/floor 19.284 heldout 8.42e-02 x2amp 5.83e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 2 (58s)
+bw2 rho=5 seed=1 gbw   IN  lnFy err +0.0002 (sd 2.6e-04) cost/floor 1.044 heldout 3.38e-03 x2amp 1.61e-03 h err 0.013/0.013 shape n=2.074 beta=0.500 it 10 restarts 0 (6s)
+bw2 rho=5 seed=1 gdahl out lnFy err +0.0163 (sd 2.8e-04) cost/floor 19.011 heldout 8.42e-02 x2amp 5.84e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 0 (58s)
+bw2 rho=5 seed=2 gbw   IN  lnFy err +0.0001 (sd 2.6e-04) cost/floor 0.972 heldout 3.29e-03 x2amp 1.76e-03 h err 0.017/0.017 shape n=2.096 beta=0.496 it 10 restarts 0 (6s)
+bw2 rho=5 seed=2 gdahl out lnFy err +0.0164 (sd 2.8e-04) cost/floor 19.318 heldout 8.42e-02 x2amp 5.85e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 0 (58s)
+bw2 rho=5 seed=3 gbw   IN  lnFy err -0.0001 (sd 2.6e-04) cost/floor 0.977 heldout 3.18e-03 x2amp 1.78e-03 h err 0.018/0.018 shape n=2.099 beta=0.496 it 6 restarts 0 (4s)
+bw2 rho=5 seed=3 gdahl out lnFy err +0.0159 (sd 2.8e-04) cost/floor 19.375 heldout 8.42e-02 x2amp 5.81e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 2 (58s)
+bw2 rho=5 seed=4 gbw   IN  lnFy err +0.0002 (sd 2.6e-04) cost/floor 1.004 heldout 3.09e-03 x2amp 1.78e-03 h err 0.020/0.020 shape n=2.093 beta=0.490 it 5 restarts 0 (3s)
+bw2 rho=5 seed=4 gdahl out lnFy err +0.0154 (sd 2.8e-04) cost/floor 19.475 heldout 8.42e-02 x2amp 5.77e-02 h err 0.980/0.980 shape i=1.000 it 40 restarts 2 (58s)
+bw1 rho=0.5 seed=0 gbw   IN  lnFy err +0.0993 (sd 2.9e-02) cost/floor 0.994 heldout 2.64e-03 x2amp 3.48e-02 h err 0.086/0.071 shape n=1.033 beta=0.408 it 7 restarts 0 (3s)
+bw1 rho=0.5 seed=0 gdahl out lnFy err +1.9047 (sd 5.4e-02) cost/floor 13.459 heldout 7.44e-02 x2amp 1.55e-01 h err 9.509/6.530 shape i=6.000 it 40 restarts 1 (46s)
+bw1 rho=0.5 seed=1 gbw   IN  lnFy err +0.0562 (sd 2.7e-02) cost/floor 1.047 heldout 2.63e-03 x2amp 2.80e-02 h err 0.091/0.075 shape n=1.070 beta=0.400 it 7 restarts 0 (3s)
+bw1 rho=0.5 seed=1 gdahl out lnFy err +0.7746 (sd 1.4e-01) cost/floor 13.654 heldout 7.59e-02 x2amp 1.82e-01 h err 0.480/0.400 shape i=1.000 it 34 restarts 1 (41s)
+bw1 rho=0.5 seed=2 gbw   IN  lnFy err +0.0625 (sd 2.7e-02) cost/floor 0.975 heldout 2.50e-03 x2amp 2.83e-02 h err 0.092/0.076 shape n=1.060 beta=0.400 it 7 restarts 0 (3s)
+bw1 rho=0.5 seed=2 gdahl out lnFy err +0.7645 (sd 1.4e-01) cost/floor 13.907 heldout 7.59e-02 x2amp 1.81e-01 h err 0.480/0.400 shape i=1.000 it 38 restarts 2 (43s)
+bw1 rho=0.5 seed=3 gbw   IN  lnFy err +0.1381 (sd 3.0e-02) cost/floor 0.986 heldout 2.66e-03 x2amp 3.94e-02 h err 0.068/0.057 shape n=1.000 beta=0.429 it 11 restarts 0 (6s)
+bw1 rho=0.5 seed=3 gdahl out lnFy err +1.9052 (sd 5.4e-02) cost/floor 13.244 heldout 7.44e-02 x2amp 1.55e-01 h err 9.509/6.530 shape i=6.000 it 40 restarts 1 (44s)
+bw1 rho=0.5 seed=4 gbw   IN  lnFy err +0.0843 (sd 2.8e-02) cost/floor 1.015 heldout 2.44e-03 x2amp 3.04e-02 h err 0.082/0.068 shape n=1.038 beta=0.412 it 7 restarts 0 (3s)
+bw1 rho=0.5 seed=4 gdahl out lnFy err +0.7582 (sd 1.4e-01) cost/floor 13.963 heldout 7.59e-02 x2amp 1.81e-01 h err 0.480/0.400 shape i=1.000 it 31 restarts 1 (34s)
+bw1 rho=2 seed=0 gbw   IN  lnFy err +0.0033 (sd 3.0e-04) cost/floor 1.098 heldout 9.10e-03 x2amp 6.49e-03 h err 0.052/0.052 shape n=1.038 beta=0.473 it 5 restarts 0 (3s)
+bw1 rho=2 seed=0 gdahl out lnFy err -0.0170 (sd 3.2e-04) cost/floor 39.517 heldout 1.29e-01 x2amp 8.03e-02 h err 1.108/1.108 shape i=1.092 it 6 restarts 1 (8s)
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+Process SpawnPoolWorker-9:
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 420, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 420, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+Process SpawnPoolWorker-8:
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 420, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:276: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-ujcqgv2k', '/mp-qq8pp4bm', '/mp-sk3ndte5', '/mp-xx0ft7of', '/mp-uv_b56mx', '/mp-mntg3t0p'}
+  warnings.warn(
+== baseline  rhos [0.5, 2.0, 5.0]  seeds [0, 1, 2, 3, 4]  truths ['bw2', 'bw1']  smoke False
+bw1 rho=2 seed=1 gbw   IN  lnFy err +0.0029 (sd 3.0e-04) cost/floor 1.122 heldout 9.06e-03 x2amp 6.23e-03 h err 0.049/0.049 shape n=1.039 beta=0.475 it 6 restarts 0 (5s)
+bw1 rho=2 seed=1 gdahl out lnFy err -0.0172 (sd 3.2e-04) cost/floor 39.117 heldout 1.29e-01 x2amp 8.02e-02 h err 1.104/1.104 shape i=1.089 it 6 restarts 2 (10s)
+bw1 rho=2 seed=2 gbw   IN  lnFy err +0.0029 (sd 3.0e-04) cost/floor 1.066 heldout 9.10e-03 x2amp 6.31e-03 h err 0.052/0.052 shape n=1.039 beta=0.473 it 6 restarts 0 (4s)
+bw1 rho=2 seed=2 gdahl out lnFy err -0.0174 (sd 3.2e-04) cost/floor 39.484 heldout 1.29e-01 x2amp 8.03e-02 h err 1.108/1.108 shape i=1.092 it 7 restarts 0 (9s)
+bw1 rho=2 seed=3 gbw   IN  lnFy err +0.0034 (sd 3.0e-04) cost/floor 1.079 heldout 9.07e-03 x2amp 6.55e-03 h err 0.053/0.053 shape n=1.037 beta=0.473 it 5 restarts 0 (4s)
+bw1 rho=2 seed=3 gdahl out lnFy err -0.0170 (sd 3.2e-04) cost/floor 39.604 heldout 1.29e-01 x2amp 8.03e-02 h err 1.107/1.107 shape i=1.091 it 7 restarts 1 (12s)
+bw1 rho=2 seed=4 gbw   IN  lnFy err +0.0029 (sd 3.0e-04) cost/floor 1.110 heldout 8.79e-03 x2amp 6.05e-03 h err 0.046/0.046 shape n=1.034 beta=0.476 it 5 restarts 0 (5s)
+bw1 rho=2 seed=4 gdahl out lnFy err -0.0174 (sd 3.2e-04) cost/floor 39.094 heldout 1.29e-01 x2amp 8.04e-02 h err 1.111/1.111 shape i=1.094 it 6 restarts 0 (12s)
+bw1 rho=5 seed=0 gbw   IN  lnFy err +0.0001 (sd 2.8e-04) cost/floor 0.993 heldout 3.85e-03 x2amp 2.86e-03 h err 0.025/0.025 shape n=1.045 beta=0.487 it 6 restarts 0 (5s)
+bw1 rho=5 seed=0 gdahl out lnFy err -0.0281 (sd 2.7e-04) cost/floor 14.193 heldout 6.41e-02 x2amp 4.48e-02 h err 1.006/1.006 shape i=1.019 it 7 restarts 0 (17s)
+bw1 rho=5 seed=1 gbw   IN  lnFy err +0.0006 (sd 2.8e-04) cost/floor 1.055 heldout 3.76e-03 x2amp 2.83e-03 h err 0.025/0.025 shape n=1.039 beta=0.487 it 9 restarts 0 (9s)
+bw1 rho=5 seed=1 gdahl out lnFy err -0.0279 (sd 2.7e-04) cost/floor 14.377 heldout 6.41e-02 x2amp 4.47e-02 h err 1.011/1.011 shape i=1.023 it 6 restarts 2 (14s)
+bw1 rho=5 seed=2 gbw   IN  lnFy err +0.0005 (sd 2.8e-04) cost/floor 0.990 heldout 3.84e-03 x2amp 2.94e-03 h err 0.028/0.028 shape n=1.044 beta=0.486 it 7 restarts 0 (6s)
+bw1 rho=5 seed=2 gdahl out lnFy err -0.0279 (sd 2.7e-04) cost/floor 14.310 heldout 6.41e-02 x2amp 4.45e-02 h err 1.007/1.007 shape i=1.020 it 7 restarts 1 (16s)
+bw1 rho=5 seed=3 gbw   IN  lnFy err -0.0000 (sd 2.8e-04) cost/floor 0.989 heldout 3.89e-03 x2amp 2.90e-03 h err 0.026/0.026 shape n=1.047 beta=0.487 it 6 restarts 0 (6s)
+bw1 rho=5 seed=3 gdahl out lnFy err -0.0283 (sd 2.7e-04) cost/floor 14.185 heldout 6.41e-02 x2amp 4.49e-02 h err 1.003/1.003 shape i=1.017 it 7 restarts 2 (14s)
+bw1 rho=5 seed=4 gbw   IN  lnFy err +0.0002 (sd 2.8e-04) cost/floor 1.023 heldout 3.78e-03 x2amp 2.93e-03 h err 0.035/0.035 shape n=1.048 beta=0.482 it 5 restarts 0 (4s)
+bw1 rho=5 seed=4 gdahl out lnFy err -0.0284 (sd 2.7e-04) cost/floor 14.577 heldout 6.41e-02 x2amp 4.50e-02 h err 1.004/1.004 shape i=1.018 it 8 restarts 1 (13s)
+ALLDONE baseline 3.0 min

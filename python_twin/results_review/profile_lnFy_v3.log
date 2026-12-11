@@ -1,0 +1,21 @@
+BW n=2 rho=1 seed=0  MLE err -0.0014  dchi2(truth) 0.32  monotone True  fits 80  713s
+BW n=2 rho=1 seed=2  MLE err -0.0024  dchi2(truth) 0.81  monotone True  fits 80  745s
+BW n=2 rho=1 seed=3  MLE err -0.0091  dchi2(truth) 6.72  monotone True  fits 80  758s
+BW n=2 rho=1 seed=1  MLE err -0.0041  dchi2(truth) 1.25  monotone True  fits 80  760s
+Dahl i=1 rho=0.5 seed=1  MLE err -0.1137  dchi2(truth) 6.63  monotone True  fits 96  806s
+Dahl i=1 rho=0.5 seed=0  MLE err +0.0052  dchi2(truth) 0.02  monotone True  fits 100  872s
+BW n=2 rho=0.75 seed=3  MLE err -0.0437  dchi2(truth) 1.34  monotone True  fits 96  1005s
+BW n=2 rho=0.75 seed=2  MLE err -0.0716  dchi2(truth) 4.38  monotone True  fits 96  1037s
+BW n=2 rho=0.75 seed=1  MLE err -0.0153  dchi2(truth) 0.19  monotone True  fits 100  1174s
+BW n=2 rho=0.75 seed=0  MLE err -0.0061  dchi2(truth) 0.15  monotone True  fits 104  1339s
+Dahl i=1 rho=0.75 seed=0  MLE err +0.0112  dchi2(truth) 0.90  monotone True  fits 84  757s
+Dahl i=1 rho=0.75 seed=1  MLE err +0.0024  dchi2(truth) 0.07  monotone True  fits 84  750s
+Dahl i=1 rho=0.75 seed=2  MLE err -0.0208  dchi2(truth) 2.27  monotone True  fits 84  747s
+Dahl i=1 rho=0.75 seed=3  MLE err -0.0141  dchi2(truth) 1.60  monotone True  fits 84  714s
+Dahl i=1 rho=0.5 seed=3  MLE err -0.0052  dchi2(truth) 0.02  monotone True  fits 96  838s
+Dahl i=1 rho=1 seed=0  MLE err -0.0114  dchi2(truth) 10.66  monotone True  fits 80  620s
+Dahl i=1 rho=1 seed=1  MLE err -0.0038  dchi2(truth) 0.94  monotone True  fits 80  613s
+Dahl i=1 rho=0.5 seed=2  MLE err +0.0594  dchi2(truth) 1.53  monotone True  fits 100  869s
+Dahl i=1 rho=1 seed=3  MLE err -0.0010  dchi2(truth) 0.05  monotone True  fits 80  512s
+Dahl i=1 rho=1 seed=2  MLE err -0.0069  dchi2(truth) 4.13  monotone True  fits 80  446s
+ALLDONE 29.7 min

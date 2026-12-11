@@ -1,0 +1,7 @@
+pinch rho=2.0 seed=0 nn      lnFy err -0.022 cost/floor 2.906 heldout 5.72e-02 x2amp 4.33e-02 (39 it, 659s)
+pinch rho=2.0 seed=0 oracle  lnFy err +0.002 cost/floor 1.083 heldout 6.25e-03 x2amp 4.76e-03 (5 it, 25s)
+pinch rho=2.0 seed=1 nn      lnFy err -0.002 cost/floor 174.491 heldout 1.98e-01 x2amp 1.89e-01 (6 it, 137s)
+pinch rho=2.0 seed=1 oracle  lnFy err +0.002 cost/floor 1.149 heldout 6.24e-03 x2amp 4.73e-03 (4 it, 16s)
+pinch rho=2.0 seed=2 nn      lnFy err -0.059 cost/floor 15.757 heldout 1.10e-01 x2amp 9.13e-02 (16 it, 128s)
+pinch rho=2.0 seed=2 oracle  lnFy err +0.002 cost/floor 1.076 heldout 6.22e-03 x2amp 4.63e-03 (4 it, 2s)
+elapsed 16.3 min

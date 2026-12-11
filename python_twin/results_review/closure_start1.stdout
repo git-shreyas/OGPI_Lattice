@@ -1,0 +1,62 @@
+== start1  rhos [0.5, 2.0, 5.0]  seeds [0, 1, 2, 3, 4]  smoke False
+start1 bw2 opt=1 rho=0.5 seed=0 oracle lnFy err +0.0851 cost/floor 0.991 heldout 2.03e-03 x2amp 2.24e-02 it 5 (7s)
+start1 bw2 opt=1 rho=0.5 seed=0 nn     lnFy err +0.8966 cost/floor 0.978 heldout 1.56e-03 x2amp 4.10e-02 it 26 (67s) | first 0.98 restarts 0 | h err in (max) 0.383/0.488  band cover in 1.00/1.00 out 0.93/0.81  sd in 0.303/0.335  sd lnFy 1.26e+00
+start1 bw2 opt=1 rho=0.5 seed=1 oracle lnFy err +0.1000 cost/floor 1.043 heldout 2.18e-03 x2amp 2.61e-02 it 5 (7s)
+start1 bw2 opt=1 rho=0.5 seed=1 nn     lnFy err +0.9449 cost/floor 1.041 heldout 3.00e-03 x2amp 6.29e-02 it 40 (107s) | first 1.04 restarts 0 | h err in (max) 0.337/0.419  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.414/0.410  sd lnFy 1.70e+00
+start1 bw2 opt=1 rho=0.5 seed=2 oracle lnFy err +0.0746 cost/floor 0.976 heldout 2.02e-03 x2amp 1.97e-02 it 5 (7s)
+start1 bw2 opt=1 rho=0.5 seed=2 nn     lnFy err +1.0679 cost/floor 0.967 heldout 3.11e-03 x2amp 5.07e-02 it 39 (116s) | first 0.97 restarts 0 | h err in (max) 0.474/0.481  band cover in 1.00/1.00 out 0.63/0.93  sd in 0.416/0.330  sd lnFy 1.26e+00
+start1 bw2 opt=1 rho=0.5 seed=3 oracle lnFy err +0.0955 cost/floor 0.983 heldout 2.13e-03 x2amp 2.50e-02 it 5 (6s)
+start1 bw2 opt=1 rho=0.5 seed=3 nn     lnFy err +0.7020 cost/floor 0.972 heldout 2.66e-03 x2amp 4.43e-02 it 36 (110s) | first 0.97 restarts 0 | h err in (max) 0.207/0.343  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.114/0.280  sd lnFy 1.14e+00
+start1 bw2 opt=1 rho=0.5 seed=4 oracle lnFy err +0.0663 cost/floor 1.006 heldout 2.06e-03 x2amp 1.75e-02 it 5 (8s)
+start1 bw2 opt=1 rho=0.5 seed=4 nn     lnFy err +0.9411 cost/floor 1.001 heldout 1.69e-03 x2amp 4.69e-02 it 13 (51s) | first 3.06 restarts 1 | h err in (max) 0.332/0.464  band cover in 1.00/1.00 out 1.0/0.56  sd in 0.202/0.275  sd lnFy 7.80e-01
+start1 bw2 opt=1 rho=2 seed=0 oracle lnFy err -1.8783 cost/floor 2067.559 heldout 1.00e+00 x2amp 1.19e+00 it 6 (11s)
+start1 bw2 opt=1 rho=2 seed=0 nn     lnFy err +0.0012 cost/floor 0.987 heldout 5.93e-03 x2amp 6.10e-03 it 40 (139s) | first 0.99 restarts 0 | h err in (max) 0.287/0.169  band cover in 0.68/0.88 out None/None  sd in 0.007/0.010  sd lnFy 5.21e-04
+start1 bw2 opt=1 rho=2 seed=1 oracle lnFy err -1.8783 cost/floor 2066.032 heldout 1.00e+00 x2amp 1.19e+00 it 3 (7s)
+start1 bw2 opt=1 rho=2 seed=1 nn     lnFy err +0.0003 cost/floor 1.044 heldout 2.95e-03 x2amp 4.46e-03 it 40 (133s) | first 1.04 restarts 0 | h err in (max) 0.053/0.023  band cover in 0.98/0.95 out None/None  sd in 0.014/0.009  sd lnFy 5.03e-04
+start1 bw2 opt=1 rho=2 seed=2 oracle lnFy err -1.8783 cost/floor 2068.386 heldout 1.00e+00 x2amp 1.19e+00 it 4 (14s)
+start1 bw2 opt=1 rho=2 seed=2 nn     lnFy err +0.0005 cost/floor 0.975 heldout 3.69e-03 x2amp 4.29e-03 it 39 (156s) | first 33.79 restarts 1 | h err in (max) 0.174/0.084  band cover in 0.73/0.90 out None/None  sd in 0.006/0.009  sd lnFy 4.72e-04
+start1 bw2 opt=1 rho=2 seed=3 oracle lnFy err -1.8780 cost/floor 2066.711 heldout 1.00e+00 x2amp 1.19e+00 it 4 (7s)
+start1 bw2 opt=1 rho=2 seed=3 nn     lnFy err +0.0001 cost/floor 1.065 heldout 6.48e-03 x2amp 7.50e-03 it 37 (99s) | first 1.07 restarts 0 | h err in (max) 0.137/0.081  band cover in 0.70/0.38 out None/None  sd in 0.006/0.014  sd lnFy 5.70e-04
+start1 bw2 opt=1 rho=2 seed=4 oracle lnFy err -1.8781 cost/floor 2065.922 heldout 1.00e+00 x2amp 1.19e+00 it 7 (9s)
+start1 bw2 opt=1 rho=2 seed=4 nn     lnFy err +0.0003 cost/floor 1.028 heldout 5.07e-03 x2amp 5.53e-03 it 40 (167s) | first 4.47 restarts 1 | h err in (max) 0.402/0.050  band cover in 0.59/0.70 out None/None  sd in 0.005/0.012  sd lnFy 5.02e-04
+start1 bw2 opt=1 rho=5 seed=0 oracle lnFy err +0.0022 cost/floor 1.028 heldout 5.43e-03 x2amp 3.91e-03 it 6 (8s)
+start1 bw2 opt=1 rho=5 seed=0 nn     lnFy err +0.1074 cost/floor 113.419 heldout 2.06e-01 x2amp 2.53e-01 it 4 (105s) | first 799.01 restarts 2 | h err in (max) 7.871/7.874  band cover in 0.01/0.02 out None/None  sd in 0.001/0.018  sd lnFy 5.26e-04
+start1 bw2 opt=1 rho=5 seed=1 oracle lnFy err +0.0021 cost/floor 1.079 heldout 5.38e-03 x2amp 3.77e-03 it 6 (10s)
+start1 bw2 opt=1 rho=5 seed=1 nn     lnFy err +0.0015 cost/floor 1.373 heldout 1.95e-02 x2amp 1.44e-02 it 19 (103s) | first 246.29 restarts 1 | h err in (max) 0.514/0.421  band cover in 0.02/0.06 out None/None  sd in 0.003/0.003  sd lnFy 2.82e-04
+start1 bw2 opt=1 rho=5 seed=2 oracle lnFy err +0.0024 cost/floor 1.025 heldout 5.50e-03 x2amp 4.14e-03 it 6 (6s)
+start1 bw2 opt=1 rho=5 seed=2 nn     lnFy err -0.0003 cost/floor 0.977 heldout 3.51e-03 x2amp 2.21e-03 it 40 (155s) | first 0.98 restarts 0 | h err in (max) 0.036/0.060  band cover in 0.97/0.77 out None/None  sd in 0.014/0.019  sd lnFy 3.44e-04
+start1 bw2 opt=1 rho=5 seed=3 oracle lnFy err +0.0022 cost/floor 1.033 heldout 5.40e-03 x2amp 3.81e-03 it 6 (10s)
+start1 bw2 opt=1 rho=5 seed=3 nn     lnFy err -0.0004 cost/floor 0.972 heldout 4.12e-03 x2amp 2.64e-03 it 29 (135s) | first 156.98 restarts 1 | h err in (max) 0.037/0.027  band cover in 0.79/0.40 out None/None  sd in 0.015/0.005  sd lnFy 3.28e-04
+start1 bw2 opt=1 rho=5 seed=4 oracle lnFy err +0.0020 cost/floor 1.049 heldout 5.33e-03 x2amp 3.58e-03 it 6 (10s)
+start1 bw2 opt=1 rho=5 seed=4 nn     lnFy err -0.0184 cost/floor 29.786 heldout 1.20e-01 x2amp 1.02e-01 it 9 (93s) | first 29.79 restarts 0 | h err in (max) 2.803/7.874  band cover in 0.01/0.01 out None/None  sd in 0.001/0.000  sd lnFy 2.86e-04
+start1 bw2 opt=-1 rho=0.5 seed=0 oracle lnFy err +0.0851 cost/floor 0.991 heldout 2.03e-03 x2amp 2.24e-02 it 7 (7s)
+start1 bw2 opt=-1 rho=0.5 seed=0 nn     lnFy err -0.0427 cost/floor 0.979 heldout 2.40e-03 x2amp 3.21e-02 it 40 (156s) | first 35.90 restarts 1 | h err in (max) 0.073/0.050  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.018/0.021  sd lnFy 4.29e-01
+start1 bw2 opt=-1 rho=0.5 seed=1 oracle lnFy err +0.1000 cost/floor 1.043 heldout 2.18e-03 x2amp 2.61e-02 it 7 (7s)
+start1 bw2 opt=-1 rho=0.5 seed=1 nn     lnFy err +0.3110 cost/floor 1.037 heldout 2.00e-03 x2amp 3.17e-02 it 36 (120s) | first 1.04 restarts 0 | h err in (max) 0.096/0.105  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.053/0.049  sd lnFy 7.03e-01
+start1 bw2 opt=-1 rho=0.5 seed=2 oracle lnFy err +0.0746 cost/floor 0.976 heldout 2.02e-03 x2amp 1.97e-02 it 7 (8s)
+start1 bw2 opt=-1 rho=0.5 seed=2 nn     lnFy err -0.4001 cost/floor 0.994 heldout 5.28e-03 x2amp 3.72e-01 it 40 (128s) | first 0.99 restarts 0 | h err in (max) 0.092/0.174  band cover in 0.84/0.71 out 0.46/0.78  sd in 0.013/0.014  sd lnFy 1.62e-01
+start1 bw2 opt=-1 rho=0.5 seed=3 oracle lnFy err +0.0955 cost/floor 0.983 heldout 2.13e-03 x2amp 2.50e-02 it 7 (8s)
+start1 bw2 opt=-1 rho=0.5 seed=3 nn     lnFy err +0.2871 cost/floor 0.972 heldout 2.65e-03 x2amp 3.68e-02 it 40 (129s) | first 0.97 restarts 0 | h err in (max) 0.149/0.145  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.042/0.076  sd lnFy 5.91e-01
+start1 bw2 opt=-1 rho=0.5 seed=4 oracle lnFy err +0.0664 cost/floor 1.006 heldout 2.06e-03 x2amp 1.75e-02 it 7 (7s)
+start1 bw2 opt=-1 rho=0.5 seed=4 nn     lnFy err +0.2272 cost/floor 0.997 heldout 2.06e-03 x2amp 1.73e-02 it 38 (110s) | first 1.00 restarts 0 | h err in (max) 0.111/0.075  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.075/0.073  sd lnFy 8.61e-01
+start1 bw2 opt=-1 rho=2 seed=0 oracle lnFy err +0.0022 cost/floor 1.075 heldout 6.05e-03 x2amp 4.76e-03 it 5 (8s)
+start1 bw2 opt=-1 rho=2 seed=0 nn     lnFy err -0.0001 cost/floor 5.928 heldout 7.72e-02 x2amp 6.27e-02 it 19 (205s) | first 1092.66 restarts 1 | h err in (max) 5.583/0.839  band cover in 0.01/0.08 out None/None  sd in 0.005/0.015  sd lnFy 5.44e-04
+start1 bw2 opt=-1 rho=2 seed=1 oracle lnFy err +0.0024 cost/floor 1.134 heldout 6.07e-03 x2amp 4.83e-03 it 5 (9s)
+start1 bw2 opt=-1 rho=2 seed=1 nn     lnFy err +0.1503 cost/floor 828.118 heldout 6.71e-01 x2amp 4.06e-01 it 9 (140s) | first 848.38 restarts 1 | h err in (max) 0.707/1.670  band cover in 0.01/0.01 out None/None  sd in 0.000/0.000  sd lnFy 2.36e-04
+start1 bw2 opt=-1 rho=2 seed=2 oracle lnFy err +0.0019 cost/floor 1.056 heldout 6.04e-03 x2amp 4.64e-03 it 5 (6s)
+start1 bw2 opt=-1 rho=2 seed=2 nn     lnFy err +0.1299 cost/floor 178.971 heldout 3.51e-01 x2amp 2.66e-01 it 10 (85s) | first 273.13 restarts 2 | h err in (max) 7.634/7.793  band cover in 0.01/0.01 out None/None  sd in 0.001/0.000  sd lnFy 4.32e-04
+start1 bw2 opt=-1 rho=2 seed=3 oracle lnFy err +0.0025 cost/floor 1.059 heldout 6.08e-03 x2amp 4.88e-03 it 5 (9s)
+start1 bw2 opt=-1 rho=2 seed=3 nn     lnFy err -0.0002 cost/floor 1.002 heldout 8.45e-03 x2amp 7.07e-03 it 40 (222s) | first 113.63 restarts 2 | h err in (max) 0.026/0.201  band cover in 0.43/0.42 out None/None  sd in 0.005/0.014  sd lnFy 4.92e-04
+start1 bw2 opt=-1 rho=2 seed=4 oracle lnFy err +0.0017 cost/floor 1.088 heldout 6.04e-03 x2amp 4.59e-03 it 5 (9s)
+start1 bw2 opt=-1 rho=2 seed=4 nn     lnFy err -0.0025 cost/floor 1.076 heldout 1.51e-02 x2amp 1.32e-02 it 40 (232s) | first 251.83 restarts 2 | h err in (max) 0.140/0.064  band cover in 0.20/0.51 out None/None  sd in 0.007/0.010  sd lnFy 5.10e-04
+start1 bw2 opt=-1 rho=5 seed=0 oracle lnFy err +0.0022 cost/floor 1.028 heldout 5.43e-03 x2amp 3.91e-03 it 11 (7s)
+start1 bw2 opt=-1 rho=5 seed=0 nn     lnFy err +0.0075 cost/floor 169.395 heldout 2.85e-01 x2amp 1.61e-01 it 7 (107s) | first 1777.23 restarts 1 | h err in (max) 7.874/1.491  band cover in 0.01/0.01 out None/None  sd in 0.001/0.004  sd lnFy 4.86e-04
+start1 bw2 opt=-1 rho=5 seed=1 oracle lnFy err +0.0021 cost/floor 1.079 heldout 5.38e-03 x2amp 3.77e-03 it 11 (5s)
+start1 bw2 opt=-1 rho=5 seed=1 nn     lnFy err -0.0036 cost/floor 8.463 heldout 8.82e-02 x2amp 9.32e-02 it 26 (143s) | first 1782.51 restarts 2 | h err in (max) 7.874/2.534  band cover in 0.01/0.01 out None/None  sd in 0.002/0.005  sd lnFy 4.77e-04
+start1 bw2 opt=-1 rho=5 seed=2 oracle lnFy err +0.0024 cost/floor 1.025 heldout 5.50e-03 x2amp 4.14e-03 it 11 (8s)
+start1 bw2 opt=-1 rho=5 seed=2 nn     lnFy err +0.0005 cost/floor 0.980 heldout 4.61e-03 x2amp 3.08e-03 it 40 (115s) | first 0.98 restarts 0 | h err in (max) 0.052/0.094  band cover in 0.69/0.79 out None/None  sd in 0.013/0.012  sd lnFy 3.46e-04
+start1 bw2 opt=-1 rho=5 seed=3 oracle lnFy err +0.0022 cost/floor 1.033 heldout 5.40e-03 x2amp 3.81e-03 it 11 (7s)
+start1 bw2 opt=-1 rho=5 seed=3 nn     lnFy err +0.1560 cost/floor 310.689 heldout 3.45e-01 x2amp 2.88e-01 it 12 (108s) | first 398.49 restarts 2 | h err in (max) 7.873/7.874  band cover in 0.01/0.01 out None/None  sd in 0.000/0.000  sd lnFy 3.04e-04
+start1 bw2 opt=-1 rho=5 seed=4 oracle lnFy err +0.0020 cost/floor 1.049 heldout 5.33e-03 x2amp 3.58e-03 it 11 (7s)
+start1 bw2 opt=-1 rho=5 seed=4 nn     lnFy err +0.0285 cost/floor 38.923 heldout 1.58e-01 x2amp 1.25e-01 it 18 (148s) | first 38.92 restarts 0 | h err in (max) 7.866/1.205  band cover in 0.01/0.01 out None/None  sd in 0.000/0.000  sd lnFy 3.53e-04
+ALLDONE start1 69.1 min

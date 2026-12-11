@@ -1,0 +1,33 @@
+missing ../tw_eps5e-5/results_review/marginal_tower_eps5e-05_dtfac0.5.json
+lattice BW m=4    exact    f=1    c [-4.006, 0.003] k [-4.01, 0.007] 5 [-2.397, 0.891] 5res None on [0.1] | pred -4/-8 | maxspread pair 11.5 3h 63.5
+lattice BW m=2    exact    f=1    c [-2.03, 0.012] k [-2.092, 0.033] 5 [-1.348, 0.726] 5res None on [0.35] | pred -2/-4 | maxspread pair 9.88 3h 89.5
+lattice Dahl m=1  exact    f=1    c [-0.967, 0.006] k [-1.234, 0.054] 5 [-1.686, 0.125] 5res [-1.943, 0.033] on [0.2, 0.25, 0.35] | pred -1/-2 | maxspread pair 1.4 3h 1.9
+lattice Dahl i=2  exact    f=1    c [-0.932, 0.009] k [-1.314, 0.055] 5 [-1.895, 0.026] 5res [-1.934, 0.059] on [0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.1 3h 1.33
+tower   BW m=4    exact    f=1    c [-3.998, 0.009] k [-3.983, 0.023] 5 [-3.644, 0.295] 5res None on [0.14] | pred -4/-8 | maxspread pair 9.49 3h 16.4
+tower   BW m=2    exact    f=1    c [-2.039, 0.014] k [-2.055, 0.019] 5 [-0.063, 0.053] 5res None on [] | pred -2/-4 | maxspread pair 10.5 3h 65.4
+tower   Dahl m=1  exact    f=1    c [-1.013, 0.015] k [-1.104, 0.032] 5 [-1.896, 0.066] 5res [-1.964, 0.038] on [0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.12 3h 2.86
+lattice BW m=4    exact    f=0.5  c [-4.006, 0.003] k [-4.01, 0.007] 5 [-2.402, 0.898] 5res None on [0.1] | pred -4/-8 | maxspread pair 11.9 3h 83.1
+lattice BW m=2    exact    f=0.5  c [-2.028, 0.012] k [-2.092, 0.033] 5 [-1.055, 0.878] 5res None on [0.35] | pred -2/-4 | maxspread pair 7.4 3h 67.9
+lattice Dahl m=1  exact    f=0.5  c [-0.965, 0.006] k [-1.232, 0.054] 5 [-1.963, 0.024] 5res [-2.008, 0.05] on [0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.07 3h 1.7
+lattice Dahl i=2  exact    f=0.5  c [-0.93, 0.008] k [-1.313, 0.055] 5 [-1.951, 0.026] 5res [-1.951, 0.026] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.03 3h 1.2
+tower   BW m=4    exact    f=0.5  c [-3.996, 0.012] k [-3.989, 0.018] 5 [-3.656, 0.293] 5res None on [0.14] | pred -4/-8 | maxspread pair 9.36 3h 16
+tower   BW m=2    exact    f=0.5  c [-2.038, 0.014] k [-2.055, 0.02] 5 [-0.075, 0.06] 5res None on [] | pred -2/-4 | maxspread pair 10.3 3h 71.2
+tower   Dahl m=1  exact    f=0.5  c [-1.011, 0.015] k [-1.102, 0.032] 5 [-1.925, 0.046] 5res [-1.973, 0.024] on [0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.09 3h 2.87
+lattice BW m=4    smooth   f=1    c [-4.25, 0.065] k [-4.172, 0.026] 5 [-2.747, 0.836] 5res None on [0.1] | pred -4/-8 | maxspread pair 6.77 3h 11.7
+lattice BW m=2    smooth   f=1    c [-2.26, 0.083] k [-2.425, 0.066] 5 [-2.764, 0.22] 5res [-2.985, 0.233] on [0.14, 0.25, 0.3, 0.35] | pred -2/-4 | maxspread pair 1.94 3h 14.4
+lattice Dahl m=1  smooth   f=1    c [-1.131, 0.053] k [-1.199, 0.031] 5 [-1.039, 0.119] 5res [-1.039, 0.119] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.01 3h 1.14
+lattice Dahl i=2  smooth   f=1    c [-1.09, 0.053] k [-1.281, 0.03] 5 [-1.156, 0.139] 5res [-1.156, 0.139] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.01 3h 1.06
+tower   BW m=4    smooth   f=1    c [-4.194, 0.072] k [-4.158, 0.075] 5 [-3.899, 0.222] 5res None on [0.14] | pred -4/-8 | maxspread pair 5.7 3h 8.88
+tower   BW m=2    smooth   f=1    c [-2.207, 0.063] k [-2.233, 0.063] 5 [-1.386, 0.389] 5res None on [0.3, 0.35] | pred -2/-4 | maxspread pair 7.11 3h 13.8
+tower   Dahl m=1  smooth   f=1    c [-1.117, 0.024] k [-1.064, 0.021] 5 [-1.288, 0.077] 5res [-1.288, 0.077] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.03 3h 1.88
+lattice BW m=4    near1e-4 f=1    c [-4.213, 0.057] k [-4.052, 0.011] 5 [-2.443, 0.92] 5res None on [0.1] | pred -4/-8 | maxspread pair 9.34 3h 61.1
+lattice BW m=2    near1e-4 f=1    c [-2.242, 0.065] k [-2.121, 0.021] 5 [-0.555, 0.582] 5res [-0.555, 0.582] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -2/-4 | maxspread pair 1.03 3h 5.04
+lattice Dahl m=1  near1e-4 f=1    c [-0.955, 0.008] k [-1.231, 0.056] 5 [-1.796, 0.093] 5res [-1.796, 0.093] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.05 3h 1.52
+lattice Dahl i=2  near1e-4 f=1    c [-0.919, 0.011] k [-1.311, 0.057] 5 [-1.833, 0.057] 5res [-1.833, 0.057] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.02 3h 1.18
+tower   BW m=4    near1e-4 f=1    c [-4.108, 0.03] k [-4.063, 0.013] 5 [-3.728, 0.321] 5res None on [0.14] | pred -4/-8 | maxspread pair 9.49 3h 16.3
+tower   BW m=2    near1e-4 f=1    c [-2.135, 0.027] k [-2.087, 0.022] 5 [-0.081, 0.095] 5res None on [] | pred -2/-4 | maxspread pair 2.72 3h 11.1
+tower   Dahl m=1  near1e-4 f=1    c [-1.004, 0.016] k [-1.1, 0.034] 5 [-1.859, 0.06] 5res [-1.92, 0.035] on [0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.08 3h 2.7
+lattice BW m=4    near1e-4 f=0.5  c [-4.215, 0.057] k [-4.054, 0.011] 5 [-2.458, 0.919] 5res None on [0.1] | pred -4/-8 | maxspread pair 9.32 3h 60.8
+lattice BW m=2    near1e-4 f=0.5  c [-2.243, 0.065] k [-2.122, 0.021] 5 [-0.547, 0.581] 5res [-0.547, 0.581] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -2/-4 | maxspread pair 1.04 3h 4.98
+lattice Dahl m=1  near1e-4 f=0.5  c [-0.953, 0.008] k [-1.229, 0.055] 5 [-1.794, 0.093] 5res [-1.794, 0.093] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.05 3h 1.52
+lattice Dahl i=2  near1e-4 f=0.5  c [-0.917, 0.01] k [-1.31, 0.057] 5 [-1.832, 0.057] 5res [-1.832, 0.057] on [0.1, 0.14, 0.2, 0.25, 0.3, 0.35] | pred -1/-2 | maxspread pair 1.02 3h 1.18

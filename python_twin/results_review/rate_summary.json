@@ -1,0 +1,2056 @@
+{
+ "variants": {
+  "dt": "dt, eps 1e-3 (paper)",
+  "dt2_eps": "dt/2, eps 1e-3",
+  "dt2_rate": "dt/2, eps 5e-4 (same rate scale)",
+  "dt4_rate": "dt/4, eps 2.5e-4 (same rate scale)",
+  "exact_dt": "dt, exact sign",
+  "exact_dt2": "dt/2, exact sign"
+ },
+ "rate_scale_v0_over_deltay": {
+  "lattice": 1.6,
+  "tower": 1.0
+ },
+ "exponents": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "dt": [
+    -2.386,
+    0.121
+   ],
+   "dt2_eps": [
+    -2.35,
+    0.186
+   ],
+   "dt2_rate": [
+    -2.383,
+    0.123
+   ],
+   "dt4_rate": [
+    -2.381,
+    0.124
+   ],
+   "exact_dt": [
+    -2.119,
+    0.093
+   ],
+   "exact_dt2": [
+    -2.117,
+    0.094
+   ],
+   "change_dt_to_dt2_rate": 0.003,
+   "change_dt2_to_dt4_rate": 0.002,
+   "change_dt_to_dt2_eps": 0.036,
+   "change_exact": 0.002
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "dt": [
+    -4.355,
+    0.11
+   ],
+   "dt2_eps": [
+    -4.318,
+    0.171
+   ],
+   "dt2_rate": [
+    -4.35,
+    0.113
+   ],
+   "dt4_rate": [
+    -4.349,
+    0.114
+   ],
+   "exact_dt": [
+    -4.086,
+    0.094
+   ],
+   "exact_dt2": [
+    -4.086,
+    0.093
+   ],
+   "change_dt_to_dt2_rate": 0.005,
+   "change_dt2_to_dt4_rate": 0.001,
+   "change_dt_to_dt2_eps": 0.037,
+   "change_exact": 0.0
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "dt": [
+    -1.13,
+    0.047
+   ],
+   "dt2_eps": [
+    -1.329,
+    0.081
+   ],
+   "dt2_rate": [
+    -1.128,
+    0.047
+   ],
+   "dt4_rate": [
+    -1.126,
+    0.047
+   ],
+   "exact_dt": [
+    -1.039,
+    0.076
+   ],
+   "exact_dt2": [
+    -1.037,
+    0.075
+   ],
+   "change_dt_to_dt2_rate": 0.002,
+   "change_dt2_to_dt4_rate": 0.002,
+   "change_dt_to_dt2_eps": -0.199,
+   "change_exact": 0.002
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl i=2",
+   "dt2_eps": [
+    -1.292,
+    0.089
+   ],
+   "dt2_rate": [
+    -1.089,
+    0.044
+   ],
+   "dt4_rate": [
+    -1.089,
+    0.044
+   ],
+   "exact_dt2": [
+    -1.008,
+    0.076
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "dt": [
+    -2.301,
+    0.098
+   ],
+   "dt2_eps": [
+    -2.284,
+    0.148
+   ],
+   "dt2_rate": [
+    -2.296,
+    0.101
+   ],
+   "dt4_rate": [
+    -2.294,
+    0.102
+   ],
+   "exact_dt": [
+    -2.136,
+    0.1
+   ],
+   "exact_dt2": [
+    -2.135,
+    0.1
+   ],
+   "change_dt_to_dt2_rate": 0.005,
+   "change_dt2_to_dt4_rate": 0.002,
+   "change_dt_to_dt2_eps": 0.017,
+   "change_exact": 0.001
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "dt": [
+    -4.262,
+    0.088
+   ],
+   "dt2_eps": [
+    -4.237,
+    0.142
+   ],
+   "dt2_rate": [
+    -4.253,
+    0.094
+   ],
+   "dt4_rate": [
+    -4.247,
+    0.098
+   ],
+   "exact_dt": [
+    -4.072,
+    0.085
+   ],
+   "exact_dt2": [
+    -4.07,
+    0.086
+   ],
+   "change_dt_to_dt2_rate": 0.009,
+   "change_dt2_to_dt4_rate": 0.006,
+   "change_dt_to_dt2_eps": 0.025,
+   "change_exact": 0.002
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "dt": [
+    -1.169,
+    0.062
+   ],
+   "dt2_eps": [
+    -1.307,
+    0.046
+   ],
+   "dt2_rate": [
+    -1.166,
+    0.061
+   ],
+   "dt4_rate": [
+    -1.164,
+    0.061
+   ],
+   "exact_dt": [
+    -1.111,
+    0.096
+   ],
+   "exact_dt2": [
+    -1.108,
+    0.096
+   ],
+   "change_dt_to_dt2_rate": 0.003,
+   "change_dt2_to_dt4_rate": 0.002,
+   "change_dt_to_dt2_eps": -0.138,
+   "change_exact": 0.003
+  }
+ ],
+ "ratio": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "dt": [
+    0.936,
+    0.744,
+    0.63,
+    0.587,
+    0.398
+   ],
+   "dt2_eps": [
+    0.969,
+    0.854,
+    0.634,
+    0.53,
+    0.362
+   ],
+   "dt2_rate": [
+    0.939,
+    0.748,
+    0.631,
+    0.587,
+    0.398
+   ],
+   "dt4_rate": [
+    0.94,
+    0.749,
+    0.631,
+    0.587,
+    0.398
+   ],
+   "exact_dt": [
+    0.992,
+    0.959,
+    0.871,
+    0.732,
+    0.428
+   ],
+   "exact_dt2": [
+    0.994,
+    0.96,
+    0.871,
+    0.733,
+    0.429
+   ]
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "dt": [
+    0.98,
+    0.923,
+    0.9,
+    0.881,
+    0.62
+   ],
+   "dt2_eps": [
+    0.991,
+    0.961,
+    0.897,
+    0.854,
+    0.607
+   ],
+   "dt2_rate": [
+    0.981,
+    0.927,
+    0.902,
+    0.881,
+    0.62
+   ],
+   "dt4_rate": [
+    0.985,
+    0.929,
+    0.902,
+    0.881,
+    0.621
+   ],
+   "exact_dt": [
+    0.999,
+    0.998,
+    0.982,
+    0.926,
+    0.633
+   ],
+   "exact_dt2": [
+    0.999,
+    0.998,
+    0.982,
+    0.927,
+    0.635
+   ]
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "dt": [
+    0.485,
+    0.631,
+    0.662,
+    0.583,
+    0.387
+   ],
+   "dt2_eps": [
+    0.345,
+    0.44,
+    0.491,
+    0.474,
+    0.348
+   ],
+   "dt2_rate": [
+    0.486,
+    0.632,
+    0.663,
+    0.584,
+    0.387
+   ],
+   "dt4_rate": [
+    0.486,
+    0.632,
+    0.663,
+    0.584,
+    0.387
+   ],
+   "exact_dt": [
+    0.978,
+    0.912,
+    0.776,
+    0.631,
+    0.4
+   ],
+   "exact_dt2": [
+    0.979,
+    0.914,
+    0.778,
+    0.633,
+    0.399
+   ]
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl i=2",
+   "dt2_eps": [
+    0.327,
+    0.392,
+    0.454,
+    0.481,
+    0.436
+   ],
+   "dt2_rate": [
+    0.462,
+    0.587,
+    0.634,
+    0.598,
+    0.483
+   ],
+   "dt4_rate": [
+    0.462,
+    0.587,
+    0.634,
+    0.598,
+    0.482
+   ],
+   "exact_dt2": [
+    0.978,
+    0.893,
+    0.765,
+    0.658,
+    0.504
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "dt": [
+    0.982,
+    0.88,
+    0.74,
+    0.715,
+    0.592
+   ],
+   "dt2_eps": [
+    0.992,
+    0.95,
+    0.787,
+    0.673,
+    0.547
+   ],
+   "dt2_rate": [
+    0.985,
+    0.887,
+    0.743,
+    0.716,
+    0.592
+   ],
+   "dt4_rate": [
+    0.987,
+    0.89,
+    0.744,
+    0.716,
+    0.592
+   ],
+   "exact_dt": [
+    0.996,
+    0.975,
+    0.923,
+    0.84,
+    0.629
+   ],
+   "exact_dt2": [
+    0.997,
+    0.976,
+    0.923,
+    0.841,
+    0.629
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "dt": [
+    0.889,
+    0.924,
+    0.869,
+    0.88,
+    0.764
+   ],
+   "dt2_eps": [
+    0.873,
+    0.973,
+    0.889,
+    0.844,
+    0.732
+   ],
+   "dt2_rate": [
+    0.861,
+    0.931,
+    0.871,
+    0.88,
+    0.764
+   ],
+   "dt4_rate": [
+    0.859,
+    0.933,
+    0.872,
+    0.88,
+    0.764
+   ],
+   "exact_dt": [
+    0.93,
+    0.999,
+    0.991,
+    0.96,
+    0.792
+   ],
+   "exact_dt2": [
+    0.946,
+    0.998,
+    0.991,
+    0.961,
+    0.792
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "dt": [
+    0.54,
+    0.718,
+    0.752,
+    0.676,
+    0.487
+   ],
+   "dt2_eps": [
+    0.37,
+    0.516,
+    0.609,
+    0.592,
+    0.456
+   ],
+   "dt2_rate": [
+    0.54,
+    0.719,
+    0.755,
+    0.678,
+    0.488
+   ],
+   "dt4_rate": [
+    0.541,
+    0.72,
+    0.756,
+    0.68,
+    0.489
+   ],
+   "exact_dt": [
+    0.982,
+    0.936,
+    0.832,
+    0.706,
+    0.494
+   ],
+   "exact_dt2": [
+    0.985,
+    0.939,
+    0.835,
+    0.709,
+    0.494
+   ]
+  }
+ ],
+ "bounds": [
+  {
+   "pair": [
+    "dt",
+    "dt2_eps"
+   ],
+   "structure": "lattice",
+   "stick": [
+    0.834,
+    1.983
+   ],
+   "slip": [
+    0.97,
+    1.034
+   ]
+  },
+  {
+   "pair": [
+    "dt",
+    "dt2_eps"
+   ],
+   "structure": "tower",
+   "stick": [
+    0.704,
+    1.548
+   ],
+   "slip": [
+    0.974,
+    1.012
+   ]
+  },
+  {
+   "pair": [
+    "dt",
+    "dt2_rate"
+   ],
+   "structure": "lattice",
+   "stick": [
+    0.993,
+    1.015
+   ],
+   "slip": [
+    0.987,
+    1.008
+   ]
+  },
+  {
+   "pair": [
+    "dt",
+    "dt2_rate"
+   ],
+   "structure": "tower",
+   "stick": [
+    0.987,
+    1.017
+   ],
+   "slip": [
+    0.986,
+    1.011
+   ]
+  },
+  {
+   "pair": [
+    "dt2_rate",
+    "dt4_rate"
+   ],
+   "structure": "lattice",
+   "stick": [
+    0.997,
+    1.008
+   ],
+   "slip": [
+    0.992,
+    1.004
+   ]
+  },
+  {
+   "pair": [
+    "dt2_rate",
+    "dt4_rate"
+   ],
+   "structure": "tower",
+   "stick": [
+    0.995,
+    1.009
+   ],
+   "slip": [
+    0.991,
+    1.006
+   ]
+  },
+  {
+   "pair": [
+    "exact_dt",
+    "exact_dt2"
+   ],
+   "structure": "lattice",
+   "stick": [
+    0.978,
+    1.404
+   ],
+   "slip": [
+    0.988,
+    1.014
+   ]
+  },
+  {
+   "pair": [
+    "exact_dt",
+    "exact_dt2"
+   ],
+   "structure": "tower",
+   "stick": [
+    0.937,
+    1.045
+   ],
+   "slip": [
+    0.98,
+    1.021
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "law": "BW m=2",
+   "T": 1.0,
+   "dt": {
+    "nu0.01": 0.758,
+    "nu0.03": 0.89,
+    "nu0.1": 1.114
+   },
+   "dt2_eps": {
+    "nu0.01": 0.76,
+    "nu0.03": 0.892,
+    "nu0.1": 1.116
+   },
+   "dt2_rate": {
+    "nu0.01": 0.759,
+    "nu0.03": 0.891,
+    "nu0.1": 1.115
+   },
+   "dt4_rate": {
+    "nu0.01": 0.76,
+    "nu0.03": 0.891,
+    "nu0.1": 1.115
+   }
+  },
+  {
+   "law": "BW m=2",
+   "T": 2.0,
+   "dt": {
+    "nu0.01": 0.712,
+    "nu0.03": 0.842,
+    "nu0.1": 0.998
+   },
+   "dt2_eps": {
+    "nu0.01": 0.713,
+    "nu0.03": 0.846,
+    "nu0.1": 1.002
+   },
+   "dt2_rate": {
+    "nu0.01": 0.714,
+    "nu0.03": 0.843,
+    "nu0.1": 0.999
+   },
+   "dt4_rate": {
+    "nu0.01": 0.715,
+    "nu0.03": 0.844,
+    "nu0.1": 0.999
+   }
+  },
+  {
+   "law": "BW m=2",
+   "T": 4.0,
+   "dt": {
+    "nu0.01": 0.57,
+    "nu0.03": 0.765,
+    "nu0.1": 0.89
+   },
+   "dt2_eps": {
+    "nu0.01": 0.556,
+    "nu0.03": 0.763,
+    "nu0.1": 0.891
+   },
+   "dt2_rate": {
+    "nu0.01": 0.57,
+    "nu0.03": 0.766,
+    "nu0.1": 0.89
+   },
+   "dt4_rate": {
+    "nu0.01": 0.571,
+    "nu0.03": 0.766,
+    "nu0.1": 0.891
+   }
+  },
+  {
+   "law": "BW m=2",
+   "T": 8.0,
+   "dt": {
+    "nu0.01": 0.446,
+    "nu0.03": 0.67,
+    "nu0.1": 0.843
+   },
+   "dt2_eps": {
+    "nu0.01": 0.444,
+    "nu0.03": 0.64,
+    "nu0.1": 0.833
+   },
+   "dt2_rate": {
+    "nu0.01": 0.445,
+    "nu0.03": 0.672,
+    "nu0.1": 0.844
+   },
+   "dt4_rate": {
+    "nu0.01": 0.445,
+    "nu0.03": 0.673,
+    "nu0.1": 0.844
+   }
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 1.0,
+   "dt": {
+    "nu0.01": 0.454,
+    "nu0.03": 0.721,
+    "nu0.1": 1.095
+   },
+   "dt2_eps": {
+    "nu0.01": 0.458,
+    "nu0.03": 0.722,
+    "nu0.1": 1.093
+   },
+   "dt2_rate": {
+    "nu0.01": 0.455,
+    "nu0.03": 0.722,
+    "nu0.1": 1.094
+   },
+   "dt4_rate": {
+    "nu0.01": 0.455,
+    "nu0.03": 0.722,
+    "nu0.1": 1.094
+   }
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 2.0,
+   "dt": {
+    "nu0.01": 0.406,
+    "nu0.03": 0.638,
+    "nu0.1": 0.949
+   },
+   "dt2_eps": {
+    "nu0.01": 0.413,
+    "nu0.03": 0.642,
+    "nu0.1": 0.949
+   },
+   "dt2_rate": {
+    "nu0.01": 0.407,
+    "nu0.03": 0.638,
+    "nu0.1": 0.948
+   },
+   "dt4_rate": {
+    "nu0.01": 0.407,
+    "nu0.03": 0.639,
+    "nu0.1": 0.947
+   }
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 4.0,
+   "dt": {
+    "nu0.01": 0.348,
+    "nu0.03": 0.56,
+    "nu0.1": 0.804
+   },
+   "dt2_eps": {
+    "nu0.01": 0.302,
+    "nu0.03": 0.562,
+    "nu0.1": 0.81
+   },
+   "dt2_rate": {
+    "nu0.01": 0.347,
+    "nu0.03": 0.56,
+    "nu0.1": 0.805
+   },
+   "dt4_rate": {
+    "nu0.01": 0.346,
+    "nu0.03": 0.56,
+    "nu0.1": 0.805
+   }
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 8.0,
+   "dt": {
+    "nu0.01": 0.201,
+    "nu0.03": 0.429,
+    "nu0.1": 0.695
+   },
+   "dt2_eps": {
+    "nu0.01": 0.191,
+    "nu0.03": 0.415,
+    "nu0.1": 0.708
+   },
+   "dt2_rate": {
+    "nu0.01": 0.199,
+    "nu0.03": 0.428,
+    "nu0.1": 0.695
+   },
+   "dt4_rate": {
+    "nu0.01": 0.199,
+    "nu0.03": 0.427,
+    "nu0.1": 0.695
+   }
+  }
+ ],
+ "tower_map_rho_F_tau0p03": {
+  "4.0": {
+   "dt": 0.869,
+   "dt2_eps": 0.855,
+   "dt2_rate": 0.871
+  },
+  "8.0": {
+   "dt": 0.828,
+   "dt2_eps": 0.813,
+   "dt2_rate": 0.829
+  },
+  "16.0": {
+   "dt": 0.791,
+   "dt2_eps": 0.771,
+   "dt2_rate": 0.793
+  },
+  "32.0": {
+   "dt": 0.767,
+   "dt2_eps": 0.713,
+   "dt2_rate": 0.768
+  }
+ },
+ "design": [
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.1,
+   "dt": 0.745,
+   "dt2_eps": 0.748,
+   "dt2_rate": 0.747
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.03,
+   "dt": 0.89,
+   "dt2_eps": 0.892,
+   "dt2_rate": 0.891
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.01,
+   "dt": 1.083,
+   "dt2_eps": 1.085,
+   "dt2_rate": 1.084
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.1,
+   "dt": 0.698,
+   "dt2_eps": 0.696,
+   "dt2_rate": 0.7
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.03,
+   "dt": 0.842,
+   "dt2_eps": 0.846,
+   "dt2_rate": 0.843
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.01,
+   "dt": 0.984,
+   "dt2_eps": 0.987,
+   "dt2_rate": 0.984
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.1,
+   "dt": 0.553,
+   "dt2_eps": 0.538,
+   "dt2_rate": 0.553
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.03,
+   "dt": 0.765,
+   "dt2_eps": 0.763,
+   "dt2_rate": 0.766
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.01,
+   "dt": 0.878,
+   "dt2_eps": 0.879,
+   "dt2_rate": 0.879
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.1,
+   "dt": 0.426,
+   "dt2_eps": 0.428,
+   "dt2_rate": 0.425
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.03,
+   "dt": 0.67,
+   "dt2_eps": 0.64,
+   "dt2_rate": 0.672
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.01,
+   "dt": 0.831,
+   "dt2_eps": 0.82,
+   "dt2_rate": 0.832
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.1,
+   "dt": 0.432,
+   "dt2_eps": 0.437,
+   "dt2_rate": 0.433
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.03,
+   "dt": 0.721,
+   "dt2_eps": 0.722,
+   "dt2_rate": 0.722
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.01,
+   "dt": 1.053,
+   "dt2_eps": 1.052,
+   "dt2_rate": 1.053
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.1,
+   "dt": 0.387,
+   "dt2_eps": 0.395,
+   "dt2_rate": 0.388
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.03,
+   "dt": 0.638,
+   "dt2_eps": 0.642,
+   "dt2_rate": 0.638
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.01,
+   "dt": 0.92,
+   "dt2_eps": 0.92,
+   "dt2_rate": 0.919
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.1,
+   "dt": 0.32,
+   "dt2_eps": 0.278,
+   "dt2_rate": 0.319
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.03,
+   "dt": 0.56,
+   "dt2_eps": 0.562,
+   "dt2_rate": 0.56
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.01,
+   "dt": 0.786,
+   "dt2_eps": 0.792,
+   "dt2_rate": 0.786
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.1,
+   "dt": 0.181,
+   "dt2_eps": 0.181,
+   "dt2_rate": 0.18
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.03,
+   "dt": 0.429,
+   "dt2_eps": 0.415,
+   "dt2_rate": 0.428
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.01,
+   "dt": 0.669,
+   "dt2_eps": 0.68,
+   "dt2_rate": 0.669
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.1,
+   "dt": 0.696,
+   "dt2_eps": 0.634,
+   "dt2_rate": 0.699
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.03,
+   "dt": 0.869,
+   "dt2_eps": 0.855,
+   "dt2_rate": 0.871
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.01,
+   "dt": 1.033,
+   "dt2_eps": 1.03,
+   "dt2_rate": 1.034
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.1,
+   "dt": 0.613,
+   "dt2_eps": 0.546,
+   "dt2_rate": 0.614
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.03,
+   "dt": 0.828,
+   "dt2_eps": 0.813,
+   "dt2_rate": 0.829
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.01,
+   "dt": 0.976,
+   "dt2_eps": 0.975,
+   "dt2_rate": 0.978
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.1,
+   "dt": 0.535,
+   "dt2_eps": 0.47,
+   "dt2_rate": 0.534
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.03,
+   "dt": 0.791,
+   "dt2_eps": 0.771,
+   "dt2_rate": 0.793
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.01,
+   "dt": 0.934,
+   "dt2_eps": 0.928,
+   "dt2_rate": 0.936
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.1,
+   "dt": 0.446,
+   "dt2_eps": 0.415,
+   "dt2_rate": 0.444
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.03,
+   "dt": 0.767,
+   "dt2_eps": 0.713,
+   "dt2_rate": 0.768
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.01,
+   "dt": 0.911,
+   "dt2_eps": 0.898,
+   "dt2_rate": 0.912
+  }
+ ],
+ "design_exponents": [
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "dt": {
+    "q": 6.84,
+    "p": 0.56,
+    "f": 1.058
+   },
+   "dt2_eps": {
+    "q": 6.89,
+    "p": 0.54,
+    "f": 1.056
+   },
+   "dt2_rate": {
+    "q": 6.88,
+    "p": 0.56,
+    "f": 1.058
+   }
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "dt": {
+    "q": 7.09,
+    "p": 1.11,
+    "f": 1.115
+   },
+   "dt2_eps": {
+    "q": 7.16,
+    "p": 1.16,
+    "f": 1.119
+   },
+   "dt2_rate": {
+    "q": 7.13,
+    "p": 1.11,
+    "f": 1.114
+   }
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "dt": {
+    "q": 7.95,
+    "p": 0.68,
+    "f": 1.061
+   },
+   "dt2_eps": {
+    "q": 7.77,
+    "p": 0.86,
+    "f": 1.08
+   },
+   "dt2_rate": {
+    "q": 7.99,
+    "p": 0.68,
+    "f": 1.061
+   }
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "dt": {
+    "q": 2.87,
+    "p": 0.78,
+    "f": 1.207
+   },
+   "dt2_eps": {
+    "q": 2.99,
+    "p": 0.94,
+    "f": 1.242
+   },
+   "dt2_rate": {
+    "q": 2.84,
+    "p": 0.78,
+    "f": 1.21
+   }
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "dt": {
+    "q": 2.42,
+    "p": 0.46,
+    "f": 1.139
+   },
+   "dt2_eps": {
+    "q": 2.45,
+    "p": 0.44,
+    "f": 1.134
+   },
+   "dt2_rate": {
+    "q": 2.43,
+    "p": 0.46,
+    "f": 1.14
+   }
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "dt": {
+    "q": 2.59,
+    "p": 0.57,
+    "f": 1.165
+   },
+   "dt2_eps": {
+    "q": 2.62,
+    "p": 0.56,
+    "f": 1.16
+   },
+   "dt2_rate": {
+    "q": 2.59,
+    "p": 0.57,
+    "f": 1.165
+   }
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "dt": {
+    "q": 3.02,
+    "p": 0.88,
+    "f": 1.223
+   },
+   "dt2_eps": {
+    "q": 2.94,
+    "p": 0.86,
+    "f": 1.225
+   },
+   "dt2_rate": {
+    "q": 3.01,
+    "p": 0.88,
+    "f": 1.225
+   }
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "dt": {
+    "q": 1.96,
+    "p": 0.96,
+    "f": 1.404
+   },
+   "dt2_eps": {
+    "q": 1.54,
+    "p": 0.92,
+    "f": 1.517
+   },
+   "dt2_rate": {
+    "q": 1.95,
+    "p": 0.96,
+    "f": 1.409
+   }
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "dt": {
+    "q": 6.59,
+    "p": 0.47,
+    "f": 1.05
+   },
+   "dt2_eps": {
+    "q": 6.02,
+    "p": 0.45,
+    "f": 1.053
+   },
+   "dt2_rate": {
+    "q": 6.61,
+    "p": 0.47,
+    "f": 1.05
+   }
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "dt": {
+    "q": 6.67,
+    "p": 0.43,
+    "f": 1.046
+   },
+   "dt2_eps": {
+    "q": 6.05,
+    "p": 0.45,
+    "f": 1.053
+   },
+   "dt2_rate": {
+    "q": 6.68,
+    "p": 0.43,
+    "f": 1.046
+   }
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "dt": {
+    "q": 6.62,
+    "p": 0.29,
+    "f": 1.031
+   },
+   "dt2_eps": {
+    "q": 5.91,
+    "p": 0.37,
+    "f": 1.044
+   },
+   "dt2_rate": {
+    "q": 6.63,
+    "p": 0.29,
+    "f": 1.031
+   }
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "dt": {
+    "q": 6.37,
+    "p": 0.3,
+    "f": 1.033
+   },
+   "dt2_eps": {
+    "q": 2.08,
+    "p": 0.39,
+    "f": 1.139
+   },
+   "dt2_rate": {
+    "q": 6.39,
+    "p": 0.3,
+    "f": 1.033
+   }
+  }
+ ],
+ "boundaries": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "dt": {
+    "bracket_interp": [
+     0.553,
+     0.878
+    ],
+    "kappa_bracket": [
+     0.273,
+     0.638
+    ],
+    "rho_lin_1p5": 0.706,
+    "rho_lin_cstar": 0.511,
+    "pred_cstar": 0.44,
+    "pred_1p5": 0.616,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.538,
+     0.879
+    ],
+    "kappa_bracket": [
+     0.288,
+     0.642
+    ],
+    "rho_lin_1p5": 0.743,
+    "rho_lin_cstar": 0.52,
+    "pred_cstar": 0.452,
+    "pred_1p5": 0.621,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.553,
+     0.879
+    ],
+    "kappa_bracket": [
+     0.274,
+     0.64
+    ],
+    "rho_lin_1p5": 0.708,
+    "rho_lin_cstar": 0.511,
+    "pred_cstar": 0.442,
+    "pred_1p5": 0.618,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   }
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "dt": {
+    "bracket_interp": [
+     0.771,
+     0.933
+    ],
+    "kappa_bracket": [
+     0.493,
+     0.774
+    ],
+    "rho_lin_1p5": 0.829,
+    "rho_lin_cstar": 0.757,
+    "pred_cstar": 0.73,
+    "pred_1p5": 0.83,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.766,
+     0.932
+    ],
+    "kappa_bracket": [
+     0.498,
+     0.776
+    ],
+    "rho_lin_1p5": 0.832,
+    "rho_lin_cstar": 0.758,
+    "pred_cstar": 0.734,
+    "pred_1p5": 0.831,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.772,
+     0.934
+    ],
+    "kappa_bracket": [
+     0.495,
+     0.776
+    ],
+    "rho_lin_1p5": 0.83,
+    "rho_lin_cstar": 0.757,
+    "pred_cstar": 0.733,
+    "pred_1p5": 0.831,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   }
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "dt": {
+    "bracket_interp": [
+     0.32,
+     0.786
+    ],
+    "kappa_bracket": [
+     null,
+     0.46
+    ],
+    "rho_lin_1p5": 0.356,
+    "rho_lin_cstar": 0.19,
+    "pred_cstar": 0.115,
+    "pred_1p5": 0.26,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.278,
+     0.792
+    ],
+    "kappa_bracket": [
+     null,
+     0.452
+    ],
+    "rho_lin_1p5": 0.396,
+    "rho_lin_cstar": 0.222,
+    "pred_cstar": 0.128,
+    "pred_1p5": 0.26,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.319,
+     0.786
+    ],
+    "kappa_bracket": [
+     null,
+     0.462
+    ],
+    "rho_lin_1p5": 0.357,
+    "rho_lin_cstar": 0.19,
+    "pred_cstar": 0.115,
+    "pred_1p5": 0.261,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "dt": {
+    "bracket_interp": [
+     0.613,
+     0.976
+    ],
+    "kappa_bracket": [
+     0.25,
+     0.644
+    ],
+    "rho_lin_1p5": 0.772,
+    "rho_lin_cstar": 0.466,
+    "pred_cstar": 0.45,
+    "pred_1p5": 0.704,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.546,
+     0.975
+    ],
+    "kappa_bracket": [
+     0.259,
+     0.649
+    ],
+    "rho_lin_1p5": 0.783,
+    "rho_lin_cstar": 0.493,
+    "pred_cstar": 0.462,
+    "pred_1p5": 0.707,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.614,
+     0.978
+    ],
+    "kappa_bracket": [
+     0.252,
+     0.647
+    ],
+    "rho_lin_1p5": 0.773,
+    "rho_lin_cstar": 0.464,
+    "pred_cstar": 0.452,
+    "pred_1p5": 0.707,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "dt": {
+    "bracket_interp": [
+     0.826,
+     1.045
+    ],
+    "kappa_bracket": [
+     0.511,
+     0.818
+    ],
+    "rho_lin_1p5": 1.011,
+    "rho_lin_cstar": 0.767,
+    "pred_cstar": 0.79,
+    "pred_1p5": 0.943,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.811,
+     1.041
+    ],
+    "kappa_bracket": [
+     0.518,
+     0.821
+    ],
+    "rho_lin_1p5": 1.014,
+    "rho_lin_cstar": 0.769,
+    "pred_cstar": 0.794,
+    "pred_1p5": 0.945,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.826,
+     1.046
+    ],
+    "kappa_bracket": [
+     0.513,
+     0.82
+    ],
+    "rho_lin_1p5": 1.011,
+    "rho_lin_cstar": 0.766,
+    "pred_cstar": 0.792,
+    "pred_1p5": 0.945,
+    "lin1p5_inside": true,
+    "cstar_inside": true
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "dt": {
+    "bracket_interp": [
+     0.253,
+     0.791
+    ],
+    "kappa_bracket": [
+     null,
+     0.417
+    ],
+    "rho_lin_1p5": 0.344,
+    "rho_lin_cstar": 0.117,
+    "pred_cstar": null,
+    "pred_1p5": 0.285,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   },
+   "dt2_eps": {
+    "bracket_interp": [
+     0.241,
+     0.791
+    ],
+    "kappa_bracket": [
+     null,
+     0.408
+    ],
+    "rho_lin_1p5": 0.384,
+    "rho_lin_cstar": 0.149,
+    "pred_cstar": 0.109,
+    "pred_1p5": 0.28,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   },
+   "dt2_rate": {
+    "bracket_interp": [
+     0.253,
+     0.791
+    ],
+    "kappa_bracket": [
+     null,
+     0.419
+    ],
+    "rho_lin_1p5": 0.344,
+    "rho_lin_cstar": 0.116,
+    "pred_cstar": null,
+    "pred_1p5": 0.287,
+    "lin1p5_inside": true,
+    "cstar_inside": null
+   }
+  }
+ ],
+ "aggregates": {
+  "maps_rhoF_max_abs_dt_vs_dt2_eps": 0.046,
+  "design_dt_vs_dt2_eps": {
+   "0.1": 0.067,
+   "0.03": 0.054,
+   "0.01": 0.013
+  },
+  "design_none_changed_dt_vs_dt2_eps": [],
+  "q_dt_vs_dt2_eps": [
+   [
+    "lattice, Bouc-Wen n=2",
+    1.0,
+    6.84,
+    6.89
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    2.0,
+    7.09,
+    7.16
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    4.0,
+    7.95,
+    7.77
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    8.0,
+    2.87,
+    2.99
+   ],
+   [
+    "lattice, Dahl i=1",
+    1.0,
+    2.42,
+    2.45
+   ],
+   [
+    "lattice, Dahl i=1",
+    2.0,
+    2.59,
+    2.62
+   ],
+   [
+    "lattice, Dahl i=1",
+    4.0,
+    3.02,
+    2.94
+   ],
+   [
+    "lattice, Dahl i=1",
+    8.0,
+    1.96,
+    1.54
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    4.0,
+    6.59,
+    6.02
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    8.0,
+    6.67,
+    6.05
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    16.0,
+    6.62,
+    5.91
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    32.0,
+    6.37,
+    2.08
+   ]
+  ],
+  "maps_rhoF_max_abs_dt_vs_dt2_rate": 0.002,
+  "design_dt_vs_dt2_rate": {
+   "0.1": 0.003,
+   "0.03": 0.002,
+   "0.01": 0.002
+  },
+  "design_none_changed_dt_vs_dt2_rate": [],
+  "q_dt_vs_dt2_rate": [
+   [
+    "lattice, Bouc-Wen n=2",
+    1.0,
+    6.84,
+    6.88
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    2.0,
+    7.09,
+    7.13
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    4.0,
+    7.95,
+    7.99
+   ],
+   [
+    "lattice, Bouc-Wen n=2",
+    8.0,
+    2.87,
+    2.84
+   ],
+   [
+    "lattice, Dahl i=1",
+    1.0,
+    2.42,
+    2.43
+   ],
+   [
+    "lattice, Dahl i=1",
+    2.0,
+    2.59,
+    2.59
+   ],
+   [
+    "lattice, Dahl i=1",
+    4.0,
+    3.02,
+    3.01
+   ],
+   [
+    "lattice, Dahl i=1",
+    8.0,
+    1.96,
+    1.95
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    4.0,
+    6.59,
+    6.61
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    8.0,
+    6.67,
+    6.68
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    16.0,
+    6.62,
+    6.63
+   ],
+   [
+    "tower, Bouc-Wen n=2",
+    32.0,
+    6.37,
+    6.39
+   ]
+  ],
+  "maps_rhoF_max_abs_dt2_rate_vs_dt4_rate": 0.001,
+  "boundaries_max_abs_dt_vs_dt2_eps": {
+   "rho_lin_1p5": 0.04,
+   "rho_lin_cstar": 0.032,
+   "pred_cstar": 0.013
+  },
+  "boundaries_max_abs_dt_vs_dt2_rate": {
+   "rho_lin_1p5": 0.002,
+   "rho_lin_cstar": 0.002,
+   "pred_cstar": 0.003
+  },
+  "cor2_within_0p10_dt": 11,
+  "cor2_absdiff_dt": [
+   0.071,
+   0.09,
+   0.027,
+   0.001,
+   0.075,
+   0.096,
+   0.016,
+   0.068,
+   0.023,
+   0.068,
+   null,
+   0.059
+  ],
+  "inside_dt": {
+   "cstar": [
+    true,
+    true,
+    null,
+    true,
+    true,
+    null
+   ],
+   "lin1p5": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "cor2_within_0p10_dt2_eps": 9,
+  "cor2_absdiff_dt2_eps": [
+   0.068,
+   0.122,
+   0.024,
+   0.001,
+   0.094,
+   0.136,
+   0.031,
+   0.076,
+   0.025,
+   0.069,
+   0.04,
+   0.104
+  ],
+  "inside_dt2_eps": {
+   "cstar": [
+    true,
+    true,
+    null,
+    true,
+    true,
+    null
+   ],
+   "lin1p5": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "cor2_within_0p10_dt2_rate": 11,
+  "cor2_absdiff_dt2_rate": [
+   0.069,
+   0.09,
+   0.024,
+   0.001,
+   0.075,
+   0.096,
+   0.012,
+   0.066,
+   0.026,
+   0.066,
+   null,
+   0.057
+  ],
+  "inside_dt2_rate": {
+   "cstar": [
+    true,
+    true,
+    null,
+    true,
+    true,
+    null
+   ],
+   "lin1p5": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "dahl_ratio_range": {
+   "lattice Dahl m=1": {
+    "dt": [
+     0.387,
+     0.662
+    ],
+    "dt2_eps": [
+     0.345,
+     0.491
+    ],
+    "dt2_rate": [
+     0.387,
+     0.663
+    ],
+    "dt4_rate": [
+     0.387,
+     0.663
+    ],
+    "exact_dt": [
+     0.4,
+     0.978
+    ],
+    "exact_dt2": [
+     0.399,
+     0.979
+    ]
+   },
+   "lattice Dahl i=2": {
+    "dt2_eps": [
+     0.327,
+     0.481
+    ],
+    "dt2_rate": [
+     0.462,
+     0.634
+    ],
+    "dt4_rate": [
+     0.462,
+     0.634
+    ],
+    "exact_dt2": [
+     0.504,
+     0.978
+    ]
+   },
+   "tower Dahl m=1": {
+    "dt": [
+     0.487,
+     0.752
+    ],
+    "dt2_eps": [
+     0.37,
+     0.609
+    ],
+    "dt2_rate": [
+     0.488,
+     0.755
+    ],
+    "dt4_rate": [
+     0.489,
+     0.756
+    ],
+    "exact_dt": [
+     0.494,
+     0.982
+    ],
+    "exact_dt2": [
+     0.494,
+     0.985
+    ]
+   }
+  }
+ }
+}

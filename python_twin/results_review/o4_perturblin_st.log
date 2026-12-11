@@ -1,0 +1,4 @@
+perturblin rho=2.0 seed=0 nn_lin  lnFy err -0.011 cost/floor 2.644 heldout 3.94e-02 x2amp 4.75e-02 (76 it, 182s)
+perturblin rho=2.0 seed=1 nn_lin  lnFy err -0.040 cost/floor 403.903 heldout 4.41e-01 x2amp 3.33e-01 (11 it, 32s)
+perturblin rho=2.0 seed=2 nn_lin  lnFy err +0.011 cost/floor 1.531 heldout 2.69e-02 x2amp 3.01e-02 (53 it, 140s)
+elapsed 5.9 min

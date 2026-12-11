@@ -1,0 +1,4 @@
+== ridge  rhos [2.0]  seeds [0]  smoke True
+ridge bw2 opt=0.001 rho=2 seed=0 nn     lnFy err +0.0142 cost/floor 154.960 heldout 2.81e-01 x2amp 1.68e-01 it 2 (6s) | first 154.96 restarts 0 | h err in (max) 0.696/2.567  band cover in 0.08/0.01 out None/None  sd in 0.011/0.008  sd lnFy 1.63e-03
+ridge bw2 opt=0.1 rho=2 seed=0 nn     lnFy err +0.0324 cost/floor 169.506 heldout 2.86e-01 x2amp 1.73e-01 it 2 (6s) | first 169.51 restarts 0 | h err in (max) 0.517/0.512  band cover in 0.02/0.01 out None/None  sd in 0.006/0.006  sd lnFy 6.31e-04
+ALLDONE ridge 0.2 min

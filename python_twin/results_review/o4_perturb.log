@@ -1,0 +1,10 @@
+perturb rho=2.0 seed=0 oracle  lnFy err -0.045 cost/floor 26.225 heldout 1.09e-01 x2amp 7.09e-02 (5 it, 15s)
+perturb rho=2.0 seed=0 dahl    lnFy err -0.012 cost/floor 59.247 heldout 1.86e-01 x2amp 1.17e-01 (4 it, 16s)
+perturb rho=2.0 seed=0 nn      lnFy err -0.007 cost/floor 2.413 heldout 4.38e-02 x2amp 3.66e-02 (40 it, 473s)
+perturb rho=2.0 seed=1 oracle  lnFy err -0.045 cost/floor 26.027 heldout 1.09e-01 x2amp 7.08e-02 (3 it, 15s)
+perturb rho=2.0 seed=1 dahl    lnFy err -0.012 cost/floor 58.934 heldout 1.86e-01 x2amp 1.17e-01 (5 it, 19s)
+perturb rho=2.0 seed=1 nn      lnFy err -0.010 cost/floor 2.726 heldout 5.15e-02 x2amp 3.82e-02 (40 it, 444s)
+perturb rho=2.0 seed=2 oracle  lnFy err -0.045 cost/floor 26.338 heldout 1.09e-01 x2amp 7.11e-02 (4 it, 9s)
+perturb rho=2.0 seed=2 dahl    lnFy err -0.012 cost/floor 59.311 heldout 1.86e-01 x2amp 1.17e-01 (4 it, 9s)
+perturb rho=2.0 seed=2 nn      lnFy err -0.012 cost/floor 2.806 heldout 5.38e-02 x2amp 5.08e-02 (40 it, 337s)
+elapsed 22.4 min

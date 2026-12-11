@@ -1,0 +1,13 @@
+lra_truelaw s0 adam     1 loss 1.268e+06 eom 1.51e+04 cmp 9.63e-01 rate 1.10e+00 data 9595.973 | lam 1 4.6e+05 4e+05 39 | lnFy err +0.350 (2s)
+lra_truelaw s0 adam  2000 loss 1.635e+02 eom 3.31e+01 cmp 5.05e-05 rate 2.31e-05 data 1.323 | lam 1 5.3e+05 2.5e+06 35 | lnFy err +0.551 (68s)
+lra_truelaw s0 adam  4000 loss 7.359e+01 eom 1.57e+01 cmp 1.25e-05 rate 2.63e-06 data 0.923 | lam 1 6.8e+05 5.7e+06 37 | lnFy err +0.661 (138s)
+lra_truelaw s0 adam  6000 loss 6.875e+01 eom 1.09e+01 cmp 8.54e-06 rate 9.00e-07 data 0.823 | lam 1 7.5e+05 9.1e+06 53 | lnFy err +0.707 (218s)
+lra_truelaw s0 adam  8000 loss 7.737e+01 eom 9.38e+00 cmp 5.03e-06 rate 4.31e-07 data 0.780 | lam 1 7.5e+05 1.3e+07 75 | lnFy err +0.727 (305s)
+lra_truelaw s0 adam 10000 loss 7.851e+01 eom 7.69e+00 cmp 4.51e-06 rate 3.69e-07 data 0.863 | lam 1 7.4e+05 1.5e+07 72 | lnFy err +0.746 (388s)
+lra_truelaw s0 adam 12000 loss 6.259e+01 eom 6.92e+00 cmp 2.83e-06 rate 2.05e-07 data 0.773 | lam 1 8e+05 1.7e+07 65 | lnFy err +0.759 (471s)
+lra_truelaw s0 adam 14000 loss 5.917e+01 eom 6.14e+00 cmp 2.15e-06 rate 1.38e-07 data 0.750 | lam 1 8.8e+05 1.9e+07 65 | lnFy err +0.770 (556s)
+lra_truelaw s0 adam 16000 loss 5.798e+01 eom 5.77e+00 cmp 1.75e-06 rate 1.10e-07 data 0.754 | lam 1 1e+06 2.2e+07 64 | lnFy err +0.778 (638s)
+lra_truelaw s0 adam 18000 loss 5.338e+01 eom 5.55e+00 cmp 1.30e-06 rate 9.72e-08 data 0.744 | lam 1 1.2e+06 2.5e+07 59 | lnFy err +0.784 (723s)
+lra_truelaw s0 adam 20000 loss 6.229e+01 eom 5.27e+00 cmp 1.05e-06 rate 6.98e-08 data 0.735 | lam 1 1.4e+06 2.8e+07 73 | lnFy err +0.789 (807s)
+lra_truelaw s0 lbfgs  5000 loss 5.469e+01 eom 2.70e+00 cmp 7.86e-08 rate 6.15e-09 data 0.709 | lam frozen | lnFy err +1.510 (1249s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=0 lra_truelaw: lnFy err +1.510 (after Adam +0.789)  sim-cost/floor 1900.81  heldout 8.60e-01  x2amp 1.68e+00  (1249s)

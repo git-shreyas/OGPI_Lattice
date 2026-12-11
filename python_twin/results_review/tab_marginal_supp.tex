@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\tabfont
+\caption{Marginal bound on $\ln F_y$ (all five parameters unknown) in the stick window $\rho\in[0.1,0.35]$. Fisher information from central differences with steps $h=10^{-2}$, $3\times10^{-3}$, $10^{-3}$ and $3\times10^{-4}$ (log-parameters); a level counts as resolved when the bounds at $h=10^{-3}$ and $3\times10^{-4}$ agree within 5\%. Exponents with $\pm2$ regression standard errors, fitted on the resolved levels only (their number in brackets; n.r.: fewer than three resolved). Conditional exponent ($h=10^{-3}$) on all six levels. Prediction of Proposition~\ref{prop:scaling} and Corollary~\ref{cor:null}: $-m$ (conditional) and $-2m$ (marginal), both for an exact sign. Last column: largest ratio of the marginal bounds at $h=10^{-3}$ and $3\times10^{-4}$ over the window, exact sign at $\Delta t$ / $\Delta t/2$.}
+\label{sup:tab-marginal}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+ & & & & \multicolumn{4}{c}{Marginal exponent} & \\
+\cmidrule(lr){5-8}
+Structure & Joint law & $m$ & Conditional, exact & Exact, $\Delta t$ & Exact, $\Delta t/2$ & $\varepsilon=10^{-4}$, $\Delta t$ & $\varepsilon=10^{-3}$, $\Delta t$ & FD spread\\
+\midrule
+Lattice & Bouc--Wen $m=2$ & 2 & $-2.030\pm0.012$ & n.r.\ (1) & n.r.\ (1) & $-0.555\pm0.582$ (6)$^{\mathrm{a}}$ & $-2.985\pm0.233$ (4)$^{\mathrm{a}}$ & 9.9 / 7.4\\
+Lattice & Bouc--Wen $m=4$ & 4 & $-4.006\pm0.003$ & n.r.\ (1) & n.r.\ (1) & n.r.\ (1) & n.r.\ (1) & 11.5 / 11.9\\
+Lattice & Dahl $m=1$ & 1 & $-0.967\pm0.006$ & $-1.943\pm0.033$ (3) & $-2.008\pm0.050$ (4) & $-1.796\pm0.093$ (6) & $-1.039\pm0.119$ (6) & 1.4 / 1.1\\
+Lattice & Dahl $i=2$ & 1 & $-0.932\pm0.009$ & $-1.934\pm0.059$ (4) & $-1.951\pm0.026$ (6) & $-1.833\pm0.057$ (6) & $-1.156\pm0.139$ (6) & 1.1 / 1.0\\
+Tower & Bouc--Wen $m=2$ & 2 & $-2.039\pm0.014$ & n.r.\ (0) & n.r.\ (0) & n.r.\ (0) & n.r.\ (2) & 10.5 / 10.3\\
+Tower & Bouc--Wen $m=4$ & 4 & $-3.998\pm0.009$ & n.r.\ (1) & n.r.\ (1) & n.r.\ (1) & n.r.\ (1) & 9.5 / 9.4\\
+Tower & Dahl $m=1$ & 1 & $-1.013\pm0.015$ & $-1.964\pm0.038$ (5) & $-1.973\pm0.024$ (5) & $-1.920\pm0.035$ (5) & $-1.288\pm0.077$ (6) & 1.1 / 1.1\\
+\bottomrule
+\multicolumn{9}{@{}l}{\footnotesize $^{\mathrm{a}}$Resolved by the criterion, but the bound at $h=3\times10^{-3}$ differs by up to a factor of 5.0 and 6.1 on these levels; not a test.}
+\end{tabular}}
+\end{table}

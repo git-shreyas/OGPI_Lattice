@@ -1,0 +1,1749 @@
+{
+ "dt": {
+  "lattice": [
+   0.000625,
+   0.0003125
+  ],
+  "tower": [
+   0.001,
+   0.0005
+  ]
+ },
+ "exponents": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "slope_dt": -2.38610461108922,
+   "se2_dt": 0.12094301388283964,
+   "slope_dthalf": -2.3502815764561027,
+   "se2_dthalf": 0.18609276427564073
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "slope_dt": -4.354842601128629,
+   "se2_dt": 0.1098635470381832,
+   "slope_dthalf": -4.31845075510838,
+   "se2_dthalf": 0.1708655461947454
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "slope_dt": -1.1296332057181795,
+   "se2_dt": 0.047229568331389735,
+   "slope_dthalf": -1.3289767701527464,
+   "se2_dthalf": 0.08129696120932138
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl i=2",
+   "slope_dt": null,
+   "se2_dt": null,
+   "slope_dthalf": -1.2915875036698186,
+   "se2_dthalf": 0.0894482529014292
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "slope_dt": -2.301161950806948,
+   "se2_dt": 0.09810446853520667,
+   "slope_dthalf": -2.2842934406400994,
+   "se2_dthalf": 0.14830091491774938
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "slope_dt": -4.261598341717591,
+   "se2_dt": 0.08827379233944253,
+   "slope_dthalf": -4.236513741641279,
+   "se2_dthalf": 0.1424224555620183
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "slope_dt": -1.168997700541367,
+   "se2_dt": 0.061573898851089416,
+   "slope_dthalf": -1.306860955327958,
+   "se2_dthalf": 0.04551839208123696
+  }
+ ],
+ "ratio": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.936,
+    0.744,
+    0.63,
+    0.587,
+    0.398
+   ],
+   "ratio_dthalf": [
+    0.969,
+    0.854,
+    0.634,
+    0.53,
+    0.362
+   ]
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.98,
+    0.923,
+    0.9,
+    0.881,
+    0.62
+   ],
+   "ratio_dthalf": [
+    0.991,
+    0.961,
+    0.897,
+    0.854,
+    0.607
+   ]
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.485,
+    0.631,
+    0.662,
+    0.583,
+    0.387
+   ],
+   "ratio_dthalf": [
+    0.345,
+    0.44,
+    0.491,
+    0.474,
+    0.348
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.982,
+    0.88,
+    0.74,
+    0.715,
+    0.592
+   ],
+   "ratio_dthalf": [
+    0.992,
+    0.95,
+    0.787,
+    0.673,
+    0.547
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.889,
+    0.924,
+    0.869,
+    0.88,
+    0.764
+   ],
+   "ratio_dthalf": [
+    0.873,
+    0.973,
+    0.889,
+    0.844,
+    0.732
+   ]
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75
+   ],
+   "ratio_dt": [
+    0.54,
+    0.718,
+    0.752,
+    0.676,
+    0.487
+   ],
+   "ratio_dthalf": [
+    0.37,
+    0.516,
+    0.609,
+    0.592,
+    0.456
+   ]
+  }
+ ],
+ "boundaries": [
+  {
+   "structure": "lattice",
+   "law": "BW m=2",
+   "dt": {
+    "bracket_grid": [
+     0.6123724356957945,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.553,
+     0.878
+    ],
+    "rho_lin_1p5": 0.706,
+    "rho_lin_cstar": 0.511,
+    "pred_cstar": 0.44,
+    "pred_1p5": 0.616,
+    "median_cost": [
+     0.976,
+     0.977,
+     0.988,
+     1.046,
+     1.599,
+     6.339,
+     231.662,
+     615.545,
+     566.223,
+     636.788
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.6123724356957945,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.538,
+     0.879
+    ],
+    "rho_lin_1p5": 0.743,
+    "rho_lin_cstar": 0.52,
+    "pred_cstar": 0.452,
+    "pred_1p5": 0.621,
+    "median_cost": [
+     0.976,
+     0.977,
+     0.986,
+     1.03,
+     1.514,
+     6.162,
+     235.957,
+     621.585,
+     569.869,
+     639.889
+    ]
+   }
+  },
+  {
+   "structure": "lattice",
+   "law": "BW m=4",
+   "dt": {
+    "bracket_grid": [
+     0.8660254037844386,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.771,
+     0.933
+    ],
+    "rho_lin_1p5": 0.829,
+    "rho_lin_cstar": 0.757,
+    "pred_cstar": 0.73,
+    "pred_1p5": 0.83,
+    "median_cost": [
+     0.976,
+     0.976,
+     0.976,
+     0.978,
+     1.034,
+     3.009,
+     280.51,
+     668.434,
+     571.816,
+     654.299
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.8660254037844386,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.766,
+     0.932
+    ],
+    "rho_lin_1p5": 0.832,
+    "rho_lin_cstar": 0.758,
+    "pred_cstar": 0.734,
+    "pred_1p5": 0.831,
+    "median_cost": [
+     0.976,
+     0.976,
+     0.976,
+     0.978,
+     1.029,
+     2.913,
+     283.679,
+     671.592,
+     572.856,
+     655.7
+    ]
+   }
+  },
+  {
+   "structure": "lattice",
+   "law": "Dahl m=1",
+   "dt": {
+    "bracket_grid": [
+     0.264575131106459,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.32,
+     0.786
+    ],
+    "rho_lin_1p5": 0.356,
+    "rho_lin_cstar": 0.19,
+    "pred_cstar": 0.115,
+    "pred_1p5": 0.26,
+    "median_cost": [
+     0.987,
+     1.077,
+     1.466,
+     2.311,
+     5.667,
+     16.457,
+     173.904,
+     494.258,
+     521.034,
+     579.968
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.264575131106459,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.278,
+     0.792
+    ],
+    "rho_lin_1p5": 0.396,
+    "rho_lin_cstar": 0.222,
+    "pred_cstar": 0.128,
+    "pred_1p5": 0.26,
+    "median_cost": [
+     0.979,
+     1.025,
+     1.294,
+     1.983,
+     5.098,
+     15.927,
+     179.26,
+     506.536,
+     527.349,
+     585.257
+    ]
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=2",
+   "dt": {
+    "bracket_grid": [
+     0.6123724356957945,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.613,
+     0.976
+    ],
+    "rho_lin_1p5": 0.772,
+    "rho_lin_cstar": 0.466,
+    "pred_cstar": 0.45,
+    "pred_1p5": 0.704,
+    "median_cost": [
+     1.013,
+     1.013,
+     1.02,
+     1.057,
+     1.385,
+     3.018,
+     36.062,
+     118.979,
+     475.253,
+     412.263
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.6123724356957945,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.546,
+     0.975
+    ],
+    "rho_lin_1p5": 0.783,
+    "rho_lin_cstar": 0.493,
+    "pred_cstar": 0.462,
+    "pred_1p5": 0.707,
+    "median_cost": [
+     1.013,
+     1.013,
+     1.019,
+     1.05,
+     1.337,
+     2.894,
+     36.384,
+     119.684,
+     476.972,
+     413.701
+    ]
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "BW m=4",
+   "dt": {
+    "bracket_grid": [
+     0.8660254037844386,
+     1.224744871391589
+    ],
+    "bracket_interp": [
+     0.826,
+     1.045
+    ],
+    "rho_lin_1p5": 1.011,
+    "rho_lin_cstar": 0.767,
+    "pred_cstar": 0.79,
+    "pred_1p5": 0.943,
+    "median_cost": [
+     1.013,
+     1.013,
+     1.013,
+     1.013,
+     1.026,
+     1.374,
+     33.936,
+     124.3,
+     498.433,
+     423.333
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.8660254037844386,
+     1.224744871391589
+    ],
+    "bracket_interp": [
+     0.811,
+     1.041
+    ],
+    "rho_lin_1p5": 1.014,
+    "rho_lin_cstar": 0.769,
+    "pred_cstar": 0.794,
+    "pred_1p5": 0.945,
+    "median_cost": [
+     1.013,
+     1.013,
+     1.013,
+     1.013,
+     1.024,
+     1.348,
+     34.081,
+     124.92,
+     499.728,
+     424.009
+    ]
+   }
+  },
+  {
+   "structure": "tower",
+   "law": "Dahl m=1",
+   "dt": {
+    "bracket_grid": [
+     0.264575131106459,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.253,
+     0.791
+    ],
+    "rho_lin_1p5": 0.344,
+    "rho_lin_cstar": 0.117,
+    "pred_cstar": null,
+    "pred_1p5": 0.285,
+    "median_cost": [
+     1.028,
+     1.129,
+     1.515,
+     2.218,
+     4.461,
+     9.273,
+     41.944,
+     115.142,
+     412.304,
+     375.748
+    ]
+   },
+   "dthalf": {
+    "bracket_grid": [
+     0.264575131106459,
+     0.8660254037844386
+    ],
+    "bracket_interp": [
+     0.241,
+     0.791
+    ],
+    "rho_lin_1p5": 0.384,
+    "rho_lin_cstar": 0.149,
+    "pred_cstar": 0.109,
+    "pred_1p5": 0.28,
+    "median_cost": [
+     1.018,
+     1.073,
+     1.359,
+     1.981,
+     4.144,
+     8.991,
+     42.751,
+     116.866,
+     416.038,
+     378.633
+    ]
+   }
+  }
+ ],
+ "maps": [
+  {
+   "law": "BW m=2",
+   "T": 1.0,
+   "dt": {
+    "nu0.01": 0.758,
+    "nu0.03": 0.89,
+    "nu0.1": 1.114
+   },
+   "dthalf": {
+    "nu0.01": 0.76,
+    "nu0.03": 0.892,
+    "nu0.1": 1.116
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.531,
+    1.549,
+    0.776,
+    0.764,
+    1.025,
+    1.008,
+    0.993,
+    0.999,
+    1.003,
+    1.0
+   ]
+  },
+  {
+   "law": "BW m=2",
+   "T": 2.0,
+   "dt": {
+    "nu0.01": 0.712,
+    "nu0.03": 0.842,
+    "nu0.1": 0.998
+   },
+   "dthalf": {
+    "nu0.01": 0.713,
+    "nu0.03": 0.846,
+    "nu0.1": 1.002
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.886,
+    1.58,
+    0.79,
+    0.772,
+    1.044,
+    1.021,
+    1.004,
+    1.004,
+    0.989,
+    1.001
+   ]
+  },
+  {
+   "law": "BW m=2",
+   "T": 4.0,
+   "dt": {
+    "nu0.01": 0.57,
+    "nu0.03": 0.765,
+    "nu0.1": 0.89
+   },
+   "dthalf": {
+    "nu0.01": 0.556,
+    "nu0.03": 0.763,
+    "nu0.1": 0.891
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.056,
+    1.615,
+    1.129,
+    0.896,
+    0.983,
+    1.034,
+    0.983,
+    0.997,
+    0.993,
+    0.995
+   ]
+  },
+  {
+   "law": "BW m=2",
+   "T": 8.0,
+   "dt": {
+    "nu0.01": 0.446,
+    "nu0.03": 0.67,
+    "nu0.1": 0.843
+   },
+   "dthalf": {
+    "nu0.01": 0.444,
+    "nu0.03": 0.64,
+    "nu0.1": 0.833
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.002,
+    1.193,
+    1.181,
+    0.9,
+    0.857,
+    1.03,
+    0.987,
+    0.995,
+    0.988,
+    0.996
+   ]
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 1.0,
+   "dt": {
+    "nu0.01": 0.454,
+    "nu0.03": 0.721,
+    "nu0.1": 1.095
+   },
+   "dthalf": {
+    "nu0.01": 0.458,
+    "nu0.03": 0.722,
+    "nu0.1": 1.093
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.453,
+    1.135,
+    1.046,
+    1.014,
+    1.003,
+    0.998,
+    0.99,
+    0.987,
+    0.996,
+    0.997
+   ]
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 2.0,
+   "dt": {
+    "nu0.01": 0.406,
+    "nu0.03": 0.638,
+    "nu0.1": 0.949
+   },
+   "dthalf": {
+    "nu0.01": 0.413,
+    "nu0.03": 0.642,
+    "nu0.1": 0.949
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.688,
+    1.13,
+    1.053,
+    1.025,
+    1.011,
+    0.998,
+    0.992,
+    0.995,
+    0.983,
+    0.998
+   ]
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 4.0,
+   "dt": {
+    "nu0.01": 0.348,
+    "nu0.03": 0.56,
+    "nu0.1": 0.804
+   },
+   "dthalf": {
+    "nu0.01": 0.302,
+    "nu0.03": 0.562,
+    "nu0.1": 0.81
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.983,
+    0.84,
+    0.834,
+    1.005,
+    1.039,
+    1.007,
+    0.97,
+    0.985,
+    0.976,
+    0.997
+   ]
+  },
+  {
+   "law": "Dahl m=1",
+   "T": 8.0,
+   "dt": {
+    "nu0.01": 0.201,
+    "nu0.03": 0.429,
+    "nu0.1": 0.695
+   },
+   "dthalf": {
+    "nu0.01": 0.191,
+    "nu0.03": 0.415,
+    "nu0.1": 0.708
+   },
+   "sd_lnFy_ratio_dthalf_over_dt": [
+    1.771,
+    0.912,
+    0.873,
+    1.014,
+    1.058,
+    1.019,
+    0.964,
+    0.984,
+    0.979,
+    0.993
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "law": "BW n=2",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "cond_dt": [
+    516000000000.0,
+    13700000000.0,
+    758000000.0,
+    183000000.0,
+    16000000.0,
+    581000.0,
+    5920.0,
+    865.0,
+    663.0,
+    841.0
+   ],
+   "cond_dthalf": [
+    561000000000.0,
+    31800000000.0,
+    968000000.0,
+    163000000.0,
+    17100000.0,
+    655000.0,
+    5780.0,
+    864.0,
+    666.0,
+    833.0
+   ]
+  },
+  {
+   "law": "Dahl i=1",
+   "rho": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "cond_dt": [
+    414000000.0,
+    89200000.0,
+    20400000.0,
+    4970000.0,
+    630000.0,
+    110000.0,
+    11400.0,
+    1420.0,
+    736.0,
+    870.0
+   ],
+   "cond_dthalf": [
+    2150000000.0,
+    82300000.0,
+    17600000.0,
+    5820000.0,
+    734000.0,
+    117000.0,
+    11200.0,
+    1410.0,
+    740.0,
+    889.0
+   ]
+  }
+ ],
+ "design": [
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.745,
+   "rho_req_dthalf": 0.748,
+   "pga_dt": 0.2,
+   "pga_dthalf": 0.201
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.89,
+   "rho_req_dthalf": 0.892,
+   "pga_dt": 0.239,
+   "pga_dthalf": 0.24
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "tau": 0.01,
+   "rho_req_dt": 1.083,
+   "rho_req_dthalf": 1.085,
+   "pga_dt": 0.292,
+   "pga_dthalf": 0.292
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.698,
+   "rho_req_dthalf": 0.696,
+   "pga_dt": 0.186,
+   "pga_dthalf": 0.186
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.842,
+   "rho_req_dthalf": 0.846,
+   "pga_dt": 0.225,
+   "pga_dthalf": 0.226
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.984,
+   "rho_req_dthalf": 0.987,
+   "pga_dt": 0.263,
+   "pga_dthalf": 0.264
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.553,
+   "rho_req_dthalf": 0.538,
+   "pga_dt": 0.058,
+   "pga_dthalf": 0.057
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.765,
+   "rho_req_dthalf": 0.763,
+   "pga_dt": 0.081,
+   "pga_dthalf": 0.081
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.878,
+   "rho_req_dthalf": 0.879,
+   "pga_dt": 0.093,
+   "pga_dthalf": 0.093
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.426,
+   "rho_req_dthalf": 0.428,
+   "pga_dt": 0.052,
+   "pga_dthalf": 0.052
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.67,
+   "rho_req_dthalf": 0.64,
+   "pga_dt": 0.081,
+   "pga_dthalf": 0.077
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.831,
+   "rho_req_dthalf": 0.82,
+   "pga_dt": 0.101,
+   "pga_dthalf": 0.099
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.432,
+   "rho_req_dthalf": 0.437,
+   "pga_dt": 0.116,
+   "pga_dthalf": 0.118
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.721,
+   "rho_req_dthalf": 0.722,
+   "pga_dt": 0.194,
+   "pga_dthalf": 0.194
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "tau": 0.01,
+   "rho_req_dt": 1.053,
+   "rho_req_dthalf": 1.052,
+   "pga_dt": 0.283,
+   "pga_dthalf": 0.283
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.387,
+   "rho_req_dthalf": 0.395,
+   "pga_dt": 0.104,
+   "pga_dthalf": 0.105
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.638,
+   "rho_req_dthalf": 0.642,
+   "pga_dt": 0.17,
+   "pga_dthalf": 0.172
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.92,
+   "rho_req_dthalf": 0.92,
+   "pga_dt": 0.246,
+   "pga_dthalf": 0.246
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.32,
+   "rho_req_dthalf": 0.278,
+   "pga_dt": 0.034,
+   "pga_dthalf": 0.029
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.56,
+   "rho_req_dthalf": 0.562,
+   "pga_dt": 0.059,
+   "pga_dthalf": 0.059
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.786,
+   "rho_req_dthalf": 0.792,
+   "pga_dt": 0.083,
+   "pga_dthalf": 0.084
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.181,
+   "rho_req_dthalf": 0.181,
+   "pga_dt": 0.022,
+   "pga_dthalf": 0.022
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.429,
+   "rho_req_dthalf": 0.415,
+   "pga_dt": 0.052,
+   "pga_dthalf": 0.05
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.669,
+   "rho_req_dthalf": 0.68,
+   "pga_dt": 0.081,
+   "pga_dthalf": 0.082
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.696,
+   "rho_req_dthalf": 0.634,
+   "pga_dt": 0.238,
+   "pga_dthalf": 0.217
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.869,
+   "rho_req_dthalf": 0.855,
+   "pga_dt": 0.297,
+   "pga_dthalf": 0.292
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "tau": 0.01,
+   "rho_req_dt": 1.033,
+   "rho_req_dthalf": 1.03,
+   "pga_dt": 0.353,
+   "pga_dthalf": 0.352
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.613,
+   "rho_req_dthalf": 0.546,
+   "pga_dt": 0.24,
+   "pga_dthalf": 0.214
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.828,
+   "rho_req_dthalf": 0.813,
+   "pga_dt": 0.324,
+   "pga_dthalf": 0.318
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.976,
+   "rho_req_dthalf": 0.975,
+   "pga_dt": 0.383,
+   "pga_dthalf": 0.382
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.535,
+   "rho_req_dthalf": 0.47,
+   "pga_dt": 0.216,
+   "pga_dthalf": 0.19
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.791,
+   "rho_req_dthalf": 0.771,
+   "pga_dt": 0.319,
+   "pga_dthalf": 0.311
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.934,
+   "rho_req_dthalf": 0.928,
+   "pga_dt": 0.377,
+   "pga_dthalf": 0.375
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.1,
+   "rho_req_dt": 0.446,
+   "rho_req_dthalf": 0.415,
+   "pga_dt": 0.18,
+   "pga_dthalf": 0.168
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.03,
+   "rho_req_dt": 0.767,
+   "rho_req_dthalf": 0.713,
+   "pga_dt": 0.309,
+   "pga_dthalf": 0.288
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "tau": 0.01,
+   "rho_req_dt": 0.911,
+   "rho_req_dthalf": 0.898,
+   "pga_dt": 0.368,
+   "pga_dthalf": 0.362
+  }
+ ],
+ "design_exponents": [
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 1.0,
+   "q_dt": 6.84,
+   "q_dthalf": 6.89,
+   "p_dt": 0.56,
+   "p_dthalf": 0.54,
+   "f_dt": 1.058,
+   "f_dthalf": 1.056
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 2.0,
+   "q_dt": 7.09,
+   "q_dthalf": 7.16,
+   "p_dt": 1.11,
+   "p_dthalf": 1.16,
+   "f_dt": 1.115,
+   "f_dthalf": 1.119
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 4.0,
+   "q_dt": 7.95,
+   "q_dthalf": 7.77,
+   "p_dt": 0.68,
+   "p_dthalf": 0.86,
+   "f_dt": 1.061,
+   "f_dthalf": 1.08
+  },
+  {
+   "law": "lattice, Bouc-Wen n=2",
+   "T": 8.0,
+   "q_dt": 2.87,
+   "q_dthalf": 2.99,
+   "p_dt": 0.78,
+   "p_dthalf": 0.94,
+   "f_dt": 1.207,
+   "f_dthalf": 1.242
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 1.0,
+   "q_dt": 2.42,
+   "q_dthalf": 2.45,
+   "p_dt": 0.46,
+   "p_dthalf": 0.44,
+   "f_dt": 1.139,
+   "f_dthalf": 1.134
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 2.0,
+   "q_dt": 2.59,
+   "q_dthalf": 2.62,
+   "p_dt": 0.57,
+   "p_dthalf": 0.56,
+   "f_dt": 1.165,
+   "f_dthalf": 1.16
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 4.0,
+   "q_dt": 3.02,
+   "q_dthalf": 2.94,
+   "p_dt": 0.88,
+   "p_dthalf": 0.86,
+   "f_dt": 1.223,
+   "f_dthalf": 1.225
+  },
+  {
+   "law": "lattice, Dahl i=1",
+   "T": 8.0,
+   "q_dt": 1.96,
+   "q_dthalf": 1.54,
+   "p_dt": 0.96,
+   "p_dthalf": 0.92,
+   "f_dt": 1.404,
+   "f_dthalf": 1.517
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 4.0,
+   "q_dt": 6.59,
+   "q_dthalf": 6.02,
+   "p_dt": 0.47,
+   "p_dthalf": 0.45,
+   "f_dt": 1.05,
+   "f_dthalf": 1.053
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 8.0,
+   "q_dt": 6.67,
+   "q_dthalf": 6.05,
+   "p_dt": 0.43,
+   "p_dthalf": 0.45,
+   "f_dt": 1.046,
+   "f_dthalf": 1.053
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 16.0,
+   "q_dt": 6.62,
+   "q_dthalf": 5.91,
+   "p_dt": 0.29,
+   "p_dthalf": 0.37,
+   "f_dt": 1.031,
+   "f_dthalf": 1.044
+  },
+  {
+   "law": "tower, Bouc-Wen n=2",
+   "T": 32.0,
+   "q_dt": 6.37,
+   "q_dthalf": 2.08,
+   "p_dt": 0.3,
+   "p_dthalf": 0.39,
+   "f_dt": 1.033,
+   "f_dthalf": 1.139
+  }
+ ],
+ "aggregates": {
+  "design_n": 36,
+  "design_max_abs_change": 0.067,
+  "design_max_rel_change": 0.131,
+  "design_by_law": {
+   "lattice, Bouc-Wen n=2": {
+    "max_abs": 0.03,
+    "max_rel": 0.045
+   },
+   "lattice, Dahl i=1": {
+    "max_abs": 0.042,
+    "max_rel": 0.131
+   },
+   "tower, Bouc-Wen n=2": {
+    "max_abs": 0.067,
+    "max_rel": 0.121
+   }
+  },
+  "design_none_changed": [],
+  "maps_rhoF_max_abs_change": 0.046,
+  "maps_rhoF_range": {
+   "BW m=2": {
+    "dt": [
+     0.446,
+     1.114
+    ],
+    "dthalf": [
+     0.444,
+     1.116
+    ]
+   },
+   "Dahl m=1": {
+    "dt": [
+     0.201,
+     1.095
+    ],
+    "dthalf": [
+     0.191,
+     1.093
+    ]
+   }
+  },
+  "maps_sd_lnFy_ratio_range": {
+   "BW m=2": {
+    "rho_le_0p75": [
+     0.764,
+     1.886
+    ],
+    "rho_ge_1": [
+     0.983,
+     1.034
+    ]
+   },
+   "Dahl m=1": {
+    "rho_le_0p75": [
+     0.834,
+     1.983
+    ],
+    "rho_ge_1": [
+     0.964,
+     1.019
+    ]
+   }
+  },
+  "boundaries_max_abs_change": {
+   "rho_lin_1p5": 0.04,
+   "rho_lin_cstar": 0.032,
+   "pred_cstar": 0.013
+  },
+  "boundaries_changes": [
+   {
+    "structure": "lattice",
+    "law": "BW m=2",
+    "quantity": "rho_lin_1p5",
+    "dt": 0.706,
+    "dthalf": 0.743
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=2",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.511,
+    "dthalf": 0.52
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=2",
+    "quantity": "pred_cstar",
+    "dt": 0.44,
+    "dthalf": 0.452
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=4",
+    "quantity": "rho_lin_1p5",
+    "dt": 0.829,
+    "dthalf": 0.832
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=4",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.757,
+    "dthalf": 0.758
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=4",
+    "quantity": "pred_cstar",
+    "dt": 0.73,
+    "dthalf": 0.734
+   },
+   {
+    "structure": "lattice",
+    "law": "Dahl m=1",
+    "quantity": "rho_lin_1p5",
+    "dt": 0.356,
+    "dthalf": 0.396
+   },
+   {
+    "structure": "lattice",
+    "law": "Dahl m=1",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.19,
+    "dthalf": 0.222
+   },
+   {
+    "structure": "lattice",
+    "law": "Dahl m=1",
+    "quantity": "pred_cstar",
+    "dt": 0.115,
+    "dthalf": 0.128
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=2",
+    "quantity": "rho_lin_1p5",
+    "dt": 0.772,
+    "dthalf": 0.783
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=2",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.466,
+    "dthalf": 0.493
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=2",
+    "quantity": "pred_cstar",
+    "dt": 0.45,
+    "dthalf": 0.462
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=4",
+    "quantity": "rho_lin_1p5",
+    "dt": 1.011,
+    "dthalf": 1.014
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=4",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.767,
+    "dthalf": 0.769
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=4",
+    "quantity": "pred_cstar",
+    "dt": 0.79,
+    "dthalf": 0.794
+   },
+   {
+    "structure": "tower",
+    "law": "Dahl m=1",
+    "quantity": "rho_lin_1p5",
+    "dt": 0.344,
+    "dthalf": 0.384
+   },
+   {
+    "structure": "tower",
+    "law": "Dahl m=1",
+    "quantity": "rho_lin_cstar",
+    "dt": 0.117,
+    "dthalf": 0.149
+   }
+  ],
+  "brackets_interp_max_abs_change": 0.067,
+  "brackets_grid_changed": [],
+  "cor2_absdiff_dt": [
+   0.071,
+   0.09,
+   0.027,
+   0.001,
+   0.075,
+   0.096,
+   0.016,
+   0.068,
+   0.023,
+   0.068,
+   null,
+   0.059
+  ],
+  "cor2_within_0p10_dt": 11,
+  "cor2_absdiff_dthalf": [
+   0.068,
+   0.122,
+   0.024,
+   0.001,
+   0.094,
+   0.136,
+   0.031,
+   0.076,
+   0.025,
+   0.069,
+   0.04,
+   0.104
+  ],
+  "cor2_within_0p10_dthalf": 9,
+  "dahl_ratio_range": {
+   "lattice": {
+    "dt": [
+     0.387,
+     0.662
+    ],
+    "dthalf": [
+     0.345,
+     0.491
+    ]
+   },
+   "tower": {
+    "dt": [
+     0.487,
+     0.752
+    ],
+    "dthalf": [
+     0.37,
+     0.609
+    ]
+   }
+  },
+  "tower_map_rho_F_tau0p03": {
+   "4.0": {
+    "dt": 0.869,
+    "dthalf": 0.855
+   },
+   "8.0": {
+    "dt": 0.828,
+    "dthalf": 0.813
+   },
+   "16.0": {
+    "dt": 0.791,
+    "dthalf": 0.771
+   },
+   "32.0": {
+    "dt": 0.767,
+    "dthalf": 0.713
+   }
+  },
+  "inside": [
+   {
+    "structure": "lattice",
+    "law": "BW m=2",
+    "step": "dt",
+    "kappa_bracket": [
+     0.273,
+     0.638
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=4",
+    "step": "dt",
+    "kappa_bracket": [
+     0.493,
+     0.774
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "lattice",
+    "law": "Dahl m=1",
+    "step": "dt",
+    "kappa_bracket": [
+     null,
+     0.46
+    ],
+    "cstar_inside": null,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=2",
+    "step": "dthalf",
+    "kappa_bracket": [
+     0.288,
+     0.642
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "lattice",
+    "law": "BW m=4",
+    "step": "dthalf",
+    "kappa_bracket": [
+     0.498,
+     0.776
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "lattice",
+    "law": "Dahl m=1",
+    "step": "dthalf",
+    "kappa_bracket": [
+     null,
+     0.452
+    ],
+    "cstar_inside": null,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=2",
+    "step": "dt",
+    "kappa_bracket": [
+     0.25,
+     0.644
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=4",
+    "step": "dt",
+    "kappa_bracket": [
+     0.511,
+     0.818
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "Dahl m=1",
+    "step": "dt",
+    "kappa_bracket": [
+     null,
+     0.417
+    ],
+    "cstar_inside": null,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=2",
+    "step": "dthalf",
+    "kappa_bracket": [
+     0.259,
+     0.649
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "BW m=4",
+    "step": "dthalf",
+    "kappa_bracket": [
+     0.518,
+     0.821
+    ],
+    "cstar_inside": true,
+    "lin1p5_inside": true
+   },
+   {
+    "structure": "tower",
+    "law": "Dahl m=1",
+    "step": "dthalf",
+    "kappa_bracket": [
+     null,
+     0.408
+    ],
+    "cstar_inside": null,
+    "lin1p5_inside": true
+   }
+  ],
+  "all_inside": {
+   "dt": {
+    "cstar": [
+     true,
+     true,
+     null,
+     true,
+     true,
+     null
+    ],
+    "lin1p5": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "dthalf": {
+    "cstar": [
+     true,
+     true,
+     null,
+     true,
+     true,
+     null
+    ],
+    "lin1p5": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "design_by_tau": {
+   "0.1": {
+    "max_abs": 0.067,
+    "max_rel": 0.131
+   },
+   "0.03": {
+    "max_abs": 0.054,
+    "max_rel": 0.07
+   },
+   "0.01": {
+    "max_abs": 0.013,
+    "max_rel": 0.016
+   }
+  },
+  "design_pga_max_abs_change": 0.026,
+  "lin_changes_all_upward": true
+ }
+}

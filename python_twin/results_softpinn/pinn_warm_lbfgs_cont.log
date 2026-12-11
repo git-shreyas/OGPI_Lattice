@@ -1,0 +1,8 @@
+warm-lbfgs-cont1 lbfgs  5000 loss 7.268e-01 eom 3.59e-04 cmp 6.54e-05 rate 2.55e-04 data 0.762 | frozen min-w 0.753 | lnFy err +0.031 (523s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+BLOCK 1 (10000 L-BFGS its in all): lnFy err +0.0306  loss 7.268e-01  data 0.762 | e_u 0.029 e_delta 0.060 e_z 0.048  (9 min)
+warm-lbfgs-cont2 lbfgs  5000 loss 7.139e-01 eom 2.38e-04 cmp 6.74e-05 rate 2.22e-04 data 0.757 | frozen min-w 0.772 | lnFy err +0.029 (526s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+BLOCK 2 (15000 L-BFGS its in all): lnFy err +0.0293  loss 7.139e-01  data 0.757 | e_u 0.029 e_delta 0.059 e_z 0.050  (18 min)
+warm-lbfgs-cont3 lbfgs  5000 loss 7.071e-01 eom 1.89e-04 cmp 6.91e-05 rate 1.94e-04 data 0.753 | frozen min-w 0.776 | lnFy err +0.026 (550s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+BLOCK 3 (20000 L-BFGS its in all): lnFy err +0.0257  loss 7.071e-01  data 0.753 | e_u 0.030 e_delta 0.060 e_z 0.050  (27 min)
+warm-lbfgs-cont4 lbfgs  5000 loss 7.022e-01 eom 1.58e-04 cmp 7.42e-05 rate 1.82e-04 data 0.751 | frozen min-w 0.779 | lnFy err +0.025 (526s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+BLOCK 4 (25000 L-BFGS its in all): lnFy err +0.0248  loss 7.022e-01  data 0.751 | e_u 0.029 e_delta 0.059 e_z 0.051  (36 min)

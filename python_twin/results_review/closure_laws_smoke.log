@@ -1,0 +1,14 @@
+== laws  rhos [2.0]  seeds [0]  smoke True
+laws bw1  rho=2 seed=0 oracle lnFy err +0.0057 cost/floor 1.296 heldout 1.19e-02 x2amp 8.33e-03 it 2 (2s)
+laws bw1  rho=2 seed=0 mis    lnFy err -0.0203 cost/floor 41.012 heldout 1.25e-01 x2amp 7.79e-02 it 2 (2s)
+laws bw1  rho=2 seed=0 nn     lnFy err -0.0066 cost/floor 174.355 heldout 2.79e-01 x2amp 1.22e-01 it 2 (5s) | first 174.36 restarts 0 | h err in (max) 1.467/6.393  band cover in 0.01/0.02 out None/None  sd in 0.009/0.010  sd lnFy 4.96e-04
+laws bw4  rho=2 seed=0 oracle lnFy err +0.0051 cost/floor 1.089 heldout 7.66e-03 x2amp 8.07e-03 it 2 (2s)
+laws bw4  rho=2 seed=0 mis    lnFy err +0.0475 cost/floor 87.439 heldout 2.04e-01 x2amp 1.26e-01 it 2 (2s)
+laws bw4  rho=2 seed=0 nn     lnFy err +0.0723 cost/floor 186.365 heldout 4.44e-01 x2amp 1.84e-01 it 2 (6s) | first 186.36 restarts 0 | h err in (max) 0.786/0.591  band cover in 0.02/0.02 out None/None  sd in 0.003/0.004  sd lnFy 8.03e-04
+laws asym  rho=2 seed=0 oracle lnFy err +0.0045 cost/floor 1.133 heldout 7.75e-03 x2amp 6.77e-03 it 2 (2s)
+laws asym  rho=2 seed=0 mis    lnFy err +0.0337 cost/floor 41.039 heldout 1.38e-01 x2amp 7.98e-02 it 2 (2s)
+laws asym  rho=2 seed=0 nn     lnFy err +0.0153 cost/floor 145.745 heldout 1.78e-01 x2amp 1.62e-01 it 2 (5s) | first 145.74 restarts 0 | h err in (max) 0.932/0.430  band cover in 0.06/0.08 out None/None  sd in 0.007/0.009  sd lnFy 7.98e-04
+laws dahl2  rho=2 seed=0 oracle lnFy err +0.0087 cost/floor 1.245 heldout 1.08e-02 x2amp 9.95e-03 it 2 (2s)
+laws dahl2  rho=2 seed=0 mis    lnFy err -0.1193 cost/floor 212.083 heldout 3.49e-01 x2amp 1.79e-01 it 2 (2s)
+laws dahl2  rho=2 seed=0 nn     lnFy err +0.3402 cost/floor 842.283 heldout 5.94e-01 x2amp 5.73e-01 it 2 (6s) | first 842.28 restarts 0 | h err in (max) 1.776/1.819  band cover in 0.01/0.01 out 0.0/0.0  sd in 0.003/0.003  sd lnFy 5.96e-04
+ALLDONE laws 0.7 min

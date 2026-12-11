@@ -1,0 +1,58 @@
+[
+ {
+  "law": "BW m=2",
+  "rho": 0.1,
+  "paper_data": 0.00059,
+  "step_only_same_v0": 0.00058,
+  "rate_scale_only": 1e-05
+ },
+ {
+  "law": "BW m=2",
+  "rho": 0.5,
+  "paper_data": 0.0035,
+  "step_only_same_v0": 0.00071,
+  "rate_scale_only": 0.00327
+ },
+ {
+  "law": "BW m=2",
+  "rho": 2.0,
+  "paper_data": 0.00681,
+  "step_only_same_v0": 0.00511,
+  "rate_scale_only": 0.00439
+ },
+ {
+  "law": "BW m=2",
+  "rho": 5.0,
+  "paper_data": 0.00621,
+  "step_only_same_v0": 0.00553,
+  "rate_scale_only": 0.00241
+ },
+ {
+  "law": "Dahl m=1",
+  "rho": 0.1,
+  "paper_data": 0.00577,
+  "step_only_same_v0": 0.00075,
+  "rate_scale_only": 0.00565
+ },
+ {
+  "law": "Dahl m=1",
+  "rho": 0.5,
+  "paper_data": 0.01602,
+  "step_only_same_v0": 0.0017,
+  "rate_scale_only": 0.01561
+ },
+ {
+  "law": "Dahl m=1",
+  "rho": 2.0,
+  "paper_data": 0.01027,
+  "step_only_same_v0": 0.00574,
+  "rate_scale_only": 0.00833
+ },
+ {
+  "law": "Dahl m=1",
+  "rho": 5.0,
+  "paper_data": 0.00812,
+  "step_only_same_v0": 0.00673,
+  "rate_scale_only": 0.00352
+ }
+]

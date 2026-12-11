@@ -1,0 +1,47 @@
+== laws2_mix14  rhos [0.5, 2.0, 5.0]  seeds [0, 1, 2, 3, 4]  smoke False
+laws2_mix14 mix14  rho=0.5 seed=0 oracle lnFy err +0.1109 cost/floor 1.037 heldout 4.61e-03 x2amp 2.32e-02 it 4 (4s)
+laws2_mix14 mix14  rho=0.5 seed=0 mis    lnFy err +1.4638 cost/floor 4.174 heldout 3.76e-02 x2amp 1.01e-01 it 6 (4s)
+laws2_mix14 mix14  rho=0.5 seed=0 nn     lnFy err +0.4270 cost/floor 1.006 heldout 4.98e-03 x2amp 4.06e-02 it 40 (97s) | first 1.01 restarts 0 | h err in (max) 0.208/0.276  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.162/0.193  sd lnFy 1.04e+00
+laws2_mix14 mix14  rho=0.5 seed=1 oracle lnFy err +0.1181 cost/floor 1.073 heldout 4.66e-03 x2amp 2.46e-02 it 4 (3s)
+laws2_mix14 mix14  rho=0.5 seed=1 mis    lnFy err +1.4494 cost/floor 4.020 heldout 3.76e-02 x2amp 1.00e-01 it 7 (4s)
+laws2_mix14 mix14  rho=0.5 seed=1 nn     lnFy err -0.1639 cost/floor 1.044 heldout 2.39e-03 x2amp 9.69e-02 it 26 (69s) | first 1.04 restarts 0 | h err in (max) 0.063/0.072  band cover in 0.89/0.76 out 1.0/1.0  sd in 0.022/0.025  sd lnFy 3.67e-01
+laws2_mix14 mix14  rho=0.5 seed=2 oracle lnFy err +0.1021 cost/floor 1.013 heldout 4.61e-03 x2amp 2.15e-02 it 4 (4s)
+laws2_mix14 mix14  rho=0.5 seed=2 mis    lnFy err +1.4328 cost/floor 4.114 heldout 3.76e-02 x2amp 9.95e-02 it 7 (5s)
+laws2_mix14 mix14  rho=0.5 seed=2 nn     lnFy err -0.1557 cost/floor 0.971 heldout 4.37e-03 x2amp 8.76e-02 it 24 (64s) | first 0.97 restarts 0 | h err in (max) 0.066/0.089  band cover in 1.00/0.71 out 1.0/0.98  sd in 0.059/0.044  sd lnFy 8.63e-01
+laws2_mix14 mix14  rho=0.5 seed=3 oracle lnFy err +0.1153 cost/floor 1.022 heldout 4.63e-03 x2amp 2.40e-02 it 4 (5s)
+laws2_mix14 mix14  rho=0.5 seed=3 mis    lnFy err +1.4577 cost/floor 4.070 heldout 3.76e-02 x2amp 1.00e-01 it 6 (6s)
+laws2_mix14 mix14  rho=0.5 seed=3 nn     lnFy err -0.0378 cost/floor 0.977 heldout 7.36e-03 x2amp 7.11e-02 it 22 (61s) | first 0.98 restarts 0 | h err in (max) 0.065/0.078  band cover in 1.00/0.87 out 1.0/1.0  sd in 0.026/0.064  sd lnFy 5.17e-01
+laws2_mix14 mix14  rho=0.5 seed=4 oracle lnFy err +0.0985 cost/floor 1.042 heldout 4.63e-03 x2amp 2.07e-02 it 3 (4s)
+laws2_mix14 mix14  rho=0.5 seed=4 mis    lnFy err +1.4258 cost/floor 4.156 heldout 3.76e-02 x2amp 9.92e-02 it 6 (5s)
+laws2_mix14 mix14  rho=0.5 seed=4 nn     lnFy err +0.2638 cost/floor 1.045 heldout 7.03e-03 x2amp 5.57e-02 it 40 (99s) | first 1.05 restarts 0 | h err in (max) 0.231/0.214  band cover in 0.96/1.00 out 0.8/1.0  sd in 0.138/0.144  sd lnFy 8.06e-01
+laws2_mix14 mix14  rho=2 seed=0 oracle lnFy err +0.0030 cost/floor 1.125 heldout 7.65e-03 x2amp 5.40e-03 it 4 (5s)
+laws2_mix14 mix14  rho=2 seed=0 mis    lnFy err +0.0136 cost/floor 46.149 heldout 1.55e-01 x2amp 9.44e-02 it 5 (7s)
+laws2_mix14 mix14  rho=2 seed=0 nn     lnFy err -0.0019 cost/floor 1.083 heldout 1.54e-02 x2amp 1.33e-02 it 40 (108s) | first 1.08 restarts 0 | h err in (max) 0.118/0.049  band cover in 0.11/0.47 out None/None  sd in 0.010/0.008  sd lnFy 5.51e-04
+laws2_mix14 mix14  rho=2 seed=1 oracle lnFy err +0.0032 cost/floor 1.173 heldout 7.68e-03 x2amp 5.52e-03 it 3 (3s)
+laws2_mix14 mix14  rho=2 seed=1 mis    lnFy err +0.0135 cost/floor 46.162 heldout 1.55e-01 x2amp 9.44e-02 it 5 (4s)
+laws2_mix14 mix14  rho=2 seed=1 nn     lnFy err -0.0014 cost/floor 1.098 heldout 9.26e-03 x2amp 9.36e-03 it 40 (113s) | first 1.10 restarts 0 | h err in (max) 0.102/0.077  band cover in 0.14/0.59 out None/None  sd in 0.003/0.011  sd lnFy 5.63e-04
+laws2_mix14 mix14  rho=2 seed=2 oracle lnFy err +0.0027 cost/floor 1.101 heldout 7.61e-03 x2amp 5.22e-03 it 3 (4s)
+laws2_mix14 mix14  rho=2 seed=2 mis    lnFy err +0.0133 cost/floor 46.123 heldout 1.55e-01 x2amp 9.44e-02 it 5 (5s)
+laws2_mix14 mix14  rho=2 seed=2 nn     lnFy err -0.0030 cost/floor 1.027 heldout 1.13e-02 x2amp 1.26e-02 it 40 (104s) | first 1.03 restarts 0 | h err in (max) 0.097/0.052  band cover in 0.38/0.35 out None/None  sd in 0.011/0.008  sd lnFy 5.07e-04
+laws2_mix14 mix14  rho=2 seed=3 oracle lnFy err +0.0033 cost/floor 1.102 heldout 7.69e-03 x2amp 5.58e-03 it 3 (4s)
+laws2_mix14 mix14  rho=2 seed=3 mis    lnFy err +0.0137 cost/floor 45.945 heldout 1.55e-01 x2amp 9.44e-02 it 5 (5s)
+laws2_mix14 mix14  rho=2 seed=3 nn     lnFy err -0.0036 cost/floor 1.120 heldout 1.46e-02 x2amp 1.59e-02 it 40 (114s) | first 1.12 restarts 0 | h err in (max) 0.147/0.113  band cover in 0.13/0.43 out None/None  sd in 0.007/0.009  sd lnFy 4.74e-04
+laws2_mix14 mix14  rho=2 seed=4 oracle lnFy err +0.0025 cost/floor 1.129 heldout 7.60e-03 x2amp 5.11e-03 it 4 (5s)
+laws2_mix14 mix14  rho=2 seed=4 mis    lnFy err +0.0131 cost/floor 45.570 heldout 1.55e-01 x2amp 9.44e-02 it 3 (4s)
+laws2_mix14 mix14  rho=2 seed=4 nn     lnFy err -0.0057 cost/floor 1.304 heldout 1.43e-02 x2amp 1.53e-02 it 40 (116s) | first 1.30 restarts 0 | h err in (max) 0.137/0.038  band cover in 0.11/0.31 out None/None  sd in 0.007/0.006  sd lnFy 4.99e-04
+laws2_mix14 mix14  rho=5 seed=0 oracle lnFy err +0.0023 cost/floor 1.037 heldout 5.49e-03 x2amp 4.23e-03 it 4 (8s)
+laws2_mix14 mix14  rho=5 seed=0 mis    lnFy err +0.0141 cost/floor 19.233 heldout 8.76e-02 x2amp 5.82e-02 it 4 (6s)
+laws2_mix14 mix14  rho=5 seed=0 nn     lnFy err -0.0006 cost/floor 1.026 heldout 6.22e-03 x2amp 3.69e-03 it 40 (130s) | first 1.03 restarts 0 | h err in (max) 0.073/0.073  band cover in 0.44/0.65 out None/None  sd in 0.006/0.016  sd lnFy 3.08e-04
+laws2_mix14 mix14  rho=5 seed=1 oracle lnFy err +0.0022 cost/floor 1.084 heldout 5.43e-03 x2amp 4.05e-03 it 4 (5s)
+laws2_mix14 mix14  rho=5 seed=1 mis    lnFy err +0.0139 cost/floor 19.005 heldout 8.76e-02 x2amp 5.81e-02 it 5 (9s)
+laws2_mix14 mix14  rho=5 seed=1 nn     lnFy err +0.0010 cost/floor 1.080 heldout 9.48e-03 x2amp 5.35e-03 it 40 (151s) | first 614.32 restarts 1 | h err in (max) 0.565/0.181  band cover in 0.57/0.52 out None/None  sd in 0.021/0.009  sd lnFy 3.74e-04
+laws2_mix14 mix14  rho=5 seed=2 oracle lnFy err +0.0025 cost/floor 1.033 heldout 5.56e-03 x2amp 4.43e-03 it 5 (7s)
+laws2_mix14 mix14  rho=5 seed=2 mis    lnFy err +0.0144 cost/floor 19.299 heldout 8.76e-02 x2amp 5.85e-02 it 6 (9s)
+laws2_mix14 mix14  rho=5 seed=2 nn     lnFy err +0.0000 cost/floor 0.972 heldout 4.18e-03 x2amp 2.96e-03 it 40 (138s) | first 539.73 restarts 1 | h err in (max) 0.171/0.086  band cover in 0.62/0.86 out None/None  sd in 0.010/0.015  sd lnFy 3.59e-04
+laws2_mix14 mix14  rho=5 seed=3 oracle lnFy err +0.0023 cost/floor 1.041 heldout 5.46e-03 x2amp 4.14e-03 it 4 (9s)
+laws2_mix14 mix14  rho=5 seed=3 mis    lnFy err +0.0140 cost/floor 19.342 heldout 8.76e-02 x2amp 5.82e-02 it 5 (8s)
+laws2_mix14 mix14  rho=5 seed=3 nn     lnFy err +0.0007 cost/floor 1.045 heldout 9.27e-03 x2amp 5.10e-03 it 40 (146s) | first 3.90 restarts 1 | h err in (max) 0.131/0.093  band cover in 0.47/0.30 out None/None  sd in 0.013/0.008  sd lnFy 3.38e-04
+laws2_mix14 mix14  rho=5 seed=4 oracle lnFy err +0.0021 cost/floor 1.059 heldout 5.39e-03 x2amp 3.93e-03 it 4 (7s)
+laws2_mix14 mix14  rho=5 seed=4 mis    lnFy err +0.0137 cost/floor 19.461 heldout 8.76e-02 x2amp 5.80e-02 it 4 (7s)
+laws2_mix14 mix14  rho=5 seed=4 nn     lnFy err +0.0001 cost/floor 1.002 heldout 4.49e-03 x2amp 2.89e-03 it 33 (101s) | first 1.00 restarts 0 | h err in (max) 0.056/0.036  band cover in 0.73/0.80 out None/None  sd in 0.014/0.015  sd lnFy 3.36e-04
+ALLDONE laws2_mix14 29.7 min

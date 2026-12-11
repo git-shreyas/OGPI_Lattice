@@ -1,0 +1,13 @@
+causal100_truelaw_eps1 rho2 s0 adam     1 loss 8.024e+02 eom 1.51e+04 cmp 9.63e-01 rate 1.10e+00 data 9595.973 | eps 1 min-w 0.000 | lnFy err +0.346 (2s)
+causal100_truelaw_eps1 rho2 s0 adam  2000 loss 1.954e-01 eom 1.25e+03 cmp 3.91e-01 rate 1.77e-01 data 3940.025 | eps 1 min-w 0.000 | lnFy err +0.781 (149s)
+causal100_truelaw_eps1 rho2 s0 adam  4000 loss 1.088e-01 eom 3.33e+02 cmp 5.01e-01 rate 3.99e-02 data 2832.593 | eps 1 min-w 0.000 | lnFy err +1.683 (361s)
+causal100_truelaw_eps1 rho2 s0 adam  6000 loss 1.070e-01 eom 1.82e+02 cmp 8.23e-01 rate 2.11e-02 data 2635.537 | eps 1 min-w 0.000 | lnFy err +2.249 (578s)
+causal100_truelaw_eps1 rho2 s0 adam  8000 loss 1.874e-01 eom 7.96e+01 cmp 6.53e-01 rate 9.36e-03 data 2437.198 | eps 1 min-w 0.000 | lnFy err +2.477 (794s)
+causal100_truelaw_eps1 rho2 s0 adam 10000 loss 5.922e-02 eom 5.84e+01 cmp 5.55e-01 rate 3.92e-03 data 2395.272 | eps 1 min-w 0.000 | lnFy err +2.800 (1007s)
+causal100_truelaw_eps1 rho2 s0 adam 12000 loss 5.015e-02 eom 4.45e+01 cmp 4.02e-01 rate 1.74e-03 data 2346.170 | eps 1 min-w 0.000 | lnFy err +3.021 (1191s)
+causal100_truelaw_eps1 rho2 s0 adam 14000 loss 6.617e-02 eom 3.82e+01 cmp 3.67e-01 rate 1.11e-03 data 2320.671 | eps 1 min-w 0.000 | lnFy err +3.180 (1375s)
+causal100_truelaw_eps1 rho2 s0 adam 16000 loss 4.630e-02 eom 3.31e+01 cmp 3.19e-01 rate 7.41e-04 data 2305.527 | eps 1 min-w 0.000 | lnFy err +3.295 (1559s)
+causal100_truelaw_eps1 rho2 s0 adam 18000 loss 4.535e-02 eom 2.99e+01 cmp 2.52e-01 rate 5.71e-04 data 2296.773 | eps 1 min-w 0.000 | lnFy err +3.332 (1743s)
+causal100_truelaw_eps1 rho2 s0 adam 20000 loss 4.485e-02 eom 2.86e+01 cmp 2.63e-01 rate 4.51e-04 data 2292.533 | eps 1 min-w 0.000 | lnFy err +3.435 (1922s)
+causal100_truelaw_eps1 rho2 s0 lbfgs  5000 loss 4.170e-02 eom 5.18e+01 cmp 3.21e-01 rate 5.63e-04 data 2291.609 | frozen min-w 0.000 | lnFy err +3.495 (2849s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=0 causal100_truelaw_eps1: lnFy err +3.495 (after Adam +3.435)  sim-cost/floor 2421.46  heldout 9.79e-01  x2amp 2.07e+00  (2849s)

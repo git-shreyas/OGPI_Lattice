@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# MATLAB / Octave
+*.asv
+*.m~
+octave-workspace
+
+# macOS
+.DS_Store
+
+# Figure output
+python_twin/paper_figures/out/
+figures/*
+!figures/.gitkeep
+
+# Working copies created by make_eps_copies.sh (only their results_review/ is tracked)
+tw_eps*/*.py
+tw_eps*/e1_F.npy

@@ -1,0 +1,13 @@
+causal100_truelaw_data2_fyscaled rho2 s2 adam     1 loss 8.987e+02 eom 1.11e+04 cmp 9.07e-01 rate 8.84e-01 data 14503.097 | eps 0.01 min-w 0.000 | lnFy err -0.319 (3s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam  2000 loss 3.923e+00 eom 2.00e+01 cmp 3.30e-02 rate 2.74e-03 data 2224.067 | eps 0.01 min-w 0.000 | lnFy err -0.777 (190s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam  4000 loss 4.520e+00 eom 1.06e+01 cmp 1.96e-02 rate 5.24e-03 data 2883.267 | eps 0.01 min-w 0.000 | lnFy err +0.354 (394s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam  6000 loss 7.709e+00 eom 7.03e+00 cmp 2.01e-02 rate 7.64e-02 data 1715.626 | eps 0.01 min-w 0.000 | lnFy err +0.405 (627s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam  8000 loss 4.473e+00 eom 3.05e-01 cmp 7.60e-03 rate 3.01e-02 data 191.565 | eps 0.01 min-w 0.000 | lnFy err -0.005 (864s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 10000 loss 2.059e+00 eom 7.64e-03 cmp 8.94e-04 rate 2.33e-03 data 1.088 | eps 0.01 min-w 0.367 | lnFy err +0.067 (1107s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 12000 loss 2.021e+00 eom 1.23e-02 cmp 6.12e-04 rate 1.30e-03 data 0.833 | eps 0.01 min-w 0.380 | lnFy err +0.063 (1364s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 14000 loss 1.914e+00 eom 1.11e-02 cmp 4.63e-04 rate 1.03e-03 data 0.785 | eps 0.01 min-w 0.413 | lnFy err +0.053 (1617s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 16000 loss 1.462e+00 eom 1.99e-03 cmp 3.99e-04 rate 8.70e-04 data 0.809 | eps 0.01 min-w 0.547 | lnFy err +0.046 (1881s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 18000 loss 1.378e+00 eom 1.45e-03 cmp 3.60e-04 rate 6.93e-04 data 0.772 | eps 0.01 min-w 0.572 | lnFy err +0.042 (2146s)
+causal100_truelaw_data2_fyscaled rho2 s2 adam 20000 loss 1.372e+00 eom 1.43e-03 cmp 3.26e-04 rate 6.34e-04 data 0.773 | eps 0.01 min-w 0.574 | lnFy err +0.038 (2409s)
+causal100_truelaw_data2_fyscaled rho2 s2 lbfgs  5000 loss 1.232e+00 eom 2.78e-04 cmp 1.85e-04 rate 3.74e-04 data 0.755 | frozen min-w 0.573 | lnFy err +0.010 (3786s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT rho=2.0 seed=2 causal100_truelaw_data2_fyscaled: lnFy err +0.010 (after Adam +0.038)  sim-cost/floor 1.29  heldout 1.19e-02  x2amp 1.37e-02  (3786s)

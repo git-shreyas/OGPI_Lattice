@@ -1,0 +1,21 @@
+MATLAB Online run of ogpi_check_theory (26 Nov 2026), elapsed 164.4 s. The original diary is in MATLAB Drive:
+OGPI_Lattice/matlab_check/check_theory_output.txt. Transcribed below from the command window.
+The patched ogpi_joint_local / ogpi_joint_step in matlab_check shadow the package versions (verified with which()).
+The package files in MATLAB Drive have byte checksums identical to the local OGPI_Lattice copies.
+
+== Proposition 3 / Corollary 1 (lattice, S5) ==
+eps=0.001 law=+2 rho=0.1: lambda=1.94380e-01  I_kappa=8.30588e-01  m^2*lambda/I_kappa=0.9361  corr=0.99667  Fvv/Fff=0.1793  ||PD||/||D||=0.2841
+eps=0.001 law=+4 rho=0.2: lambda=2.85138e-03  I_kappa=4.94249e-02  m^2*lambda/I_kappa=0.9231  corr=0.74354  Fvv/Fff=0.2238  ||PD||/||D||=0.6791
+eps=0.001 law=-1 rho=0.1: lambda=9.97676e+01  I_kappa=2.05577e+02  m^2*lambda/I_kappa=0.4853  corr=0.99847  Fvv/Fff=0.2385  ||PD||/||D||=0.2217
+eps=1e-06 law=+2 rho=0.1: lambda=4.63695e-01  I_kappa=1.86937e+00  m^2*lambda/I_kappa=0.9922  corr=0.99866  Fvv/Fff=0.1665  ||PD||/||D||=0.2676
+eps=1e-06 law=+4 rho=0.2: lambda=4.16931e-03  I_kappa=6.68360e-02  m^2*lambda/I_kappa=0.9981  corr=0.78086  Fvv/Fff=0.1192  ||PD||/||D||=0.5056
+eps=1e-06 law=-1 rho=0.1: lambda=1.71995e+02  I_kappa=1.75953e+02  m^2*lambda/I_kappa=0.9775  corr=0.99936  Fvv/Fff=0.6330  ||PD||/||D||=0.1495
+
+== Proposition 4: sum rule and weights (lattice, S5, Bouc-Wen n=2, rho=2) ==
+sum-rule error ||sum_e s_e - s_F||/||s_F|| = 3.845e-05,  sum(w) = 0.999994
+weights w_e (joint bars in bar order): 0.0000 0.0004 -0.0014 0.0660 0.0552 0.0183 0.0018 0.8598
+
+Python reference (theory_B.py / check_H4.py / theory_C_lattice_ref.py), same quantities:
+eps=1e-3: lambda 1.94380e-01 / 2.85138e-03 / 9.97676e+01;  I_kappa 8.30564e-01 / 4.94231e-02 / 2.05577e+02;  ratio 0.9361 / 0.9231 / 0.4853;  corr 0.99667 / 0.74359 / 0.99847;  Fvv/Fff 0.1793 / 0.2238 / 0.2385;  ||PD||/||D|| 0.2841 / 0.6791 / 0.2217
+eps=1e-6: lambda 4.63695e-01 / 4.16931e-03 / 1.71995e+02;  I_kappa 1.86937e+00 / 6.68335e-02 / 1.75953e+02;  ratio 0.9922 / 0.9981 / 0.9775;  corr 0.99866 / 0.78085 / 0.99936;  Fvv/Fff 0.1665 / 0.1192 / 0.6330
+Prop 4: sum-rule 3.845e-05, sum(w) 0.999994, weights 0.0000 0.0004 -0.0014 0.0660 0.0552 0.0183 0.0018 0.8598

@@ -1,0 +1,21 @@
+rho=0.50 |S|=3     9880 layouts  greedy==opt: True (gap 2.1e-10)  sd(lnFy): greedy 1.24e-01  best 1.24e-01  median random 2.81e-01
+rho=0.50 |S|=4    91390 layouts  greedy==opt: True (gap 4.0e-10)  sd(lnFy): greedy 1.07e-01  best 1.07e-01  median random 2.40e-01
+rho=0.50 |S|=5   658008 layouts  greedy==opt: True (gap 3.5e-10)  sd(lnFy): greedy 1.00e-01  best 1.00e-01  median random 2.09e-01  T5 1.73e-01 (percentile 78.6)
+     greedy layout: ['x@(-0.9,21.0)', 'x@(-3.5,30.0)', 'y@(4.5,24.0)', 'x@(0.9,21.0)', 'x@(3.5,30.0)']
+rho=0.75 |S|=3     9880 layouts  greedy==opt: False (gap 1.3e-06)  sd(lnFy): greedy 4.16e-02  best 4.16e-02  median random 9.99e-02
+rho=0.75 |S|=4    91390 layouts  greedy==opt: True (gap -9.7e-11)  sd(lnFy): greedy 3.60e-02  best 3.60e-02  median random 8.18e-02
+rho=0.75 |S|=5   658008 layouts  greedy==opt: True (gap -7.7e-11)  sd(lnFy): greedy 3.46e-02  best 3.46e-02  median random 7.18e-02  T5 5.80e-02 (percentile 78.8)
+     greedy layout: ['x@(0.9,21.0)', 'x@(3.5,30.0)', 'y@(4.5,24.0)', 'x@(-0.9,21.0)', 'x@(-3.5,30.0)']
+rho=1.00 |S|=3     9880 layouts  greedy==opt: False (gap 3.7e-05)  sd(lnFy): greedy 6.09e-03  best 6.09e-03  median random 1.44e-02
+rho=1.00 |S|=4    91390 layouts  greedy==opt: True (gap -5.1e-12)  sd(lnFy): greedy 5.28e-03  best 5.28e-03  median random 1.19e-02
+rho=1.00 |S|=5   658008 layouts  greedy==opt: True (gap -5.5e-12)  sd(lnFy): greedy 5.06e-03  best 5.06e-03  median random 1.05e-02  T5 8.53e-03 (percentile 78.7)
+     greedy layout: ['x@(0.9,21.0)', 'x@(3.5,30.0)', 'y@(4.5,24.0)', 'x@(-0.9,21.0)', 'x@(-3.5,30.0)']
+rho=2.00 |S|=3     9880 layouts  greedy==opt: False (gap 4.3e-06)  sd(lnFy): greedy 3.80e-04  best 3.80e-04  median random 8.75e-04
+rho=2.00 |S|=4    91390 layouts  greedy==opt: True (gap -1.4e-14)  sd(lnFy): greedy 3.36e-04  best 3.36e-04  median random 7.28e-04
+rho=2.00 |S|=5   658008 layouts  greedy==opt: True (gap -1.4e-14)  sd(lnFy): greedy 3.18e-04  best 3.18e-04  median random 6.44e-04  T5 5.26e-04 (percentile 83.7)
+     greedy layout: ['x@(-0.9,21.0)', 'x@(-3.5,30.0)', 'y@(4.5,24.0)', 'x@(0.9,21.0)', 'x@(3.5,30.0)']
+rho=4.00 |S|=3     9880 layouts  greedy==opt: True (gap 0.0e+00)  sd(lnFy): greedy 3.44e-04  best 3.44e-04  median random 5.47e-04
+rho=4.00 |S|=4    91390 layouts  greedy==opt: True (gap 0.0e+00)  sd(lnFy): greedy 3.01e-04  best 3.01e-04  median random 4.62e-04
+rho=4.00 |S|=5   658008 layouts  greedy==opt: True (gap 0.0e+00)  sd(lnFy): greedy 2.73e-04  best 2.73e-04  median random 4.18e-04  T5 3.12e-04 (percentile 98.3)
+     greedy layout: ['x@(-3.5,30.0)', 'x@(-1.4,16.5)', 'x@(1.4,16.5)', 'x@(3.5,30.0)', 'x@(-0.9,30.0)']
+elapsed 3s

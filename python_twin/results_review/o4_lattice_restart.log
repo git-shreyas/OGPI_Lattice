@@ -1,0 +1,6 @@
+rho=5.0 seed=1 restart 1: cost/floor 9.441 lnFy err -0.0059 (4 it)
+rho=5.0 seed=1 restart 2: cost/floor 1.045 lnFy err +0.0005 (28 it)
+  -> kept: cost/floor 1.045 heldout 4.23e-03 x2amp 2.78e-03 lnFy err +0.0005
+rho=5.0 seed=3 restart 1: cost/floor 0.975 lnFy err -0.0006 (40 it)
+  -> kept: cost/floor 0.975 heldout 3.47e-03 x2amp 2.40e-03 lnFy err -0.0006
+elapsed 16.9 min

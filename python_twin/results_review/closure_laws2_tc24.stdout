@@ -1,0 +1,47 @@
+== laws2_tc24  rhos [0.5, 2.0, 5.0]  seeds [0, 1, 2, 3, 4]  smoke False
+laws2_tc24 tc24  rho=0.5 seed=0 oracle lnFy err +0.1035 cost/floor 0.981 heldout 1.20e-03 x2amp 2.36e-02 it 4 (3s)
+laws2_tc24 tc24  rho=0.5 seed=0 mis    lnFy err +2.5484 cost/floor 1.072 heldout 8.21e-03 x2amp 7.02e-02 it 7 (4s)
+laws2_tc24 tc24  rho=0.5 seed=0 nn     lnFy err -0.0146 cost/floor 0.974 heldout 2.24e-03 x2amp 2.14e-02 it 40 (97s) | first 0.97 restarts 0 | h err in (max) 0.026/0.055  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.020/0.017  sd lnFy 6.29e-01
+laws2_tc24 tc24  rho=0.5 seed=1 oracle lnFy err +0.1248 cost/floor 1.041 heldout 1.49e-03 x2amp 2.74e-02 it 5 (3s)
+laws2_tc24 tc24  rho=0.5 seed=1 mis    lnFy err +2.4745 cost/floor 1.109 heldout 8.13e-03 x2amp 6.93e-02 it 8 (4s)
+laws2_tc24 tc24  rho=0.5 seed=1 nn     lnFy err +0.0635 cost/floor 1.036 heldout 3.12e-03 x2amp 2.33e-02 it 32 (79s) | first 1.04 restarts 0 | h err in (max) 0.095/0.042  band cover in 1.00/1.00 out 1.0/0.89  sd in 0.022/0.018  sd lnFy 2.82e-01
+laws2_tc24 tc24  rho=0.5 seed=2 oracle lnFy err +0.0769 cost/floor 0.971 heldout 1.03e-03 x2amp 1.82e-02 it 4 (4s)
+laws2_tc24 tc24  rho=0.5 seed=2 mis    lnFy err +2.4070 cost/floor 1.062 heldout 8.07e-03 x2amp 6.84e-02 it 7 (6s)
+laws2_tc24 tc24  rho=0.5 seed=2 nn     lnFy err +0.2304 cost/floor 0.964 heldout 2.04e-03 x2amp 3.84e-02 it 27 (77s) | first 0.96 restarts 0 | h err in (max) 0.187/0.065  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.123/0.046  sd lnFy 1.08e+00
+laws2_tc24 tc24  rho=0.5 seed=3 oracle lnFy err +0.1253 cost/floor 0.975 heldout 1.49e-03 x2amp 2.74e-02 it 4 (5s)
+laws2_tc24 tc24  rho=0.5 seed=3 mis    lnFy err +2.5137 cost/floor 1.049 heldout 8.17e-03 x2amp 6.98e-02 it 7 (6s)
+laws2_tc24 tc24  rho=0.5 seed=3 nn     lnFy err -0.2332 cost/floor 0.971 heldout 2.73e-03 x2amp 2.00e-01 it 40 (99s) | first 0.97 restarts 0 | h err in (max) 0.071/0.058  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.022/0.018  sd lnFy 7.15e-01
+laws2_tc24 tc24  rho=0.5 seed=4 oracle lnFy err +0.0667 cost/floor 0.999 heldout 1.05e-03 x2amp 1.60e-02 it 4 (5s)
+laws2_tc24 tc24  rho=0.5 seed=4 mis    lnFy err +2.3738 cost/floor 1.090 heldout 8.05e-03 x2amp 6.80e-02 it 7 (5s)
+laws2_tc24 tc24  rho=0.5 seed=4 nn     lnFy err +0.2079 cost/floor 0.997 heldout 1.43e-03 x2amp 2.57e-02 it 27 (67s) | first 1.00 restarts 0 | h err in (max) 0.066/0.062  band cover in 1.00/1.00 out 1.0/1.0  sd in 0.053/0.030  sd lnFy 1.18e+00
+laws2_tc24 tc24  rho=2 seed=0 oracle lnFy err +0.0014 cost/floor 1.048 heldout 5.57e-03 x2amp 4.16e-03 it 4 (4s)
+laws2_tc24 tc24  rho=2 seed=0 mis    lnFy err +0.0401 cost/floor 61.341 heldout 1.80e-01 x2amp 1.14e-01 it 5 (7s)
+laws2_tc24 tc24  rho=2 seed=0 nn     lnFy err +0.0005 cost/floor 0.985 heldout 4.07e-03 x2amp 4.65e-03 it 26 (78s) | first 0.99 restarts 0 | h err in (max) 0.088/0.018  band cover in 0.89/0.95 out None/None  sd in 0.010/0.011  sd lnFy 5.53e-04
+laws2_tc24 tc24  rho=2 seed=1 oracle lnFy err +0.0017 cost/floor 1.109 heldout 5.59e-03 x2amp 4.26e-03 it 4 (3s)
+laws2_tc24 tc24  rho=2 seed=1 mis    lnFy err +0.0401 cost/floor 61.437 heldout 1.80e-01 x2amp 1.14e-01 it 6 (7s)
+laws2_tc24 tc24  rho=2 seed=1 nn     lnFy err +0.0005 cost/floor 1.062 heldout 5.32e-03 x2amp 5.27e-03 it 32 (101s) | first 1.06 restarts 0 | h err in (max) 0.027/0.035  band cover in 0.93/1.00 out None/None  sd in 0.011/0.018  sd lnFy 5.65e-04
+laws2_tc24 tc24  rho=2 seed=2 oracle lnFy err +0.0011 cost/floor 1.030 heldout 5.57e-03 x2amp 4.08e-03 it 4 (4s)
+laws2_tc24 tc24  rho=2 seed=2 mis    lnFy err +0.0399 cost/floor 61.181 heldout 1.80e-01 x2amp 1.13e-01 it 6 (7s)
+laws2_tc24 tc24  rho=2 seed=2 nn     lnFy err +0.0006 cost/floor 0.975 heldout 3.68e-03 x2amp 4.36e-03 it 20 (76s) | first 1.67 restarts 1 | h err in (max) 0.153/0.017  band cover in 0.85/0.95 out None/None  sd in 0.011/0.009  sd lnFy 4.91e-04
+laws2_tc24 tc24  rho=2 seed=3 oracle lnFy err +0.0017 cost/floor 1.036 heldout 5.60e-03 x2amp 4.29e-03 it 3 (4s)
+laws2_tc24 tc24  rho=2 seed=3 mis    lnFy err +0.0403 cost/floor 61.013 heldout 1.80e-01 x2amp 1.14e-01 it 6 (7s)
+laws2_tc24 tc24  rho=2 seed=3 nn     lnFy err +0.0007 cost/floor 0.983 heldout 3.91e-03 x2amp 4.19e-03 it 40 (165s) | first 3.95 restarts 1 | h err in (max) 0.037/0.025  band cover in 0.95/1.00 out None/None  sd in 0.016/0.012  sd lnFy 5.59e-04
+laws2_tc24 tc24  rho=2 seed=4 oracle lnFy err +0.0010 cost/floor 1.067 heldout 5.58e-03 x2amp 4.06e-03 it 4 (5s)
+laws2_tc24 tc24  rho=2 seed=4 mis    lnFy err +0.0397 cost/floor 60.831 heldout 1.80e-01 x2amp 1.13e-01 it 5 (7s)
+laws2_tc24 tc24  rho=2 seed=4 nn     lnFy err -0.0011 cost/floor 1.005 heldout 4.38e-03 x2amp 4.37e-03 it 40 (115s) | first 1.00 restarts 0 | h err in (max) 0.042/0.034  band cover in 1.00/0.78 out None/None  sd in 0.011/0.009  sd lnFy 5.27e-04
+laws2_tc24 tc24  rho=5 seed=0 oracle lnFy err +0.0020 cost/floor 1.017 heldout 4.73e-03 x2amp 3.57e-03 it 4 (8s)
+laws2_tc24 tc24  rho=5 seed=0 mis    lnFy err +0.0317 cost/floor 28.218 heldout 1.03e-01 x2amp 8.26e-02 it 4 (7s)
+laws2_tc24 tc24  rho=5 seed=0 nn     lnFy err +0.0001 cost/floor 0.975 heldout 4.32e-03 x2amp 2.09e-03 it 40 (129s) | first 0.97 restarts 0 | h err in (max) 0.048/0.031  band cover in 0.93/0.96 out None/None  sd in 0.013/0.018  sd lnFy 3.23e-04
+laws2_tc24 tc24  rho=5 seed=1 oracle lnFy err +0.0019 cost/floor 1.076 heldout 4.68e-03 x2amp 3.45e-03 it 5 (6s)
+laws2_tc24 tc24  rho=5 seed=1 mis    lnFy err +0.0317 cost/floor 27.805 heldout 1.03e-01 x2amp 8.25e-02 it 6 (7s)
+laws2_tc24 tc24  rho=5 seed=1 nn     lnFy err -0.0003 cost/floor 1.045 heldout 5.41e-03 x2amp 2.67e-03 it 40 (155s) | first 663.56 restarts 1 | h err in (max) 0.068/0.030  band cover in 0.78/1.00 out None/None  sd in 0.016/0.015  sd lnFy 3.30e-04
+laws2_tc24 tc24  rho=5 seed=2 oracle lnFy err +0.0022 cost/floor 1.016 heldout 4.81e-03 x2amp 3.78e-03 it 4 (5s)
+laws2_tc24 tc24  rho=5 seed=2 mis    lnFy err +0.0320 cost/floor 28.257 heldout 1.03e-01 x2amp 8.28e-02 it 7 (10s)
+laws2_tc24 tc24  rho=5 seed=2 nn     lnFy err -0.0003 cost/floor 1.046 heldout 9.01e-03 x2amp 5.18e-03 it 40 (133s) | first 1.05 restarts 0 | h err in (max) 0.270/0.077  band cover in 0.55/0.38 out None/None  sd in 0.008/0.008  sd lnFy 3.02e-04
+laws2_tc24 tc24  rho=5 seed=3 oracle lnFy err +0.0019 cost/floor 1.022 heldout 4.68e-03 x2amp 3.44e-03 it 4 (7s)
+laws2_tc24 tc24  rho=5 seed=3 mis    lnFy err +0.0317 cost/floor 28.284 heldout 1.03e-01 x2amp 8.25e-02 it 5 (7s)
+laws2_tc24 tc24  rho=5 seed=3 nn     lnFy err -0.0001 cost/floor 0.993 heldout 5.11e-03 x2amp 3.41e-03 it 40 (157s) | first 21.38 restarts 1 | h err in (max) 0.041/0.110  band cover in 0.54/0.76 out None/None  sd in 0.008/0.013  sd lnFy 2.97e-04
+laws2_tc24 tc24  rho=5 seed=4 oracle lnFy err +0.0018 cost/floor 1.036 heldout 4.59e-03 x2amp 3.19e-03 it 4 (5s)
+laws2_tc24 tc24  rho=5 seed=4 mis    lnFy err +0.0315 cost/floor 28.319 heldout 1.03e-01 x2amp 8.23e-02 it 4 (5s)
+laws2_tc24 tc24  rho=5 seed=4 nn     lnFy err +0.0002 cost/floor 0.997 heldout 5.65e-03 x2amp 2.43e-03 it 40 (147s) | first 5.81 restarts 1 | h err in (max) 0.170/0.188  band cover in 0.97/0.89 out None/None  sd in 0.016/0.014  sd lnFy 3.28e-04
+ALLDONE laws2_tc24 30.8 min
