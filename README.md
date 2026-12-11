@@ -1,5 +1,7 @@
 # OGPI_Lattice
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25090695.svg)](https://doi.org/10.5281/zenodo.25090695)
+
 Code and results for the paper *Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty*.
 
 The code models steel lattice structures whose braces are connected by bolted joints with hysteretic slip. Each brace is an elastic bar in series with a joint, and the joint follows a single-state rate law (Bouc–Wen, Dahl or a learned neural closure). These bar–joint elements are assembled into the equations of motion and integrated with an implicit Newmark scheme. On this operator the code computes Fisher information and Cramér–Rao bounds to show how the identifiability of the joint slip load depends on the activation ratio. It fits a 25-weight neural closure of the joint rate law by output error inside the exact operator (Levenberg–Marquardt). For comparison it trains a soft-penalty physics-informed neural network (PINN) baseline in JAX. Three structures are modelled: a 12-DOF planar lattice, a 40-DOF planar transmission tower and a 108-DOF three-dimensional tower.
@@ -10,7 +12,9 @@ All data are simulated. The study is computational and uses no experimental meas
 
 > Shreyas A V, M B Ananthayya, P K Umesha. *Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty.* Submitted to *Computer Methods in Applied Mechanics and Engineering*.
 
-The paper has not been published yet. This citation will be updated with the journal reference and DOI once they exist. `CITATION.cff` gives the citation for this repository.
+The paper has not been published yet; this citation will be updated with the journal reference once it exists.
+
+This repository is archived on Zenodo. Version 1.0.0, the version used for the paper, has the DOI [10.5281/zenodo.25090696](https://doi.org/10.5281/zenodo.25090696). The DOI [10.5281/zenodo.25090695](https://doi.org/10.5281/zenodo.25090695) always points to the latest version. `CITATION.cff` gives the citation for this repository.
 
 ## Two implementations
 
