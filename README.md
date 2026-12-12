@@ -14,7 +14,7 @@ All data are simulated. The study is computational and uses no experimental meas
 
 The paper has not been published yet; this citation will be updated with the journal reference once it exists.
 
-This repository is archived on Zenodo. Version 1.0.0, the version used for the paper, has the DOI [10.5281/zenodo.25090696](https://doi.org/10.5281/zenodo.25090696). The DOI [10.5281/zenodo.25090695](https://doi.org/10.5281/zenodo.25090695) always points to the latest version. `CITATION.cff` gives the citation for this repository.
+This repository is archived on Zenodo. Version 1.0.1, the version cited in the paper, has the DOI [10.5281/zenodo.25112137](https://doi.org/10.5281/zenodo.25112137); it adds the scripts for the Supplementary figures to version 1.0.0 ([10.5281/zenodo.25090696](https://doi.org/10.5281/zenodo.25090696)). The DOI [10.5281/zenodo.25090695](https://doi.org/10.5281/zenodo.25090695) always points to the latest version. `CITATION.cff` gives the citation for this repository.
 
 ## Two implementations
 
