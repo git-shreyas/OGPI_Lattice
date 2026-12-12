@@ -9,17 +9,17 @@ authors:
     family-names: "Ananthayya"
   - given-names: "P K"
     family-names: "Umesha"
-version: "1.0.0"
-doi: "10.5281/zenodo.25090696"
+version: "1.0.1"
+doi: "10.5281/zenodo.25090695"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25090695"
     description: "Concept DOI: all versions of this software"
   - type: doi
     value: "10.5281/zenodo.25090696"
-    description: "Version 1.0.0, used for the paper"
+    description: "Version 1.0.0"
 repository-code: "https://github.com/git-shreyas/OGPI_Lattice"
-date-released: "2026-12-11"
+date-released: "2026-12-12"
 license: MIT
 keywords:
   - neural closure

@@ -35,6 +35,7 @@ The MATLAB and Python implementations agree on every check that was run in both 
 | `results/` | Summary PNGs written by the MATLAB package and the Python twin |
 | `python_twin/` | Python twin, neural closure, PINN, tower and further analysis scripts, and their results. Run every script from this folder. |
 | `python_twin/paper_figures/` | One script per paper figure (`figNN_<name>.py`) and `make_all.py`, which draws all of them from the stored results |
+| `python_twin/supp_figures/` | One script per figure of the Supplementary Material (`figSNN_<name>.py`, and a TikZ file for Figure S6), `make_all.py`, and in `data/` four recomputed inputs with `make_data.py`, which computes them |
 | `python_twin/results_softpinn/` | PINN runs (JSON, logs, trained networks as `.pkl`) |
 | `python_twin/results_review/` | Closure laws and parametric baselines, profile likelihood, Laplace calibration, time-step and rate-scale checks, marginal bounds, and the generated LaTeX tables `tab_*.tex` |
 | `python_twin/results_regime/` | Linearity (regime-detection) test |
@@ -94,6 +95,7 @@ python3.13 -m venv .venv
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 NUMBA_NUM_THREADS=1
 .venv/bin/python run_e1.py                   # example study; writes e1_F.npy
 .venv/bin/python paper_figures/make_all.py   # redraws the paper figures from the stored results
+.venv/bin/python supp_figures/make_all.py    # redraws the Supplementary figures
 ```
 
 * Run every script from `python_twin/`. The scripts read and write paths relative to that folder, and several of them read `e1_F.npy`.
@@ -194,11 +196,12 @@ The paper figures were first drawn by the scripts below, which write to `../figu
 | graphical abstract | `ga_paper.py` |
 | `results/ogpi_O4_closure.png`, `results/ogpi_O4_softpinn.png` | `sum_o4.py`, `plot_pinn.py` |
 
-Some inputs of these older scripts are not in the repository:
+Some inputs of these older scripts were not kept under the names they open:
 
-* `e3_results.json`, `e5_results.json` (written by `run_e3.py`, `run_e5.py`) and `e6_results.json`, read by `paper_figs.py` for fig4_mac and fig5_supporting;
-* `o4_main.json`, read by `paper_figs2.py`, `sum_o4.py` and `plot_pinn.py`. `run_o4.py` writes `o4_<tag>.json`; the stored run is `results_o4_main.json`;
-* `fim_rho5.npy`, read by `paper_figs2.py` for fig_mc_crlb.
+* `e3_results.json`, `e5_results.json` (written by `run_e3.py`, `run_e5.py`) and `e6_results.json`, read by `paper_figs.py` for fig4_mac and fig5_supporting, and `fim_rho5.npy`, read by `paper_figs2.py` for fig_mc_crlb. They were recomputed with the repository code and are stored in `python_twin/supp_figures/data/`; `supp_figures/make_data.py` recomputes each of them byte for byte (see `supp_figures/README.md`);
+* `o4_main.json`, read by `paper_figs2.py`, `sum_o4.py` and `plot_pinn.py`. `run_o4.py` writes `o4_<tag>.json`; the stored run is `results_o4_main.json`.
+
+The figures of the Supplementary Material are drawn by `python_twin/supp_figures/`, which reads these files from where they are stored.
 
 `results_review/exponents_window.json` (Table 1) has no generating script in the repository.
 

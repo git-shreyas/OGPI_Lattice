@@ -1,0 +1,170 @@
+% Supplementary Figure S6 (fig_pinn_eqs.pdf): the soft-penalty PINN of Section 4.2 with the equations as implemented
+% (pinn_soft.py, pinn_causal.py, pinn_adaptive.py): network, hard initial state, automatic differentiation, member
+% forces, scaled residuals, loss, causal and adaptive weighting, optimisation and evaluation.
+% TikZ standalone; it reads no input files and runs no model code. The figure is drawn at its natural width
+% (\textwidth of the supplement, 472 pt) and is included at scale 1 (\includegraphics[width=\textwidth]{fig_pinn_eqs}).
+% Output: supp_figures/out/fig_pinn_eqs.pdf.
+% Build from python_twin/ (needs pdflatex with the standalone, lmodern, amsmath, amssymb, bm and tikz packages):
+%   mkdir -p supp_figures/out
+%   pdflatex -interaction=nonstopmode -halt-on-error -jobname=fig_pinn_eqs -output-directory=supp_figures/out supp_figures/figS06_fig_pinn_eqs.tex
+% pdflatex also leaves fig_pinn_eqs.aux and fig_pinn_eqs.log in supp_figures/out/; they can be deleted.
+\documentclass[border=0.5pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath,amssymb,bm}
+\usepackage{tikz}\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds}
+\definecolor{ink}{HTML}{1d2733}\definecolor{grey}{HTML}{8a96a3}\definecolor{blu}{HTML}{1f5fa8}
+\definecolor{red}{HTML}{c0392b}\definecolor{grn}{HTML}{2e7d32}\definecolor{org}{HTML}{e67e22}\definecolor{pur}{HTML}{7b2cbf}
+\definecolor{panel}{HTML}{f6f8fb}\definecolor{edge}{HTML}{c9d2dc}
+\newcommand{\avg}[1]{\langle #1\rangle}
+% ---- sizes on the page (figure is included at scale 1) ----
+% box text 8 pt, notes 7.5 pt, panel titles 8.5 pt bold, figure title 10 pt bold; every sub/superscript 7 pt
+\DeclareMathSizes{8}{8}{7}{7}
+\DeclareMathSizes{7.5}{7.5}{7}{7}
+\DeclareMathSizes{8.5}{8.5}{7}{7}
+\DeclareMathSizes{10}{10}{7.5}{7}
+\newcommand{\bxf}{\fontsize{8}{8.9}\selectfont\hyphenpenalty=10000\exhyphenpenalty=10000}
+\newcommand{\ntf}{\fontsize{7.5}{8.6}\selectfont\hyphenpenalty=10000\exhyphenpenalty=10000}
+\newcommand{\ttf}{\fontsize{8.5}{9.8}\selectfont\bfseries}
+\tikzset{
+ panel/.style={draw=edge, fill=panel, rounded corners=3pt, line width=0.5pt},
+ eq/.style={draw=#1, fill=white, rounded corners=2.5pt, line width=0.65pt, align=flush left, inner ysep=2.2pt, inner xsep=3.5pt, font=\bxf},
+ ttl/.style={font=\ttf, text=ink, anchor=north west, inner sep=0pt, align=left},
+ arr/.style={-{Stealth[length=4.2pt]}, line width=0.7pt, draw=#1},
+ note/.style={font=\ntf, text=grey, align=center},
+}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt, node distance=3.5pt]
+% ---- column geometry (pt) ----
+\coordinate (xL) at (4,0);      % left edge of left-column boxes
+\coordinate (xR) at (467,0);    % right edge of right-column boxes
+\coordinate (x2) at (211,0);    % left edge of panel-2 boxes
+\coordinate (xB) at (233,0);    % residual bus (panel 3)
+\coordinate (xG) at (243,0);    % gradient line
+\coordinate (x3) at (252,0);    % left edge of the right column of panel 3
+\coordinate (x4) at (218,0);    % left edge of the right part of panel 4
+\coordinate (xS) at (186,0);    % residuals arrow into the loss
+\node[font=\fontsize{10}{12}\selectfont\bfseries, text=ink, anchor=north, inner sep=0pt] (title) at (235.5,0) {Soft-penalty PINN: equations as implemented};
+% ================= panel 1: network =================
+\node[ttl] (t1) at (4,-13) {1\quad Network $t\mapsto(\mathbf{u},\bm{\delta}_j,\mathbf{z})$};
+\node[eq=org, text width=190pt, anchor=north west] (ff) at ($(t1.south west)+(0,-5)$) {%
+ \textcolor{org}{\textbf{Fourier features}} (81 inputs)\\[0.5pt]
+ $\bm{\gamma}(t)=\big[\sin 2\pi f_k t,\ \cos 2\pi f_k t,\ t/T\big]_{k=1}^{40}$\\[0.5pt]
+ $f_k=0.3\cdot100^{(k-1)/39}$~Hz (log-spaced over 0.3--30~Hz),\ $T=4$~s};
+\node[eq=blu, text width=190pt, below=7pt of ff] (mlp) {%
+ \textcolor{blu}{\textbf{Fully connected network}} (3 tanh layers of 96)\\[0.5pt]
+ $\mathbf{x}_0=\bm{\gamma}(t)$\\[0.5pt]
+ $\mathbf{x}_\ell=\tanh(\mathbf{W}_\ell\mathbf{x}_{\ell-1}+\mathbf{b}_\ell),\quad \ell=1,2,3$\\[0.5pt]
+ $\mathbf{r}=\mathbf{W}_4\mathbf{x}_3+\mathbf{b}_4=[\mathbf{r}_u;\ \mathbf{r}_\delta;\ \mathbf{r}_z]\in\mathbb{R}^{12+8+8}$};
+\node[note, text width=190pt, below=4pt of mlp] (nw) {network weights $\bm\vartheta=\{\mathbf{W}_\ell,\mathbf{b}_\ell\}$:\\ $81{\cdot}96+2{\cdot}96{\cdot}96+96{\cdot}28$ + biases $=29\,212$};
+\draw[arr=ink] (ff) -- (mlp);
+% ================= panel 2: ICs, AD, forces =================
+\node[ttl] (t2) at (x2|-t1.north) {2\quad Hard initial state, derivatives, member forces};
+\node[eq=ink, text width=249pt, anchor=north west] (ic) at ($(t2.south west)+(0,-5)$) {%
+ \textbf{Ramp}\quad $\psi(t)=\tanh(t/0.25\,\mathrm{s})$\\[0.5pt]
+ $\mathbf{u}=u_s\,\psi^2\,\mathbf{r}_u,\quad \bm{\delta}_j=\delta_s\,\psi^2\,\mathbf{r}_\delta,\quad \mathbf{z}=\psi\,\mathbf{r}_z$\\[0.5pt]
+ $u_s=a_{\mathrm{rms}}/(2\pi\cdot5\,\mathrm{Hz})^2,\quad \delta_s=F_{y,\mathrm{nom}}/k_j$\\[0.5pt]
+ $\Rightarrow\ \mathbf{u}=\dot{\mathbf{u}}=\mathbf{0},\ \bm\delta_j=\mathbf{0},\ \mathbf{z}=\mathbf{0}$ at $t=0$, exactly};
+\node[eq=ink, text width=249pt, below=of ic] (ad) {%
+ \textbf{Automatic differentiation} (forward mode)\\[0.5pt]
+ $\dot{\mathbf{u}},\ \ddot{\mathbf{u}},\ \dot{\bm\delta}_j,\ \dot{\mathbf{z}}$, exact in $t$, at 2048 random collocation times\\ (4096 fixed for L-BFGS)};
+\node[eq=ink, text width=249pt, below=of ad] (frc) {%
+ \textbf{Member forces} (as in the exact operator)\\[0.5pt]
+ $e_b=\lVert\mathbf{X}_{j}+\mathbf{u}_{j}-\mathbf{X}_{i}-\mathbf{u}_{i}\rVert-L_b$\\[0.5pt]
+ $N_b=k_b e_b$ \ (elastic bars)\qquad $N_b=k_b(e_b-\delta_{j,b})$ \ (bolted braces)\\[0.5pt]
+ $\mathbf{f}=\mathbf{B}(\mathbf{u})^{\!\top}\mathbf{N},\quad \mathbf{B}=\partial\mathbf{e}/\partial\mathbf{u}$};
+\draw[arr=ink] (ic) -- (ad); \draw[arr=ink] (ad) -- (frc);
+\draw[arr=ink] (mlp.east) to[out=0,in=180] (ic.west);
+% bottom of row 1
+\path let \p1=(frc.south), \p2=(nw.south) in coordinate (yb) at (0,{min(\y1,\y2)-2});
+\begin{scope}[on background layer]
+ \node[panel, fit={(t1)(ff)(mlp)(nw)(xL|-yb)}, inner sep=2pt] (P1) {};
+ \node[panel, fit={(t2)(ic)(ad)(frc)(x2|-yb)(xR|-yb)}, inner sep=2pt] (P2) {};
+\end{scope}
+% ================= panel 3: residuals =================
+\path (yb) ++(0,-5) coordinate (y3);
+\node[ttl, text width=200pt] (t3) at (xL|-y3) {3\quad Physics and data enter only as scaled\\\phantom{3\quad }residuals};
+\node[eq=blu, text width=216pt, anchor=north west] (eom) at ($(t3.south west)+(0,-5)$) {%
+ \textcolor{blu}{\textbf{Equation of motion}}\\[0pt]
+ $\displaystyle r_{\mathrm{eom}}=\frac{\mathbf{M}\ddot{\mathbf{u}}+\mathbf{C}\dot{\mathbf{u}}+\mathbf{B}(\mathbf{u})^{\!\top}\mathbf{N}+\mathbf{M}\mathbf{r}\,a_g(t)}{\tfrac12\,\mathbf{M}\,a_{\mathrm{rms}}}$\\[0pt] {\ntf $a_{\mathrm{rms}}$: rms of the measured accelerations; $\mathbf{r}$: influence vector; $a_g$: measured ground acceleration}};
+\node[eq=grn, text width=216pt, below=of eom] (bal) {%
+ \textcolor{grn}{\textbf{Series force balance}} (each bolted brace)\\[0pt]
+ $\displaystyle r_{\mathrm{bal}}=\frac{k_b(e_b-\delta_j)-\alpha k_j\delta_j-(1-\alpha)F_y z}{F_{y,\mathrm{nom}}}$};
+\node[eq=red, text width=216pt, below=of bal] (dat) {%
+ \textcolor{red}{\textbf{Data}} (5 sensors $\times$ 801 samples at 200~Hz)\\[0.5pt]
+ $r_{\mathrm{data}}=\big[\mathbf{W}_F(\ddot{\mathbf{u}}_S+\mathbf{r}_S a_g)-\mathbf{y}^{\mathrm{meas}}\big]/\sigma$\\[0pt] {\ntf $\mathbf{W}_F$: 25~Hz zero-phase FIR filter written as a matrix; $\sigma$: noise level}};
+\node[eq=pur, text width=208pt, anchor=north west] (rate) at (x3|-t3.north) {%
+ \textcolor{pur}{\textbf{Joint rate law}}\\[0pt]
+ $\displaystyle r_{\mathrm{rate}}=\lambda_F\,\frac{\dot z-(\dot\delta_j/\delta_y)\,h(z,s)}{30\ \mathrm{s}^{-1}}$\\[0.5pt] $\delta_y=F_y/k_j$,\qquad $s=\dot\delta_j\big/\sqrt{\dot\delta_j^2+(0.05\,\delta_y)^2}$\\ (smoothed sign of the slip rate)\\[0.5pt]
+ $\lambda_F=1$: residual in units of $z$ (standard)\\ $\lambda_F=F_y/F_{y,\mathrm{nom}}$: residual in force units (variant, Section~5.6.1)};
+\node[eq=pur, text width=208pt, below=7pt of rate, fill=pur!4] (clo) {%
+ \textcolor{pur}{\textbf{Rate factor}}: closure with 25 weights $\mathbf{w}$ (Section~4.1), or the true law\\[0.5pt]
+ $h_{\mathbf{w}}(z,s)=(1-sz)\exp\!\big[G\tanh(z\,o/G)\big],\quad G=1.5$\\[0.5pt] $o=c_0+\sum_{k=1}^{6}c_k\tanh(a_kz+b_ks+d_k)$\\[0.5pt]
+ Bouc--Wen ($n=2$): $h_{\mathrm{BW}}(z,s)=1-z^2H(sz)$};
+\draw[arr=pur] (clo.north) -- (rate.south);
+% residual bus: from the member forces down the gap between the two columns
+\draw[line width=0.7pt, draw=ink] (xB|-frc.south) -- (xB|-dat.east);
+\draw[arr=blu] (xB|-eom.east) -- (eom.east);
+\draw[arr=grn] (xB|-bal.east) -- (bal.east);
+\draw[arr=red] (xB|-dat.east) -- (dat.east);
+\draw[arr=pur] (xB|-rate.west) -- (rate.west);
+\fill[ink] (xB|-eom.east) circle (1.1pt) (xB|-bal.east) circle (1.1pt) (xB|-rate.west) circle (1.1pt);
+\path let \p1=(dat.south), \p2=(clo.south) in coordinate (yb3) at (0,{min(\y1,\y2)-2});
+\begin{scope}[on background layer]
+ \node[panel, fit={(t3)(eom)(bal)(rate)(clo)(dat)(xL|-yb3)(xR|-yb3)}, inner sep=2pt] (P3) {};
+\end{scope}
+% ================= panel 4: loss, optimisation, evaluation =================
+\path (yb3) ++(0,-13) coordinate (y4);
+\node[ttl, text width=170pt] (t4) at (xL|-y4) {4\quad Loss, weighting, optimisation\\\phantom{4\quad }and evaluation};
+\node[eq=ink, text width=196pt, anchor=north west] (loss) at ($(t4.south west)+(0,-5)$) {%
+ \textbf{Loss}\\[0.5pt]
+ $\mathcal{L}=w_{\mathrm{eom}}\avg{r_{\mathrm{eom}}^2}+w_{\mathrm{bal}}\avg{r_{\mathrm{bal}}^2}$\\ $\phantom{\mathcal{L}}\mathrel{\phantom{=}}{}+w_{\mathrm{rate}}\avg{r_{\mathrm{rate}}^2}+w_{\mathrm{data}}\avg{r_{\mathrm{data}}^2}$\\[0.5pt]
+ $\avg{\cdot}$: mean over collocation points or samples;\\ $\avg{r_{\mathrm{data}}^2}=1$ at the noise level\\[0.5pt]
+ fixed weights: $1{:}1{:}1{:}1$, physics $\times10$, $\times100$, $\times1000$};
+\node[eq=ink, text width=196pt, below=of loss] (wts) {%
+ \textbf{Causal weighting} (32 time bins $b$)\\[0.5pt]
+ $\mathcal{L}=\tfrac{1}{32}\sum_b\omega_b\mathcal{L}_b,$\\ $\omega_b=\exp\!\big(-\epsilon\textstyle\sum_{b'<b}\mathcal{L}_{b'}\big),\ \ \mbox{$\epsilon=0.01$}$\\[1.2pt]
+ \textbf{Adaptive weights}, recomputed every 1000 Adam iterations\\[0.5pt]
+ LRA:\quad $\hat w_i=\max|\nabla_{\bm\vartheta}\mathcal{L}_{\mathrm{eom}}|\,/\,\overline{|\nabla_{\bm\vartheta}\mathcal{L}_i|}$\\[0.5pt]
+ GNB:\quad $\hat w_i=\sum_j\lVert\nabla_{\bm\vartheta}\mathcal{L}_j\rVert\,/\,\lVert\nabla_{\bm\vartheta}\mathcal{L}_i\rVert$\\[0.5pt]
+ $w_i\leftarrow0.9\,w_i+0.1\,\hat w_i$;\ frozen for L-BFGS};
+% right part: unknowns/optimiser and observed on top, evaluation and degenerate direction below
+\node[eq=ink, text width=114pt, anchor=north west] (opt) at (x4|-y4) {%
+ \textbf{Unknowns}\\[0.5pt] $\bm\Theta=(\bm\vartheta,\ \ln F_y,\ \mathbf{w})$\\ $29\,212+1+25=29\,238$\\[1.2pt]
+ \textbf{Adam}, 20\,000 iterations\\[0.5pt]
+ $\bm\Theta\leftarrow\bm\Theta-\eta_n\,\hat{\mathbf{m}}/(\sqrt{\hat{\mathbf{v}}}+10^{-8})$\\[0.5pt]
+ $\eta_n=\eta_0(\eta_1/\eta_0)^{n/N}$\\ $\eta_0=2\times10^{-3}$,\quad $\eta_1=10^{-4}$\\[1.2pt]
+ \textbf{then L-BFGS-B}, $\le5000$ iterations, memory 50};
+\node[eq=ink, text width=115pt, anchor=north east] (res) at (xR|-y4) {%
+ \textbf{Observed}\\[0.5pt]
+ $\lambda_F=1$ (13 configurations):\\ $\ln F_y$ error $+0.7$ to $+4.8$\\ held-out error $0.5$--$1.9$\\[1.2pt]
+ $\lambda_F=F_y/F_{y,\mathrm{nom}}$, true law:\\ $\ln F_y$ error $+0.023$\\ held-out error $0.15$, cost $42\times$ floor\\[1.2pt]
+ closure in the exact operator:\\ held-out error $3.0\times10^{-3}$};
+\path let \p1=(opt.south), \p2=(res.south) in coordinate (yev) at (0,{min(\y1,\y2)-8.5});
+\node[eq=red, text width=114pt, anchor=north west] (ev) at (x4|-yev) {%
+ \textcolor{red}{\textbf{Evaluation}} (as for the closure)\\[0.5pt]
+ learned $(\ln F_y,\mathbf{w})$ inserted into the exact operator\\[0.5pt]
+ $\varepsilon_{\mathrm{ho}}=\dfrac{\lVert\mathbf{Y}^{\mathrm{pred}}-\mathbf{Y}^{\mathrm{true}}\rVert_F}{\lVert\mathbf{Y}^{\mathrm{true}}\rVert_F}$\\[0.5pt]
+ cost $/$ noise floor on the training record};
+\node[eq=pur, text width=115pt, fill=pur!4, anchor=north east] (deg) at (xR|-yev) {%
+ \textcolor{pur}{\textbf{Degenerate direction}} (Section~5.6.1)\\[0.5pt]
+ $(F_y,z)\to(\lambda F_y,\,z/\lambda)$ keeps $(1-\alpha)F_y z$ fixed\\[0.5pt]
+ $\Rightarrow r_{\mathrm{eom}},r_{\mathrm{bal}},r_{\mathrm{data}}$ unchanged\\[0.5pt]
+ $r_{\mathrm{rate}}\to r_{\mathrm{rate}}/\lambda$ (small $z$, $\lambda_F=1$)\\[0.5pt]
+ $\Rightarrow\avg{r_{\mathrm{rate}}^2}\propto F_y^{-2}$};
+\coordinate (xM) at (211.5,0);
+\draw[line width=0.7pt, draw=ink] (loss.east) -- (xM|-loss.east) (wts.east) -- (xM|-wts.east) -- (xM|-loss.east) -- (xM|-opt.west);
+\draw[arr=ink] (xM|-opt.west) -- (opt.west);
+\draw[arr=red] (opt.south-|ev.north) -- (ev.north);
+\draw[arr=ink] ($(ev.north east)+(-14,0)$) -- ($(res.south west)+(14,0)$);
+\draw[arr=pur] (deg.north) -- (deg.north|-res.south);
+% residuals into the loss
+\draw[arr=ink] (xS|-dat.south) -- (xS|-loss.north);
+\node[font=\ntf, text=ink, anchor=east, inner sep=0pt] at ($(xS|-yb3)!0.5!(xS|-y4)+(-2,0.9)$) {residuals $r_{\mathrm{eom}},r_{\mathrm{bal}},r_{\mathrm{rate}},r_{\mathrm{data}}$};
+% gradient back to the parameters
+\draw[arr=grey, dashed] (xG|-opt.north) -- (xG|-frc.south);
+\node[font=\ntf, text=grey, anchor=west, inner sep=0pt] at ($(xG|-yb3)!0.5!(xG|-y4)+(3,0.9)$) {$\nabla_{\bm\Theta}\mathcal{L}$};
+\path let \p1=(wts.south), \p2=(ev.south), \p3=(deg.south) in coordinate (yb4) at (0,{min(\y1,\y2,\y3)-2});
+\begin{scope}[on background layer]
+ \node[panel, fit={(t4)(loss)(wts)(opt)(ev)(deg)(res)(xL|-yb4)(xR|-yb4)}, inner sep=2pt] {};
+\end{scope}
+\end{tikzpicture}
+\end{document}
