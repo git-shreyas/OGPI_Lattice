@@ -69,6 +69,7 @@ def states(params, freqs, scales, t):
     u = us*s*s*r[:ND]; dj = dys*s*s*r[ND:ND+NJ]; z = s*r[ND+NJ:]
     return jnp.concatenate([u,dj,z])
 def d1(f): return lambda t: jax.jvp(f,(t,),(jnp.ones_like(t),))[1]
+SIGN = {'v0': 0.05}          # sign-smoothing rate in delta_y per second (0.05 in all runs to 12 Dec 2026; run_pinn7.py sets 1.6, the closure's)
 def loss_terms(params, freqs, scales, P, lnFy, tc, ag_c, ts_d, yd_f, sig, ag_d):
     Fy = jnp.exp(lnFy)
     f = lambda t: states(params,freqs,scales,t)
@@ -82,7 +83,7 @@ def loss_terms(params, freqs, scales, P, lnFy, tc, ag_c, ts_d, yd_f, sig, ag_d):
     force = jnp.einsum('nbd,nb->nd',Jel,N)
     res_eom = (Mj*a+v@Cj.T+force+Mj*Rj*ag_c[:,None])/(Mj*0.5*(jnp.sqrt(jnp.mean(yd_f**2))))   # scaled by M * typical accel
     res_cmp = (KBj[ISJj]*(el[:,ISJj]-dj)-ALPHA_*KJj*dj-(1.0-ALPHA_)*Fy*z)/Fy_nom
-    dy = Fy/KJj; v0 = 0.05*dy
+    dy = Fy/KJj; v0 = SIGN['v0']*dy
     s = djd/jnp.sqrt(djd**2+v0**2)
     res_rate = (zd-djd/dy*hclos_v(P,z,s))/30.0
     # initial conditions are hard-wired through the ramp; data loss at 200 Hz

@@ -1,0 +1,13 @@
+causal100_fyscaled s2 try0 adam     1 loss 8.968e+02 eom 1.11e+04 cmp 9.07e-01 rate 1.01e+00 data 14503.097 | eps 0.01 min-w 0.000 | lnFy err -0.319 (9s)
+causal100_fyscaled s2 try0 adam  2000 loss 3.986e+00 eom 2.05e+01 cmp 1.55e-02 rate 3.02e-03 data 2223.634 | eps 0.01 min-w 0.000 | lnFy err -1.982 (411s)
+causal100_fyscaled s2 try0 adam  4000 loss 4.738e+00 eom 7.90e+00 cmp 2.20e-02 rate 7.77e-03 data 2257.746 | eps 0.01 min-w 0.000 | lnFy err -1.939 (827s)
+causal100_fyscaled s2 try0 adam  6000 loss 4.750e+00 eom 7.32e+00 cmp 1.35e-02 rate 1.42e-02 data 1121.678 | eps 0.01 min-w 0.000 | lnFy err -0.425 (1230s)
+causal100_fyscaled s2 try0 adam  8000 loss 2.509e+00 eom 2.03e-02 cmp 6.18e-03 rate 4.95e-03 data 1.553 | eps 0.01 min-w 0.258 | lnFy err -0.299 (1636s)
+causal100_fyscaled s2 try0 adam 10000 loss 1.748e+00 eom 5.78e-03 cmp 4.56e-03 rate 3.95e-03 data 1.064 | eps 0.01 min-w 0.465 | lnFy err -0.143 (2040s)
+causal100_fyscaled s2 try0 adam 12000 loss 1.585e+00 eom 4.95e-03 cmp 4.41e-03 rate 3.70e-03 data 0.840 | eps 0.01 min-w 0.511 | lnFy err -0.062 (2447s)
+causal100_fyscaled s2 try0 adam 14000 loss 1.476e+00 eom 3.90e-03 cmp 3.84e-03 rate 3.59e-03 data 0.815 | eps 0.01 min-w 0.543 | lnFy err +0.008 (2855s)
+causal100_fyscaled s2 try0 adam 16000 loss 1.321e+00 eom 1.64e-03 cmp 3.59e-03 rate 3.56e-03 data 0.804 | eps 0.01 min-w 0.589 | lnFy err +0.064 (3263s)
+causal100_fyscaled s2 try0 adam 18000 loss 1.263e+00 eom 1.43e-03 cmp 3.22e-03 rate 3.34e-03 data 0.791 | eps 0.01 min-w 0.607 | lnFy err +0.118 (3673s)
+causal100_fyscaled s2 try0 adam 20000 loss 1.242e+00 eom 1.37e-03 cmp 3.31e-03 rate 3.04e-03 data 0.784 | eps 0.01 min-w 0.613 | lnFy err +0.171 (4081s)
+causal100_fyscaled s2 try0 lbfgs  5000 loss 1.119e+00 eom 8.58e-04 cmp 2.88e-03 rate 2.57e-03 data 0.768 | frozen min-w 0.608 | lnFy err +0.240 (6179s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT causal100_fyscaled seed=2 try=0: lnFy err +0.240 (after Adam +0.171)  sim-cost/floor 2329.13  heldout 1.02e+00  x2amp 7.62e-01  (6179s)

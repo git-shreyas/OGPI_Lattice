@@ -27,7 +27,7 @@ def point_res(net, freqs, scales, P, lnFy, tc, ag_c, yd, sig, ag_d):
     force = jnp.einsum('nbd,nb->nd', Jel, N)
     e = (Mj*a+v@Cj.T+force+Mj*Rj*ag_c[:, None])/(Mj*0.5*jnp.sqrt(jnp.mean(yd**2)))
     c = (KBj[ISJj]*(el[:, ISJj]-dj)-ALPHA_*KJj*dj-(1.0-ALPHA_)*Fy*z)/Fy_nom
-    dy = Fy/KJj; v0 = 0.05*dy; s = djd/jnp.sqrt(djd**2+v0**2)
+    dy = Fy/KJj; v0 = ps.SIGN['v0']*dy; s = djd/jnp.sqrt(djd**2+v0**2)
     r = (zd-djd/dy*ps.hclos_v(P, z, s))/30.0
     if RATE_SCALE['fy']: r = r*(Fy/Fy_nom)          # review revision: rate-law residual in force units (does not vanish as F_y grows)
     fd = jax.vmap(f2)(TS)[:, :ND]; S5j = jnp.array(S5); ya = (fd[:, S5j]+ag_d[:, None]*Rj[S5j]).T
@@ -39,15 +39,17 @@ def strat(key, npb):
     return ((jnp.arange(NBIN)[:, None]+u)/NBIN*T).ravel()
 
 def train_causal(rho, seed, iters=20000, npb=64, w=(1., 1., 1., 1.), causal=True, eps_list=(0.01, 0.1, 1.0, 10.0),
-                 lr0=2e-3, lr1=1e-4, width=96, depth=3, lbfgs_iters=5000, npb_lbfgs=128, law='nn', log=2000, tag='', net0=None, lnFy0=None):
+                 lr0=2e-3, lr1=1e-4, width=96, depth=3, lbfgs_iters=5000, npb_lbfgs=128, law='nn', log=2000, tag='', net0=None, lnFy0=None, restart=0):
     # net0, lnFy0 (round-4 review, warm-start test): initial network parameters and ln F_y; None = the usual random start
     ps.LAW['mode'] = law
     rng = np.random.default_rng(1000+seed); A = ex.amplitude(rho); Yc = ex.truth_data(THETA_NOM, A); sig_all = ex.noise_sigma(Yc)
     Yd = (Yc+sig_all[:, None]*rng.standard_normal(Yc.shape))[S5]; dFy = rng.choice([-1, 1])*rng.uniform(0.15, 0.35); w0 = rng.normal(0, 0.1, NW)
+    if restart:          # restart k of the closure's rule (run_closure_more.py): same data, new slip-load start, weights and network
+        r2 = np.random.default_rng(7000+100*seed+restart); dFy = r2.choice([-1, 1])*r2.uniform(0.15, 0.35); w0 = r2.normal(0, 0.1, NW)
     sig = jnp.array(sig_all[S5]); yd = jnp.array(Yd)
     tg, ag = ps.ag_interp(A); ag_d = jnp.interp(TS, tg, ag)
     a_rms = float(np.sqrt(np.mean(Yd**2))); scales = (a_rms/(2*np.pi*5.0)**2, jnp.array(Fy_nom/np.asarray(KJj)))
-    net, freqs = ps.init_net(jax.random.PRNGKey(seed), width, depth)
+    net, freqs = ps.init_net(jax.random.PRNGKey(seed+1000*restart), width, depth)
     P_fixed = jnp.array(w0)
     if net0 is not None: net = net0
     tr = dict(net=net, lnFy=jnp.array(THETA_NOM[3]+dFy if lnFy0 is None else lnFy0))
@@ -72,7 +74,7 @@ def train_causal(rho, seed, iters=20000, npb=64, w=(1., 1., 1., 1.), causal=True
     vg = jax.jit(jax.value_and_grad(adam_loss, has_aux=True))
 
     m1 = jax.tree_util.tree_map(jnp.zeros_like, tr); m2 = jax.tree_util.tree_map(jnp.zeros_like, tr)
-    b1, b2, epsA = 0.9, 0.999, 1e-8; key = jax.random.PRNGKey(10_000+seed); hist = []; t0 = time.time(); ke = 0
+    b1, b2, epsA = 0.9, 0.999, 1e-8; key = jax.random.PRNGKey(10_000+seed+1000*restart); hist = []; t0 = time.time(); ke = 0
     for it in range(1, iters+1):
         key, k = jax.random.split(key); tc = strat(k, npb)
         (L, (aux, cwmin)), g = vg(tr, tc, eps_list[ke])

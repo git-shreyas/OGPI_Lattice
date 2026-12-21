@@ -1,0 +1,13 @@
+causal100_fyscaled s1 try2 adam     1 loss 2.750e+02 eom 1.31e+04 cmp 8.05e-01 rate 1.24e+00 data 13676.200 | eps 0.01 min-w 0.000 | lnFy err -0.223 (8s)
+causal100_fyscaled s1 try2 adam  2000 loss 5.235e+00 eom 3.38e+01 cmp 1.09e-02 rate 3.95e-03 data 2228.158 | eps 0.01 min-w 0.000 | lnFy err -2.017 (411s)
+causal100_fyscaled s1 try2 adam  4000 loss 1.642e+01 eom 3.53e+01 cmp 2.49e-02 rate 4.67e-03 data 2644.628 | eps 0.01 min-w 0.000 | lnFy err -3.349 (829s)
+causal100_fyscaled s1 try2 adam  6000 loss 5.299e+00 eom 5.60e+00 cmp 2.21e-02 rate 2.39e-02 data 2145.895 | eps 0.01 min-w 0.000 | lnFy err -1.839 (1233s)
+causal100_fyscaled s1 try2 adam  8000 loss 5.498e+00 eom 5.16e-01 cmp 9.69e-03 rate 1.04e-02 data 206.683 | eps 0.01 min-w 0.000 | lnFy err -0.989 (1638s)
+causal100_fyscaled s1 try2 adam 10000 loss 2.166e+00 eom 1.16e-02 cmp 7.62e-03 rate 5.29e-03 data 1.021 | eps 0.01 min-w 0.342 | lnFy err -0.602 (2043s)
+causal100_fyscaled s1 try2 adam 12000 loss 1.761e+00 eom 4.50e-03 cmp 6.15e-03 rate 4.48e-03 data 0.992 | eps 0.01 min-w 0.457 | lnFy err -0.380 (2451s)
+causal100_fyscaled s1 try2 adam 14000 loss 1.666e+00 eom 3.87e-03 cmp 5.30e-03 rate 4.36e-03 data 0.958 | eps 0.01 min-w 0.486 | lnFy err -0.239 (2859s)
+causal100_fyscaled s1 try2 adam 16000 loss 1.539e+00 eom 2.82e-03 cmp 4.76e-03 rate 4.20e-03 data 0.888 | eps 0.01 min-w 0.524 | lnFy err -0.160 (3269s)
+causal100_fyscaled s1 try2 adam 18000 loss 1.470e+00 eom 2.48e-03 cmp 4.30e-03 rate 4.01e-03 data 0.857 | eps 0.01 min-w 0.545 | lnFy err -0.113 (3679s)
+causal100_fyscaled s1 try2 adam 20000 loss 1.378e+00 eom 1.77e-03 cmp 3.60e-03 rate 3.97e-03 data 0.846 | eps 0.01 min-w 0.573 | lnFy err -0.087 (4085s)
+causal100_fyscaled s1 try2 lbfgs  5000 loss 1.180e+00 eom 8.78e-04 cmp 3.19e-03 rate 2.95e-03 data 0.816 | frozen min-w 0.570 | lnFy err +0.046 (6189s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT causal100_fyscaled seed=1 try=2: lnFy err +0.046 (after Adam -0.087)  sim-cost/floor 2155.94  heldout 9.79e-01  x2amp 7.48e-01  (6189s)

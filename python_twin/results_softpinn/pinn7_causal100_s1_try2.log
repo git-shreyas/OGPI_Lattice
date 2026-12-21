@@ -1,0 +1,13 @@
+causal100 s1 try2 adam     1 loss 2.751e+02 eom 1.31e+04 cmp 8.05e-01 rate 1.92e+00 data 13676.200 | eps 0.01 min-w 0.000 | lnFy err -0.219 (5s)
+causal100 s1 try2 adam  2000 loss 4.264e+00 eom 2.34e+01 cmp 1.60e-02 rate 9.67e-04 data 2223.397 | eps 0.01 min-w 0.000 | lnFy err +1.996 (354s)
+causal100 s1 try2 adam  4000 loss 3.879e+00 eom 7.64e+01 cmp 1.28e-02 rate 2.05e-04 data 2496.588 | eps 0.01 min-w 0.000 | lnFy err +2.841 (782s)
+causal100 s1 try2 adam  6000 loss 4.545e+00 eom 5.32e+00 cmp 6.81e-04 rate 7.71e-04 data 2127.614 | eps 0.01 min-w 0.000 | lnFy err +2.894 (1266s)
+causal100 s1 try2 adam  8000 loss 2.743e+00 eom 3.80e-02 cmp 7.96e-05 rate 1.78e-04 data 1.869 | eps 0.01 min-w 0.223 | lnFy err +3.362 (1760s)
+causal100 s1 try2 adam 10000 loss 1.651e+00 eom 1.31e-02 cmp 4.19e-05 rate 9.22e-05 data 0.967 | eps 0.01 min-w 0.498 | lnFy err +3.631 (2246s)
+causal100 s1 try2 adam 12000 loss 1.107e+00 eom 3.39e-03 cmp 1.19e-05 rate 6.11e-05 data 1.009 | eps 0.01 min-w 0.659 | lnFy err +3.782 (2682s)
+causal100 s1 try2 adam 14000 loss 1.070e+00 eom 4.22e-03 cmp 2.23e-05 rate 5.13e-05 data 0.867 | eps 0.01 min-w 0.669 | lnFy err +3.879 (3140s)
+causal100 s1 try2 adam 16000 loss 8.587e-01 eom 1.47e-03 cmp 1.13e-05 rate 4.02e-05 data 0.846 | eps 0.01 min-w 0.734 | lnFy err +3.956 (3605s)
+causal100 s1 try2 adam 18000 loss 8.605e-01 eom 1.45e-03 cmp 7.76e-06 rate 3.85e-05 data 0.850 | eps 0.01 min-w 0.733 | lnFy err +4.019 (4077s)
+causal100 s1 try2 adam 20000 loss 8.161e-01 eom 1.09e-03 cmp 6.57e-06 rate 3.50e-05 data 0.828 | eps 0.01 min-w 0.747 | lnFy err +4.071 (4465s)
+causal100 s1 try2 lbfgs  5000 loss 7.110e-01 eom 1.72e-04 cmp 2.08e-06 rate 3.16e-05 data 0.797 | frozen min-w 0.745 | lnFy err +4.098 (6538s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT causal100 seed=1 try=2: lnFy err +4.098 (after Adam +4.071)  sim-cost/floor 1503.61  heldout 7.59e-01  x2amp 1.40e+00  (6538s)

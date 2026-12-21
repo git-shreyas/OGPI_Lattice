@@ -1,0 +1,13 @@
+causal100_fyscaled s2 try1 adam     1 loss 5.732e+02 eom 1.51e+04 cmp 9.28e-01 rate 1.49e+00 data 13332.914 | eps 0.01 min-w 0.000 | lnFy err +0.221 (11s)
+causal100_fyscaled s2 try1 adam  2000 loss 4.038e+00 eom 1.77e+01 cmp 2.61e-02 rate 5.35e-03 data 2242.272 | eps 0.01 min-w 0.000 | lnFy err -0.670 (416s)
+causal100_fyscaled s2 try1 adam  4000 loss 7.054e+00 eom 6.91e+00 cmp 1.07e-02 rate 4.55e-03 data 2657.058 | eps 0.01 min-w 0.000 | lnFy err -1.541 (831s)
+causal100_fyscaled s2 try1 adam  6000 loss 5.766e+00 eom 5.29e+00 cmp 9.79e-03 rate 1.36e-02 data 1653.926 | eps 0.01 min-w 0.000 | lnFy err -0.224 (1236s)
+causal100_fyscaled s2 try1 adam  8000 loss 2.508e+00 eom 1.67e-02 cmp 5.88e-03 rate 5.14e-03 data 1.961 | eps 0.01 min-w 0.240 | lnFy err -0.223 (1642s)
+causal100_fyscaled s2 try1 adam 10000 loss 1.705e+00 eom 4.74e-03 cmp 4.15e-03 rate 4.49e-03 data 1.057 | eps 0.01 min-w 0.475 | lnFy err -0.069 (2047s)
+causal100_fyscaled s2 try1 adam 12000 loss 1.646e+00 eom 6.44e-03 cmp 3.32e-03 rate 4.25e-03 data 0.850 | eps 0.01 min-w 0.495 | lnFy err +0.004 (2454s)
+causal100_fyscaled s2 try1 adam 14000 loss 1.369e+00 eom 2.05e-03 cmp 3.29e-03 rate 3.52e-03 data 0.880 | eps 0.01 min-w 0.575 | lnFy err +0.080 (2864s)
+causal100_fyscaled s2 try1 adam 16000 loss 1.326e+00 eom 1.74e-03 cmp 3.40e-03 rate 3.60e-03 data 0.816 | eps 0.01 min-w 0.588 | lnFy err +0.149 (3274s)
+causal100_fyscaled s2 try1 adam 18000 loss 1.278e+00 eom 1.67e-03 cmp 3.27e-03 rate 3.09e-03 data 0.811 | eps 0.01 min-w 0.602 | lnFy err +0.208 (3683s)
+causal100_fyscaled s2 try1 adam 20000 loss 1.219e+00 eom 1.23e-03 cmp 2.79e-03 rate 3.27e-03 data 0.788 | eps 0.01 min-w 0.621 | lnFy err +0.255 (4085s)
+causal100_fyscaled s2 try1 lbfgs  5000 loss 1.101e+00 eom 8.41e-04 cmp 2.70e-03 rate 2.43e-03 data 0.772 | frozen min-w 0.615 | lnFy err +0.342 (6189s) [STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT]
+RESULT causal100_fyscaled seed=2 try=1: lnFy err +0.342 (after Adam +0.255)  sim-cost/floor 2406.42  heldout 1.04e+00  x2amp 7.84e-01  (6189s)
