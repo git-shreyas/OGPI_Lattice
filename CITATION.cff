@@ -10,11 +10,14 @@ authors:
   - given-names: "P K"
     family-names: "Umesha"
 version: "1.0.2"
-doi: "10.5281/zenodo.25090695"
+doi: "10.5281/zenodo.25469609"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25090695"
     description: "Concept DOI: all versions of this software"
+  - type: doi
+    value: "10.5281/zenodo.25469609"
+    description: "Version 1.0.2, cited in the paper"
   - type: doi
     value: "10.5281/zenodo.25112137"
     description: "Version 1.0.1"
