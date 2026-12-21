@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper given under preferred-citation."
 type: software
-title: "OGPI_Lattice: code and results for 'Operator-guided neural closures for smooth single-state hysteretic joint laws'"
+title: "OGPI_Lattice: code and results for 'Learning hysteretic joint laws inside an exact structural operator'"
 authors:
   - given-names: "Shreyas"
     family-names: "A V"
@@ -36,7 +36,7 @@ keywords:
   - steel lattice towers
 preferred-citation:
   type: article
-  title: "Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty"
+  title: "Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks"
   authors:
     - given-names: "Shreyas"
       family-names: "A V"
@@ -44,5 +44,4 @@ preferred-citation:
       family-names: "Ananthayya"
     - given-names: "P K"
       family-names: "Umesha"
-  journal: "Computer Methods in Applied Mechanics and Engineering"
-  status: submitted
+  status: in-preparation
