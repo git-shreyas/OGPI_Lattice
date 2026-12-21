@@ -10,7 +10,7 @@ All data are simulated. The study is computational and uses no experimental meas
 
 ## Paper
 
-> Shreyas A V, M B Ananthayya, P K Umesha. *Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks.* Manuscript, 2026. The archived versions 1.0.0 to 1.0.2 of this repository carry the manuscript's earlier title, *Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty*.
+> Shreyas A V, M B Ananthayya, P K Umesha. *Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks.* Submitted to Computers & Structures, 2026. The archived versions 1.0.0 to 1.0.2 of this repository carry the manuscript's earlier title, *Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty*.
 
 The paper has not been published yet; this citation will be updated with the journal reference once it exists.
 
