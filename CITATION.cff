@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper given under preferred-citation."
 type: software
-title: "OGPI_Lattice: code and results for 'Learning hysteretic joint laws inside an exact structural operator'"
+title: "OGPI_Lattice: code and results for the slip laws of bolted joints in steel lattice structures"
 authors:
   - given-names: "Shreyas"
     family-names: "A V"
@@ -36,7 +36,7 @@ keywords:
   - steel lattice towers
 preferred-citation:
   type: article
-  title: "Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks"
+  title: "Identifying the slip law of bolted joints in steel lattice structures from vibration records with a neural network inside the structural solver"
   authors:
     - given-names: "Shreyas"
       family-names: "A V"
@@ -45,3 +45,14 @@ preferred-citation:
     - given-names: "P K"
       family-names: "Umesha"
   status: submitted
+references:
+  - type: article
+    title: "Activation-governed identifiability of bolted-joint slip laws in steel lattice structures: a scaling law, a linearity test and transmission-tower applications"
+    authors:
+      - given-names: "Shreyas"
+        family-names: "A V"
+      - given-names: "M B"
+        family-names: "Ananthayya"
+      - given-names: "P K"
+        family-names: "Umesha"
+    status: submitted

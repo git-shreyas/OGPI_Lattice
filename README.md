@@ -2,17 +2,23 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25090695.svg)](https://doi.org/10.5281/zenodo.25090695)
 
-Code and results for the paper *Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks*.
+Code and results for two papers on the slip laws of bolted joints in steel lattice structures: one on their identifiability, one on learning them from vibration records with a neural network inside the structural solver.
 
 The code models steel lattice structures whose braces are connected by bolted joints with hysteretic slip. Each brace is an elastic bar in series with a joint, and the joint follows a single-state rate law (Bouc–Wen, Dahl or a learned neural closure). These bar–joint elements are assembled into the equations of motion and integrated with an implicit Newmark scheme. On this operator the code computes Fisher information and Cramér–Rao bounds to show how the identifiability of the joint slip load depends on the activation ratio. It fits a 25-weight neural closure of the joint rate law by output error inside the exact operator (Levenberg–Marquardt). For comparison it trains a soft-penalty physics-informed neural network (PINN) baseline in JAX. Three structures are modelled: a 12-DOF planar lattice, a 40-DOF planar transmission tower and a 108-DOF three-dimensional tower.
 
 All data are simulated. The study is computational and uses no experimental measurements.
 
-## Paper
+## Papers
 
-> Shreyas A V, M B Ananthayya, P K Umesha. *Learning hysteretic joint laws inside an exact structural operator: activation-governed identifiability and a comparison with physics-informed neural networks.* Submitted to Computers & Structures, 2026. The archived versions 1.0.0 to 1.0.2 of this repository carry the manuscript's earlier title, *Operator-guided neural closures for smooth single-state hysteretic joint laws: activation-governed identifiability and a non-coercive PINN penalty*.
+The code and results support two papers:
 
-The paper has not been published yet; this citation will be updated with the journal reference once it exists.
+> Shreyas A V, M B Ananthayya, P K Umesha. *Activation-governed identifiability of bolted-joint slip laws in steel lattice structures: a scaling law, a linearity test and transmission-tower applications.* Submitted for publication, 2026.
+
+> Shreyas A V, M B Ananthayya, P K Umesha. *Identifying the slip law of bolted joints in steel lattice structures from vibration records with a neural network inside the structural solver.* Submitted for publication, 2026.
+
+Versions 1.0.0 to 1.0.2 were archived while this work was a single manuscript and carry its earlier titles.
+
+The papers have not been published yet; these citations will be updated with the journal references once they exist.
 
 This repository is archived on Zenodo. Version 1.0.2, the version cited in the paper, has the DOI [10.5281/zenodo.25469609](https://doi.org/10.5281/zenodo.25469609); it adds the PINN runs with matched sign smoothing and restarts (`python_twin/run_pinn7.py`) to version 1.0.1 ([10.5281/zenodo.25112137](https://doi.org/10.5281/zenodo.25112137)), which added the scripts for the Supplementary figures to version 1.0.0 ([10.5281/zenodo.25090696](https://doi.org/10.5281/zenodo.25090696)). The DOI [10.5281/zenodo.25090695](https://doi.org/10.5281/zenodo.25090695) always points to the latest version. `CITATION.cff` gives the citation for this repository.
 
